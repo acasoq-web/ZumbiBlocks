@@ -1,0 +1,3 @@
+{ "name": "ZumbiBlocks.Mods", "rootNamespace": "ZumbiBlocks.Mods",
+  "references": ["ZumbiBlocks.Core", "ZumbiBlocks.Data", "ZumbiBlocks.Maps"],
+  "overrideReferences": true, "precompiledReferences": ["Newtonsoft.Json.dll", "0Harmony.dll"], "autoReferenced": true }

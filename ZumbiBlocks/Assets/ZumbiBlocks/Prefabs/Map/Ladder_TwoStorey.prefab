@@ -1,0 +1,204 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &1780824043186835070
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 5224689342894708960}
+  - component: {fileID: 3966034416742843499}
+  - component: {fileID: 5058594422225074669}
+  m_Layer: 10
+  m_Name: Ladder
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &5224689342894708960
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1780824043186835070}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 4.38, z: -0.061}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 3378762167215705222}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!65 &3966034416742843499
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1780824043186835070}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 1, y: 9.1, z: 0.188}
+  m_Center: {x: 0, y: 0, z: 0}
+--- !u!114 &5058594422225074669
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1780824043186835070}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 12de8a21b6b532a4a9f95567de2bfd4c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: ZumbiBlocks.Gameplay::ZumbiBlocks.Gameplay.Ladder
+--- !u!1001 &2984056103850388333
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: 7c5d56108a88fbe4cad9db2ad0a663b4, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 7c5d56108a88fbe4cad9db2ad0a663b4, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 7c5d56108a88fbe4cad9db2ad0a663b4, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 7c5d56108a88fbe4cad9db2ad0a663b4, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 7c5d56108a88fbe4cad9db2ad0a663b4, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 7c5d56108a88fbe4cad9db2ad0a663b4, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 7c5d56108a88fbe4cad9db2ad0a663b4, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 7c5d56108a88fbe4cad9db2ad0a663b4, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 7c5d56108a88fbe4cad9db2ad0a663b4, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 7c5d56108a88fbe4cad9db2ad0a663b4, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 7c5d56108a88fbe4cad9db2ad0a663b4, type: 3}
+      propertyPath: m_Name
+      value: Ladder_TwoStorey
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 7c5d56108a88fbe4cad9db2ad0a663b4, type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
+    - target: {fileID: 5755559380207347945, guid: 7c5d56108a88fbe4cad9db2ad0a663b4, type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
+    - target: {fileID: 6626957564046553268, guid: 7c5d56108a88fbe4cad9db2ad0a663b4, type: 3}
+      propertyPath: m_CastShadows
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6626957564046553268, guid: 7c5d56108a88fbe4cad9db2ad0a663b4, type: 3}
+      propertyPath: m_ReceiveShadows
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6626957564046553268, guid: 7c5d56108a88fbe4cad9db2ad0a663b4, type: 3}
+      propertyPath: m_LightProbeUsage
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6626957564046553268, guid: 7c5d56108a88fbe4cad9db2ad0a663b4, type: 3}
+      propertyPath: m_ReflectionProbeUsage
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects:
+    - targetCorrespondingSourceObject: {fileID: -8679921383154817045, guid: 7c5d56108a88fbe4cad9db2ad0a663b4, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 5224689342894708960}
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 5755559380207347945, guid: 7c5d56108a88fbe4cad9db2ad0a663b4, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 3007924145699534209}
+    - targetCorrespondingSourceObject: {fileID: 5755559380207347945, guid: 7c5d56108a88fbe4cad9db2ad0a663b4, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 3496698679234859097}
+  m_SourcePrefab: {fileID: 100100000, guid: 7c5d56108a88fbe4cad9db2ad0a663b4, type: 3}
+--- !u!4 &3378762167215705222 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: 7c5d56108a88fbe4cad9db2ad0a663b4, type: 3}
+  m_PrefabInstance: {fileID: 2984056103850388333}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &7401285506349892484 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 5755559380207347945, guid: 7c5d56108a88fbe4cad9db2ad0a663b4, type: 3}
+  m_PrefabInstance: {fileID: 2984056103850388333}
+  m_PrefabAsset: {fileID: 0}
+--- !u!64 &3007924145699534209
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7401285506349892484}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: -7537358261388066636, guid: 7c5d56108a88fbe4cad9db2ad0a663b4, type: 3}
+--- !u!114 &3496698679234859097
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7401285506349892484}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: dc690a351e0ad884e8fc946d6d730a2d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: ZumbiBlocks.Gameplay::ZumbiBlocks.Gameplay.Surface
+  <Kind>k__BackingField: 0
+  triangles: 

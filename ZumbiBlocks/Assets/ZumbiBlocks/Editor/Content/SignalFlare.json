@@ -1,0 +1,21 @@
+{"elements": [
+  {"area": [128, 448, 64, 64], "position": 0.0, "size": 0.5, "color": [1.0, 1.0, 1.0], "turns": false, "grows": true},
+  {"area": [0, 0, 256, 256], "position": 0.0, "size": 0.5, "color": [0.0941, 0.0941, 0.0941], "turns": true, "grows": true},
+  {"area": [128, 320, 64, 64], "position": 0.0, "size": 0.2, "color": [0.0314, 0.0196, 0.0196], "turns": false, "grows": false},
+  {"area": [128, 320, 64, 64], "position": -0.27, "size": 0.3639, "color": [0.0314, 0.0235, 0.0196], "turns": false, "grows": false},
+  {"area": [128, 320, 64, 64], "position": -0.75, "size": 0.2869, "color": [0.0196, 0.0157, 0.0118], "turns": false, "grows": false},
+  {"area": [128, 256, 64, 64], "position": 0.0, "size": 0.1025, "color": [0.4471, 0.0, 0.0078], "turns": false, "grows": false},
+  {"area": [128, 320, 64, 64], "position": 0.436, "size": 0.0401, "color": [0.0118, 0.0235, 0.0392], "turns": false, "grows": false},
+  {"area": [128, 320, 64, 64], "position": 0.336, "size": 0.0259, "color": [0.0353, 0.0235, 0.0784], "turns": false, "grows": false},
+  {"area": [128, 320, 64, 64], "position": 0.391, "size": 0.0747, "color": [0.0157, 0.0235, 0.0392], "turns": false, "grows": false},
+  {"area": [128, 384, 64, 64], "position": 1.5, "size": 0.0747, "color": [0.0941, 0.0588, 0.0], "turns": false, "grows": false},
+  {"area": [128, 320, 64, 64], "position": 1.453, "size": 0.0445, "color": [0.0706, 0.0431, 0.0], "turns": false, "grows": false},
+  {"area": [192, 256, 64, 64], "position": 1.282, "size": 0.015, "color": [0.2706, 0.8196, 0.5725], "turns": false, "grows": false},
+  {"area": [192, 320, 64, 64], "position": 1.742, "size": 0.0277, "color": [0.1569, 0.0784, 0.2706], "turns": false, "grows": false},
+  {"area": [128, 320, 64, 64], "position": 1.723, "size": 0.0277, "color": [0.0275, 0.0941, 0.0588], "turns": false, "grows": false},
+  {"area": [128, 320, 64, 64], "position": 1.523, "size": 0.0213, "color": [0.051, 0.0314, 0.0], "turns": false, "grows": false},
+  {"area": [192, 384, 64, 64], "position": -0.239, "size": 0.0459, "color": [0.1882, 0.149, 0.0588], "turns": false, "grows": false},
+  {"area": [0, 384, 128, 128], "position": 2.461, "size": 0.2597, "color": [0.1647, 0.1647, 0.1647], "turns": false, "grows": false},
+  {"area": [0, 256, 128, 128], "position": 2.131, "size": 0.1721, "color": [0.1647, 0.1647, 0.1647], "turns": false, "grows": false},
+  {"area": [128, 320, 64, 64], "position": 0.82, "size": 0.0266, "color": [0.051, 0.0235, 0.0], "turns": false, "grows": false}
+]}

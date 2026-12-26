@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 188852d4d51e80848a1b52fe2a687b5a, type: 3}
+  m_Name: RoadFlare
+  m_EditorClassIdentifier: ZumbiBlocks.Data::ZumbiBlocks.Data.ThrowableDefinition
+  <Key>k__BackingField: RoadFlare
+  <DisplayName>k__BackingField: RoadFlare
+  <Icon>k__BackingField: {fileID: 2800000, guid: 12eca955f0676c145913647ab711b232, type: 3}
+  <Model>k__BackingField: {fileID: 919132149155446097, guid: 28718ff23017cfb43b927f4d9916c880, type: 3}
+  <Price>k__BackingField: 750
+  <SellPrice>k__BackingField: 180
+  <HoldClip>k__BackingField: A_Upper_Syringe_Idle
+  <GripSide>k__BackingField: 0
+  <ThrowSpeed>k__BackingField: 24
+  <Explodes>k__BackingField: 0
+  <FuseTime>k__BackingField: 0
+  <Blast>k__BackingField:
+    damage: 0
+    radius: 0
+    push: 0
+    effect: Fx_Explosion
+  <EmitsLight>k__BackingField: 1
+  <LightColor>k__BackingField: {r: 1, g: 0.463, b: 0.463, a: 1}
+  <LightIntensity>k__BackingField: 2.6
+  <LightRange>k__BackingField: 45
+  <GroundLifetime>k__BackingField: 180
+  <BeltLifetime>k__BackingField: 180
+  <BurnEffect>k__BackingField: Fx_Flare_Burn

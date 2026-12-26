@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ZumbiBlocks - Reescrito do zero em C#</title>
+<meta name="description" content="ZumbiBlocks reescrito do zero em C# na Unity 6.7 LTS. Jogo grátis para Windows e Linux, com servidores online, mods, editor de mapas e projeto aberto.">
+<link rel="canonical" href="https://acasoq-web.github.io/ZumbiBlocks/">
+<meta property="og:type" content="website"><meta property="og:title" content="ZumbiBlocks - Reescrito do zero em C#"><meta property="og:description" content="ZumbiBlocks reescrito do zero em C# na Unity 6.7 LTS. Jogo grátis para Windows e Linux, com servidores online, mods, editor de mapas e projeto aberto.">
+<meta property="og:url" content="https://acasoq-web.github.io/ZumbiBlocks/"><meta property="og:image" content="https://acasoq-web.github.io/ZumbiBlocks/img/share.jpg"><meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#8b0000">
+<link rel="icon" href="img/icon.png">
+<link rel="stylesheet" href="assets/style.css">
+<script src="assets/site.js" defer></script>
+</head>
+<body class="home">
+<a class="skip" href="#content">Ir para o conteúdo</a>
+<header class="top"><canvas aria-hidden="true"></canvas><div class="wrap">
+<button class="head" aria-label="Atirar na cabeça do zumbi"><span class="cube"><i style="background-image:url(img/face0.png)"></i><i style="background-image:url(img/face1.png)"></i><i style="background-image:url(img/face2.png)"></i><i style="background-image:url(img/face3.png)"></i><i style="background-image:url(img/face4.png)"></i><i style="background-image:url(img/face5.png)"></i></span></button>
+<div><p class="name"><a href="index.html">ZumbiBlocks</a></p><p class="slogan">Reescrito do zero em C#, nos padrões atuais da Unity.</p></div>
+</div></header>
+<nav class="menu"><div class="wrap"><a href="#inicio">Início</a><a href="#baixar">Baixar</a><a href="#mods">Mods</a><a href="#mapas">Mapas</a><a href="#projeto">Projeto</a><a href="manual.html">Manual</a><a class="lang" lang="en" href="en/index.html">English</a></div></nav>
+<div id="content">
+<main>
+<section id="inicio"><div class="wrap cols">
+  <div class="film"><video controls preload="none" poster="video/trailer-pt.jpg" src="video/trailer-pt.mp4"></video></div>
+  <aside class="side">
+    <a class="btn red" href="#baixar">Baixar o jogo</a>
+    <a class="btn" href="#projeto">Projeto da Unity</a>
+    <a class="btn" href="manual.html">Manual de mods</a>
+    <p class="small">Feito na <strong>Unity 6.7 LTS (6000.7.1f1)</strong>.<br>Grátis, para Windows 10 e 11 e Linux.</p>
+  </aside>
+</div></section>
+
+<section id="baixar"><div class="wrap">
+  <h2>Baixar</h2>
+  <div class="pick">
+    <div class="card main"><h3>Jogo limpo</h3><p>Só o jogo. Entra em qualquer servidor sem mods.</p><div class="systems"><a class="btn red" href="https://github.com/acasoq-web/ZumbiBlocks/releases/download/v0.7.0-alpha/ZumbiBlocks-alpha-0.7.0-Windows.zip">Baixar para Windows<small>49 MB</small></a><a class="btn red" href="https://github.com/acasoq-web/ZumbiBlocks/releases/download/v0.7.0-alpha/ZumbiBlocks-alpha-0.7.0-Linux.tar.gz">Baixar para Linux<small>48 MB</small></a></div></div>
+    <div class="card"><h3>Jogo com mods</h3><p>O mesmo jogo, com os mods de exemplo já instalados.</p><div class="systems"><a class="btn" href="https://github.com/acasoq-web/ZumbiBlocks/releases/download/v0.7.0-alpha/ZumbiBlocks-alpha-0.7.0-Windows-com-mods.zip">Baixar para Windows<small>49 MB</small></a><a class="btn" href="https://github.com/acasoq-web/ZumbiBlocks/releases/download/v0.7.0-alpha/ZumbiBlocks-alpha-0.7.0-Linux-com-mods.tar.gz">Baixar para Linux<small>48 MB</small></a></div></div>
+  </div>
+  <p><strong>Windows:</strong> extraia o .zip e abra <code>ZumbiBlocks.exe</code>. O jogo não tem assinatura digital, então o Windows pode mostrar um aviso: clique em <strong>Mais informações</strong> e em <strong>Executar assim mesmo</strong>.</p>
+  <p><strong>Linux (64 bits):</strong> extraia o .tar.gz e abra <code>ZumbiBlocks.x86_64</code>. Quem usa Linux joga nos mesmos servidores de quem usa Windows.</p>
+  <p>Para jogar com amigos, crie um servidor no menu e passe o código. As partidas pela internet usam os servidores da Unity, que criam uma conta anônima para cada jogador.</p>
+</div></section>
+
+<section id="mods"><div class="wrap">
+  <h2>Mods</h2>
+  <div class="feature"><video data-loop="video/mods-pt.mp4" poster="video/mods-pt.jpg" muted loop playsinline preload="none" width="960" height="540"></video><div><p>Um mod é um programa em C# com o mesmo acesso que o código do jogo. O manual vai da instalação ao primeiro chefe, com código para copiar.</p><div class="row"><a class="btn red" href="manual.html">Ler o manual</a><a class="btn" href="downloads/ZumbiBlocks-Manual-de-mods.pdf">Baixar em PDF<small>390 KB</small></a></div></div></div>
+  <h3>Mods de exemplo</h3>
+  <p>Todos vêm com o código. No jogo, abra <strong>Mods &gt; Abrir pasta</strong> e extraia o mod lá dentro.</p>
+  <div class="mods"><article class="mod"><img src="img/mods/brute.png" alt="" loading="lazy" width="84" height="84"><div><h3>Brute</h3><p>Um chefe novo a cada cinco hordas.</p><a href="downloads/mods/brute-1.0.zip" download>Baixar</a> <span class="tag">1.0, 165 KB</span></div></article><article class="mod"><img src="img/mods/container-port.png" alt="" loading="lazy" width="84" height="84"><div><h3>Container Port</h3><p>Um mapa de porto feito no editor.</p><a href="downloads/mods/container-port-2.0.zip" download>Baixar</a> <span class="tag">2.0, 110 KB</span></div></article><article class="mod"><img src="img/mods/endless-hunt.png" alt="" loading="lazy" width="84" height="84"><div><h3>Endless Hunt</h3><p>Os zumbis não param de chegar e sempre sabem onde você está.</p><a href="downloads/mods/endless-hunt-2.0.zip" download>Baixar</a> <span class="tag">2.0, 9 KB</span></div></article><article class="mod"><img src="img/mods/francais.png" alt="" loading="lazy" width="84" height="84"><div><h3>Français</h3><p>Coloca o francês no jogo.</p><a href="downloads/mods/francais-2.0.zip" download>Baixar</a> <span class="tag">2.0, 4 KB</span></div></article><article class="mod"><img src="img/mods/golden-ak47.png" alt="" loading="lazy" width="84" height="84"><div><h3>Golden AK47</h3><p>Muda só a aparência da AK-47.</p><a href="downloads/mods/golden-ak47-2.0.zip" download>Baixar</a> <span class="tag">2.0, 10 KB</span></div></article><article class="mod"><img src="img/mods/horde-night.png" alt="" loading="lazy" width="84" height="84"><div><h3>Horde Night</h3><p>Sempre noite, com hordas maiores.</p><a href="downloads/mods/horde-night-2.0.zip" download>Baixar</a> <span class="tag">2.0, 5 KB</span></div></article><article class="mod"><img src="img/mods/katana.png" alt="" loading="lazy" width="84" height="84"><div><h3>Katana</h3><p>Uma arma nova, com modelo próprio.</p><a href="downloads/mods/katana-2.0.zip" download>Baixar</a> <span class="tag">2.0, 13 KB</span></div></article><article class="mod"><img src="img/mods/laser-pistol.png" alt="" loading="lazy" width="84" height="84"><div><h3>Laser Pistol</h3><p>Uma pistola nova, com som e cores próprios.</p><a href="downloads/mods/laser-pistol-2.0.zip" download>Baixar</a> <span class="tag">2.0, 38 KB</span></div></article></div>
+  <p class="small">Mods são programas, e o jogo não verifica o que eles fazem. Instale só os de quem você confia.</p>
+</div></section>
+
+<section id="mapas"><div class="wrap">
+  <h2>Editor de mapas</h2>
+  <div class="feature"><video data-loop="video/maps-pt.mp4" poster="video/maps-pt.jpg" muted loop playsinline preload="none" width="960" height="540"></video><div><p>Monte o seu mapa dentro do jogo e aperte <kbd>F5</kbd> para jogar nele na hora. Quem entra no seu servidor recebe o mapa sozinho.</p><p>Fica em <strong>Mods &gt; Editor de mapas</strong>. <a href="manual.html#mapas">Ver no manual</a></p></div></div>
+</div></section>
+
+<section id="projeto"><div class="wrap">
+  <h2>Projeto da Unity</h2>
+  <div class="feature"><video data-loop="video/project.mp4" poster="video/project.jpg" muted loop playsinline preload="none" width="960" height="540"></video><div><p>Código, modelos, mapa da cidade e mods de exemplo, para abrir e mudar como quiser.</p><ol class="steps"><li>Instale a <strong>Unity 6.7 LTS (6000.7.1f1)</strong> pelo Unity Hub.</li><li>Extraia o projeto e abra a pasta <code>ZumbiBlocks</code> no Hub.</li><li>Abra a cena <code>Menu</code> e aperte Play.</li></ol><div class="row"><a class="btn red" href="https://github.com/acasoq-web/ZumbiBlocks/releases/download/v0.7.0-alpha/ZumbiBlocks-alpha-0.7.0-Unity-Project.zip">Baixar projeto<small>11 MB</small></a><a class="btn" href="https://github.com/acasoq-web/ZumbiBlocks">Ver no GitHub</a></div></div></div>
+  <p>O projeto vem sem conta de servidor. Para compilar a sua versão com partidas pela internet, siga o guia <a href="servidores.html">Servidores pela internet</a>.</p>
+</div></section>
+</main>
+
+</div>
+<footer><div class="wrap"><p>Jogo original de <strong>AdrianKS</strong>. Atualizado por <strong>Acaso</strong>. Projeto de fã, não oficial e sem fins lucrativos.</p><p><a href="https://github.com/acasoq-web/ZumbiBlocks">GitHub</a><br><a href="https://zumbiblocks.yolasite.com/">Site original de ZumbiBlocks</a><br><a href="https://store.steampowered.com/app/1941780/">Zumbi Blocks 2 na Steam</a></p></div></footer>
+</body>
+</html>

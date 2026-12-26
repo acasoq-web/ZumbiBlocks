@@ -1,0 +1,8 @@
+{
+  "id": "container-port",
+  "name": "Container Port",
+  "version": "2.0",
+  "author": "ZumbiBlocks",
+  "description": "A new map made with the map editor, with a crane and barrels from Blender.",
+  "clientSide": true
+}

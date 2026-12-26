@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 25cce6ed2ef91da498b7e87c407ab3ed, type: 3}
+  m_Name: BarbedWire
+  m_EditorClassIdentifier: ZumbiBlocks.Data::ZumbiBlocks.Data.DeployableDefinition
+  <Key>k__BackingField: BarbedWire
+  <DisplayName>k__BackingField: BarbWire
+  <Icon>k__BackingField: {fileID: 2800000, guid: 27f189be8c78df344958b3d6f4b70145, type: 3}
+  <Model>k__BackingField: {fileID: 919132149155446097, guid: da5d1a61b898deb46aa1254fb6e8e505, type: 3}
+  <Price>k__BackingField: 0
+  <SellPrice>k__BackingField: 0
+  <HoldClip>k__BackingField: A_Upper_Deployable_Idle
+  <GripSide>k__BackingField: 0
+  <PlacedPrefab>k__BackingField: {fileID: 7741671760756520039, guid: 72928513f24cb67409e1bead12499431, type: 3}
+  <PreviewModel>k__BackingField: {fileID: 919132149155446097, guid: 67a9f32dcf22ad9468fd8cee4173846e, type: 3}
+  <PreviewOffset>k__BackingField: {x: -0, y: 0.2728871, z: -0}
+  <Clearance>k__BackingField:
+    m_Center: {x: 0, y: 0.55, z: 0}
+    m_Extent: {x: 2, y: 0.55, z: 0.475}
+  <PlacementHeight>k__BackingField: 0.3
+  <PlacementTime>k__BackingField: 1.1

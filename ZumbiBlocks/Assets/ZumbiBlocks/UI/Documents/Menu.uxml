@@ -1,0 +1,6 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements">
+    <ui:VisualElement name="menu" class="fill menu">
+        <ui:VisualElement name="side" class="side" picking-mode="Ignore" />
+        <ui:VisualElement name="content" class="content" picking-mode="Ignore" />
+    </ui:VisualElement>
+</ui:UXML>

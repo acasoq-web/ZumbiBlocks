@@ -1,0 +1,3 @@
+{ "name": "ZumbiBlocks.Editor", "rootNamespace": "ZumbiBlocks.Editor",
+  "references": ["ZumbiBlocks.Core", "ZumbiBlocks.Data", "ZumbiBlocks.Maps", "ZumbiBlocks.Mods", "ZumbiBlocks.Gameplay", "ZumbiBlocks.UI", "Unity.Netcode.Runtime", "Unity.Netcode.GameObjects.Editor", "Unity.Networking.Transport", "Unity.Collections", "Unity.InputSystem", "Unity.AI.Navigation", "Unity.RenderPipelines.Universal.Runtime", "Unity.RenderPipelines.Core.Runtime"],
+  "includePlatforms": ["Editor"], "autoReferenced": true }

@@ -1,0 +1,10 @@
+{
+    "name": "ZumbiBlocks.Tests.EditMode",
+    "rootNamespace": "ZumbiBlocks.Tests",
+    "references": ["ZumbiBlocks.Core", "ZumbiBlocks.Data", "ZumbiBlocks.Maps", "ZumbiBlocks.Mods", "ZumbiBlocks.Gameplay", "ZumbiBlocks.UI", "ZumbiBlocks.Editor", "ZumbiBlocks.Tests.PlayMode", "Unity.InputSystem", "UnityEngine.TestRunner", "UnityEditor.TestRunner"],
+    "includePlatforms": ["Editor"],
+    "overrideReferences": true,
+    "precompiledReferences": ["nunit.framework.dll", "Newtonsoft.Json.dll"],
+    "autoReferenced": false,
+    "defineConstraints": ["UNITY_INCLUDE_TESTS"]
+}

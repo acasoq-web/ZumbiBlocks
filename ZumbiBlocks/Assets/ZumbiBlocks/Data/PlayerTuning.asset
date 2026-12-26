@@ -1,0 +1,63 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2d5de9302b38531408d82597493ab4c9, type: 3}
+  m_Name: PlayerTuning
+  m_EditorClassIdentifier: ZumbiBlocks.Data::ZumbiBlocks.Data.PlayerTuning
+  walkSpeed: 5
+  sprintSpeed: 7
+  backwardFactor: 0.7
+  crouchFactor: 0.5
+  airFactor: 0.8
+  diagonalFactor: 0.707
+  jumpSpeed: 5
+  gravity: 14
+  terminalSpeed: 16
+  ladderSpeed: 2
+  ladderDistance: 0.65
+  ladderExitTime: 1.5
+  stamina: 100
+  staminaDrain: 10
+  staminaRegain: 10
+  staminaRegainMoving: 3.3
+  staminaToSprint: 20
+  health: 100
+  safeFall: 4.6
+  fallDamagePerMetre: 10
+  bleedTime: 30
+  downedTime: 20
+  bodyTime: 30
+  revives: 3
+  spawnDelay: 2
+  fieldOfView: 70
+  zoomSpeed: 120
+  pitchLimit: 70
+  mouseScale: 0.15
+  swayLimit: {x: 0.056, y: 0.042}
+  leanAngle: 25
+  leanWallDistance: 0.7
+  interactRange: 3
+  pushRange: 1.5
+  pushTime: 0.4
+  pushHitMoment: 0.2
+  placeRange: 5
+  switchTime: 0.22
+  throwChargeMinimum: 0.2
+  throwChargeSpeed: 0.8
+  reviveGoal: 500
+  revivePerPress: 45
+  reviveDecay: 150
+  walkNoise: 30
+  sprintNoise: 60
+  jumpNoise: 80
+  gunNoiseFactor: 2
+  noisePerMetre: 4
+  crouchedExposure: 0.3

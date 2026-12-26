@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7f3209e098eb4c34dac09eab9d1a4a26, type: 3}
+  m_Name: MilitaryRadio
+  m_EditorClassIdentifier: ZumbiBlocks.Data::ZumbiBlocks.Data.ConsumableDefinition
+  <Key>k__BackingField: MilitaryRadio
+  <DisplayName>k__BackingField: Radio
+  <Icon>k__BackingField: {fileID: 2800000, guid: 28097c1146a67e04382b1fa21480e489, type: 3}
+  <Model>k__BackingField: {fileID: 919132149155446097, guid: 604d96a7fadf6774d81deb528198e68c, type: 3}
+  <Price>k__BackingField: 0
+  <SellPrice>k__BackingField: 0
+  <HoldClip>k__BackingField: A_Upper_Radio_Idle
+  <GripSide>k__BackingField: 0
+  <Healing>k__BackingField: 0
+  <StopsBleeding>k__BackingField: 0
+  <CallsSupplies>k__BackingField: 1
+  <Duration>k__BackingField: 1
+  <UseClip>k__BackingField: A_Upper_Syringe_Idle
+  <ArmsFollowView>k__BackingField: 1

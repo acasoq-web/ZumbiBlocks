@@ -1,0 +1,3049 @@
+{
+ "languages": [
+  "en",
+  "pt",
+  "es"
+ ],
+ "entries": [
+  {
+   "key": "menu.start",
+   "text": [
+    "Start Game",
+    "Começar Jogo",
+    "Empezar Juego"
+   ]
+  },
+  {
+   "key": "menu.character",
+   "text": [
+    "Your character",
+    "Seu personagem",
+    "Tu personaje"
+   ]
+  },
+  {
+   "key": "menu.options",
+   "text": [
+    "Options",
+    "Opções",
+    "Opciones"
+   ]
+  },
+  {
+   "key": "menu.credits",
+   "text": [
+    "Credits",
+    "Créditos",
+    "Créditos"
+   ]
+  },
+  {
+   "key": "menu.exit",
+   "text": [
+    "Exit",
+    "Sair",
+    "Salir"
+   ]
+  },
+  {
+   "key": "menu.back",
+   "text": [
+    "Go back",
+    "Voltar",
+    "Volver"
+   ]
+  },
+  {
+   "key": "menu.solo",
+   "text": [
+    "Play alone",
+    "Jogar sozinho",
+    "Jugar solo"
+   ]
+  },
+  {
+   "key": "menu.create",
+   "text": [
+    "Create server",
+    "Criar servidor",
+    "Crear servidor"
+   ]
+  },
+  {
+   "key": "menu.join",
+   "text": [
+    "Join server",
+    "Entrar em servidor",
+    "Unirse a un servidor"
+   ]
+  },
+  {
+   "key": "menu.direct",
+   "text": [
+    "Direct IP",
+    "IP direto",
+    "IP directa"
+   ]
+  },
+  {
+   "key": "menu.fullscreen",
+   "text": [
+    "Fullscreen",
+    "Tela cheia",
+    "Pantalla completa"
+   ]
+  },
+  {
+   "key": "menu.updater",
+   "text": [
+    "Updated by Acaso",
+    "Atualizado por Acaso",
+    "Actualizado por Acaso"
+   ]
+  },
+  {
+   "key": "menu.author",
+   "text": [
+    "Created by AdrianKS",
+    "Criado por AdrianKS",
+    "Creado por AdrianKS"
+   ]
+  },
+  {
+   "key": "character.shop",
+   "text": [
+    "Weapon store",
+    "Loja de armas",
+    "Tienda de armas"
+   ]
+  },
+  {
+   "key": "character.skills",
+   "text": [
+    "Skills",
+    "Habilidades",
+    "Habilidades"
+   ]
+  },
+  {
+   "key": "character.look",
+   "text": [
+    "Appearance",
+    "Aparência",
+    "Apariencia"
+   ]
+  },
+  {
+   "key": "character.organize",
+   "text": [
+    "Organize items",
+    "Organizar os itens",
+    "Organizar los objetos"
+   ]
+  },
+  {
+   "key": "character.reset",
+   "text": [
+    "RESET",
+    "REINICIAR",
+    "REINICIAR"
+   ]
+  },
+  {
+   "key": "reset.question",
+   "text": [
+    "All money and items will be lost",
+    "Todo o dinheiro e os itens serão perdidos",
+    "Se perderán todo el dinero y los objetos"
+   ]
+  },
+  {
+   "key": "common.yes",
+   "text": [
+    "Yes",
+    "Sim",
+    "Sí"
+   ]
+  },
+  {
+   "key": "common.no",
+   "text": [
+    "No",
+    "Não",
+    "No"
+   ]
+  },
+  {
+   "key": "common.apply",
+   "text": [
+    "Apply",
+    "Aplicar",
+    "Aplicar"
+   ]
+  },
+  {
+   "key": "common.confirm",
+   "text": [
+    "Confirm",
+    "Confirmar",
+    "Confirmar"
+   ]
+  },
+  {
+   "key": "common.on",
+   "text": [
+    "On",
+    "Ligado",
+    "Activado"
+   ]
+  },
+  {
+   "key": "common.off",
+   "text": [
+    "Off",
+    "Desligado",
+    "Desactivado"
+   ]
+  },
+  {
+   "key": "look.name",
+   "text": [
+    "Name",
+    "Nome",
+    "Nombre"
+   ]
+  },
+  {
+   "key": "look.skin",
+   "text": [
+    "Skin #{0}",
+    "Pele #{0}",
+    "Piel #{0}"
+   ]
+  },
+  {
+   "key": "look.beard",
+   "text": [
+    "Beard #{0}",
+    "Barba #{0}",
+    "Barba #{0}"
+   ]
+  },
+  {
+   "key": "look.nobeard",
+   "text": [
+    "No beard",
+    "Sem barba",
+    "Sin barba"
+   ]
+  },
+  {
+   "key": "look.beardcolor",
+   "text": [
+    "Beard color",
+    "Cor da barba",
+    "Color de la barba"
+   ]
+  },
+  {
+   "key": "look.shirt",
+   "text": [
+    "Shirt color",
+    "Cor da camisa",
+    "Color de la camisa"
+   ]
+  },
+  {
+   "key": "shop.buy",
+   "text": [
+    "Buy",
+    "Comprar",
+    "Comprar"
+   ]
+  },
+  {
+   "key": "shop.sell",
+   "text": [
+    "Sell",
+    "Vender",
+    "Vender"
+   ]
+  },
+  {
+   "key": "shop.pick",
+   "text": [
+    "Select an item or a slot",
+    "Selecione um item ou um espaço",
+    "Selecciona un objeto o un espacio"
+   ]
+  },
+  {
+   "key": "shop.full",
+   "text": [
+    "Your inventory is full",
+    "Seu inventário está cheio",
+    "Tu inventario está lleno"
+   ]
+  },
+  {
+   "key": "shop.name",
+   "text": [
+    "Name",
+    "Nome",
+    "Nombre"
+   ]
+  },
+  {
+   "key": "shop.price",
+   "text": [
+    "Price",
+    "Preço",
+    "Precio"
+   ]
+  },
+  {
+   "key": "shop.blunt",
+   "text": [
+    "Blunt",
+    "Sem corte",
+    "Sin filo"
+   ]
+  },
+  {
+   "key": "shop.sharp",
+   "text": [
+    "Sharp",
+    "Com corte",
+    "Con filo"
+   ]
+  },
+  {
+   "key": "servers.title",
+   "text": [
+    "Server list",
+    "Lista de servidores",
+    "Lista de servidores"
+   ]
+  },
+  {
+   "key": "servers.refresh",
+   "text": [
+    "Refresh",
+    "Atualizar",
+    "Actualizar"
+   ]
+  },
+  {
+   "key": "servers.name",
+   "text": [
+    "Server name",
+    "Nome do servidor",
+    "Nombre del servidor"
+   ]
+  },
+  {
+   "key": "servers.players",
+   "text": [
+    "Players",
+    "Jogadores",
+    "Jugadores"
+   ]
+  },
+  {
+   "key": "servers.empty",
+   "text": [
+    "No servers found in the local network",
+    "Nenhum servidor encontrado na rede local",
+    "No se encontraron servidores en la red local"
+   ]
+  },
+  {
+   "key": "servers.search",
+   "text": [
+    "Search",
+    "Buscar",
+    "Buscar"
+   ]
+  },
+  {
+   "key": "servers.enter",
+   "text": [
+    "Join",
+    "Entrar",
+    "Entrar"
+   ]
+  },
+  {
+   "key": "servers.locked",
+   "text": [
+    "This server has a password",
+    "Este servidor tem senha",
+    "Este servidor tiene contraseña"
+   ]
+  },
+  {
+   "key": "servers.address",
+   "text": [
+    "IP address",
+    "Endereço IP",
+    "Dirección IP"
+   ]
+  },
+  {
+   "key": "servers.port",
+   "text": [
+    "Port",
+    "Porta",
+    "Puerto"
+   ]
+  },
+  {
+   "key": "servers.password",
+   "text": [
+    "Password",
+    "Senha",
+    "Contraseña"
+   ]
+  },
+  {
+   "key": "servers.listed",
+   "text": [
+    "Show in the server list",
+    "Mostrar na lista de servidores",
+    "Mostrar en la lista de servidores"
+   ]
+  },
+  {
+   "key": "servers.start",
+   "text": [
+    "Create",
+    "Criar",
+    "Crear"
+   ]
+  },
+  {
+   "key": "servers.shortname",
+   "text": [
+    "The server name needs at least 4 letters",
+    "O nome do servidor precisa de pelo menos 4 letras",
+    "El nombre del servidor necesita al menos 4 letras"
+   ]
+  },
+  {
+   "key": "servers.badport",
+   "text": [
+    "The port must be a number from 1024 to 65535",
+    "A porta precisa ser um número de 1024 a 65535",
+    "El puerto debe ser un número de 1024 a 65535"
+   ]
+  },
+  {
+   "key": "connect.wait",
+   "text": [
+    "Connecting",
+    "Conectando",
+    "Conectando"
+   ]
+  },
+  {
+   "key": "connect.cancel",
+   "text": [
+    "Give up",
+    "Desistir",
+    "Cancelar"
+   ]
+  },
+  {
+   "key": "options.controls",
+   "text": [
+    "Controls",
+    "Controles",
+    "Controles"
+   ]
+  },
+  {
+   "key": "options.sound",
+   "text": [
+    "Sound",
+    "Som",
+    "Sonido"
+   ]
+  },
+  {
+   "key": "options.graphics",
+   "text": [
+    "Graphics",
+    "Gráficos",
+    "Gráficos"
+   ]
+  },
+  {
+   "key": "options.volume",
+   "text": [
+    "General volume",
+    "Volume geral",
+    "Volumen general"
+   ]
+  },
+  {
+   "key": "options.sensitivity",
+   "text": [
+    "Mouse sensitivity",
+    "Sensibilidade do mouse",
+    "Sensibilidad del ratón"
+   ]
+  },
+  {
+   "key": "options.keys",
+   "text": [
+    "View controls",
+    "Ver controles",
+    "Ver controles"
+   ]
+  },
+  {
+   "key": "options.reload",
+   "text": [
+    "Auto reload",
+    "Recarregar automático",
+    "Recarga automática"
+   ]
+  },
+  {
+   "key": "options.holdaim",
+   "text": [
+    "Hold to aim",
+    "Segurar para mirar",
+    "Mantener para apuntar"
+   ]
+  },
+  {
+   "key": "options.resolution",
+   "text": [
+    "Resolution",
+    "Resolução",
+    "Resolución"
+   ]
+  },
+  {
+   "key": "options.vsync",
+   "text": [
+    "V-Sync",
+    "V-Sync",
+    "V-Sync"
+   ]
+  },
+  {
+   "key": "options.antialias",
+   "text": [
+    "Anti-aliasing",
+    "Anti-aliasing",
+    "Antialiasing"
+   ]
+  },
+  {
+   "key": "options.textures",
+   "text": [
+    "Textures",
+    "Texturas",
+    "Texturas"
+   ]
+  },
+  {
+   "key": "quality.low",
+   "text": [
+    "Low",
+    "Baixo",
+    "Bajo"
+   ]
+  },
+  {
+   "key": "quality.medium",
+   "text": [
+    "Medium",
+    "Médio",
+    "Medio"
+   ]
+  },
+  {
+   "key": "quality.high",
+   "text": [
+    "High",
+    "Alto",
+    "Alto"
+   ]
+  },
+  {
+   "key": "keys.move",
+   "text": [
+    "WASD to walk",
+    "WASD para andar",
+    "WASD para andar"
+   ]
+  },
+  {
+   "key": "keys.sprint",
+   "text": [
+    "Left Shift to sprint",
+    "Shift esquerdo para correr",
+    "Shift izquierdo para correr"
+   ]
+  },
+  {
+   "key": "keys.jump",
+   "text": [
+    "Space to jump",
+    "Espaço para pular",
+    "Espacio para saltar"
+   ]
+  },
+  {
+   "key": "keys.crouch",
+   "text": [
+    "C or Left Ctrl to crouch",
+    "C ou Ctrl esquerdo para agachar",
+    "C o Ctrl izquierdo para agacharse"
+   ]
+  },
+  {
+   "key": "keys.lean",
+   "text": [
+    "Z, X to lean",
+    "Z, X para se inclinar",
+    "Z, X para inclinarse"
+   ]
+  },
+  {
+   "key": "keys.fire",
+   "text": [
+    "Left mouse button to shoot",
+    "Botão esquerdo do mouse para atirar",
+    "Botón izquierdo del ratón para disparar"
+   ]
+  },
+  {
+   "key": "keys.aim",
+   "text": [
+    "Right mouse button to aim or push",
+    "Botão direito do mouse para mirar ou empurrar",
+    "Botón derecho del ratón para apuntar o empujar"
+   ]
+  },
+  {
+   "key": "keys.reload",
+   "text": [
+    "R to reload",
+    "R para recarregar",
+    "R para recargar"
+   ]
+  },
+  {
+   "key": "keys.interact",
+   "text": [
+    "E to interact",
+    "E para interagir",
+    "E para interactuar"
+   ]
+  },
+  {
+   "key": "keys.drop",
+   "text": [
+    "G to drop the item, Alt + G to drop one",
+    "G para largar o item, Alt + G para largar um só",
+    "G para soltar el objeto, Alt + G para soltar uno"
+   ]
+  },
+  {
+   "key": "keys.slots",
+   "text": [
+    "0-9 or the wheel to switch items",
+    "0-9 ou a roda para trocar de item",
+    "0-9 o la rueda para cambiar de objeto"
+   ]
+  },
+  {
+   "key": "keys.inventory",
+   "text": [
+    "I for the inventory, Tab for the score",
+    "I para o inventário, Tab para o placar",
+    "I para el inventario, Tab para la puntuación"
+   ]
+  },
+  {
+   "key": "keys.chat",
+   "text": [
+    "T to talk",
+    "T para conversar",
+    "T para hablar"
+   ]
+  },
+  {
+   "key": "wave.title",
+   "text": [
+    "Wave {0}",
+    "Onda {0}",
+    "Oleada {0}"
+   ]
+  },
+  {
+   "key": "score.mode",
+   "text": [
+    "Wave mode",
+    "Modo de ondas",
+    "Modo de oleadas"
+   ]
+  },
+  {
+   "key": "score.kills",
+   "text": [
+    "Kills",
+    "Mortes",
+    "Bajas"
+   ]
+  },
+  {
+   "key": "hud.press",
+   "text": [
+    "Press ENTER to start",
+    "Aperte ENTER para começar",
+    "Pulsa ENTER para empezar"
+   ]
+  },
+  {
+   "key": "hud.waithost",
+   "text": [
+    "Waiting for the host to start...",
+    "Esperando o anfitrião começar...",
+    "Esperando a que el anfitrión empiece..."
+   ]
+  },
+  {
+   "key": "hud.spawning",
+   "text": [
+    "Spawning in {0}",
+    "Nascendo em {0}",
+    "Apareciendo en {0}"
+   ]
+  },
+  {
+   "key": "hud.dead",
+   "text": [
+    "You are dead",
+    "Você morreu",
+    "Has muerto"
+   ]
+  },
+  {
+   "key": "hud.dying",
+   "text": [
+    "You'll die in {0}",
+    "Você vai morrer em {0}",
+    "Morirás en {0}"
+   ]
+  },
+  {
+   "key": "hud.revived",
+   "text": [
+    "You are being revived",
+    "Você está sendo reanimado",
+    "Te están reanimando"
+   ]
+  },
+  {
+   "key": "hud.reviving",
+   "text": [
+    "Press the left mouse button quickly to revive",
+    "Aperte rápido o botão esquerdo do mouse para reanimar",
+    "Pulsa rápido el botón izquierdo del ratón para reanimar"
+   ]
+  },
+  {
+   "key": "hud.spectating",
+   "text": [
+    "Watching {0}",
+    "Assistindo {0}",
+    "Observando a {0}"
+   ]
+  },
+  {
+   "key": "hud.inventory",
+   "text": [
+    "Inventory",
+    "Inventário",
+    "Inventario"
+   ]
+  },
+  {
+   "key": "message.ammo",
+   "text": [
+    "+Ammo",
+    "+Munição",
+    "+Munición"
+   ]
+  },
+  {
+   "key": "pause.resume",
+   "text": [
+    "Resume",
+    "Continuar",
+    "Continuar"
+   ]
+  },
+  {
+   "key": "pause.leave",
+   "text": [
+    "Disconnect",
+    "Desconectar",
+    "Desconectar"
+   ]
+  },
+  {
+   "key": "pause.question",
+   "text": [
+    "Do you really want to leave?",
+    "Você quer mesmo sair?",
+    "¿De verdad quieres salir?"
+   ]
+  },
+  {
+   "key": "chat.wave",
+   "text": [
+    "Wave {0} started!",
+    "A onda {0} começou!",
+    "¡La oleada {0} ha empezado!"
+   ]
+  },
+  {
+   "key": "chat.joined",
+   "text": [
+    "{0} connected.",
+    "{0} entrou.",
+    "{0} se ha conectado."
+   ]
+  },
+  {
+   "key": "chat.left",
+   "text": [
+    "{0} disconnected.",
+    "{0} saiu.",
+    "{0} se ha desconectado."
+   ]
+  },
+  {
+   "key": "chat.dying",
+   "text": [
+    "{0} is dying!",
+    "{0} está morrendo!",
+    "¡{0} se está muriendo!"
+   ]
+  },
+  {
+   "key": "chat.kicked",
+   "text": [
+    "{0} was kicked by the host.",
+    "{0} foi expulso pelo anfitrião.",
+    "{0} fue expulsado por el anfitrión."
+   ]
+  },
+  {
+   "key": "chat.banned",
+   "text": [
+    "{0} was banned by the host.",
+    "{0} foi banido pelo anfitrião.",
+    "{0} fue vetado por el anfitrión."
+   ]
+  },
+  {
+   "key": "chat.unbanned",
+   "text": [
+    "{0} can join again.",
+    "{0} pode entrar de novo.",
+    "{0} puede volver a entrar."
+   ]
+  },
+  {
+   "key": "chat.nobans",
+   "text": [
+    "Nobody is banned.",
+    "Ninguém está banido.",
+    "Nadie está vetado."
+   ]
+  },
+  {
+   "key": "chat.invalid",
+   "text": [
+    "There is no player with this id.",
+    "Não existe jogador com esse id.",
+    "No hay ningún jugador con ese id."
+   ]
+  },
+  {
+   "key": "chat.yourself",
+   "text": [
+    "You cannot remove yourself.",
+    "Você não pode remover a si mesmo.",
+    "No puedes expulsarte a ti mismo."
+   ]
+  },
+  {
+   "key": "chat.password",
+   "text": [
+    "The password is now: {0}",
+    "A senha agora é: {0}",
+    "La contraseña ahora es: {0}"
+   ]
+  },
+  {
+   "key": "chat.password.none",
+   "text": [
+    "The password was removed.",
+    "A senha foi removida.",
+    "Se quitó la contraseña."
+   ]
+  },
+  {
+   "key": "result.everyone",
+   "text": [
+    "Everybody is dead",
+    "Todos morreram",
+    "Todos han muerto"
+   ]
+  },
+  {
+   "key": "result.kills",
+   "text": [
+    "Your team killed {0} zombies",
+    "Sua equipe matou {0} zumbis",
+    "Tu equipo mató {0} zombis"
+   ]
+  },
+  {
+   "key": "result.time",
+   "text": [
+    "Your surviving time: {0}",
+    "Você sobreviveu: {0}",
+    "Tiempo de supervivencia: {0}"
+   ]
+  },
+  {
+   "key": "result.money",
+   "text": [
+    "You got ${0}",
+    "Você conseguiu ${0}",
+    "Has conseguido ${0}"
+   ]
+  },
+  {
+   "key": "result.left",
+   "text": [
+    "You left the game",
+    "Você saiu do jogo",
+    "Has salido del juego"
+   ]
+  },
+  {
+   "key": "error.host",
+   "text": [
+    "The server could not be started. The port may be in use.",
+    "Não foi possível criar o servidor. A porta pode estar em uso.",
+    "No se pudo crear el servidor. El puerto puede estar en uso."
+   ]
+  },
+  {
+   "key": "error.address",
+   "text": [
+    "This address is not valid.",
+    "Este endereço não é válido.",
+    "Esta dirección no es válida."
+   ]
+  },
+  {
+   "key": "error.connection",
+   "text": [
+    "The connection failed.",
+    "A conexão falhou.",
+    "La conexión ha fallado."
+   ]
+  },
+  {
+   "key": "error.lost",
+   "text": [
+    "The connection was lost.",
+    "A conexão foi perdida.",
+    "Se perdió la conexión."
+   ]
+  },
+  {
+   "key": "error.version",
+   "text": [
+    "The server uses a different version of the game.",
+    "O servidor usa outra versão do jogo.",
+    "El servidor usa otra versión del juego."
+   ]
+  },
+  {
+   "key": "error.banned",
+   "text": [
+    "You are banned from this server.",
+    "Você foi banido deste servidor.",
+    "Estás vetado en este servidor."
+   ]
+  },
+  {
+   "key": "error.kicked",
+   "text": [
+    "You were kicked from the server.",
+    "Você foi expulso do servidor.",
+    "Has sido expulsado del servidor."
+   ]
+  },
+  {
+   "key": "error.full",
+   "text": [
+    "The server is full.",
+    "O servidor está cheio.",
+    "El servidor está lleno."
+   ]
+  },
+  {
+   "key": "error.password",
+   "text": [
+    "Wrong password.",
+    "Senha errada.",
+    "Contraseña incorrecta."
+   ]
+  },
+  {
+   "key": "language.en",
+   "text": [
+    "English",
+    "English",
+    "English"
+   ]
+  },
+  {
+   "key": "language.pt",
+   "text": [
+    "Português",
+    "Português",
+    "Português"
+   ]
+  },
+  {
+   "key": "language.es",
+   "text": [
+    "Español",
+    "Español",
+    "Español"
+   ]
+  },
+  {
+   "key": "servers.name.short",
+   "text": [
+    "Name",
+    "Nome",
+    "Nombre"
+   ]
+  },
+  {
+   "key": "menu.code",
+   "text": [
+    "Join with a code",
+    "Entrar com código",
+    "Unirse con un código"
+   ]
+  },
+  {
+   "key": "servers.none",
+   "text": [
+    "No servers found",
+    "Nenhum servidor encontrado",
+    "No se encontraron servidores"
+   ]
+  },
+  {
+   "key": "servers.searching",
+   "text": [
+    "Searching for servers on the internet...",
+    "Procurando servidores na internet...",
+    "Buscando servidores en internet..."
+   ]
+  },
+  {
+   "key": "servers.place",
+   "text": [
+    "Where",
+    "Onde",
+    "Dónde"
+   ]
+  },
+  {
+   "key": "servers.internet",
+   "text": [
+    "Internet",
+    "Internet",
+    "Internet"
+   ]
+  },
+  {
+   "key": "servers.local",
+   "text": [
+    "Local",
+    "Local",
+    "Local"
+   ]
+  },
+  {
+   "key": "servers.online",
+   "text": [
+    "Play over the internet",
+    "Jogar pela internet",
+    "Jugar por internet"
+   ]
+  },
+  {
+   "key": "servers.code",
+   "text": [
+    "Code",
+    "Código",
+    "Código"
+   ]
+  },
+  {
+   "key": "pause.code",
+   "text": [
+    "Code for friends: {0}",
+    "Código para amigos: {0}",
+    "Código para amigos: {0}"
+   ]
+  },
+  {
+   "key": "error.online",
+   "text": [
+    "The internet servers are not available.",
+    "Os servidores da internet não estão disponíveis.",
+    "Los servidores de internet no están disponibles."
+   ]
+  },
+  {
+   "key": "error.refused",
+   "text": [
+    "This server could not be joined. It may be full or closed, or the code is wrong.",
+    "Não foi possível entrar neste servidor. Ele pode estar cheio ou fechado, ou o código está errado.",
+    "No se pudo entrar en este servidor. Puede estar lleno o cerrado, o el código es incorrecto."
+   ]
+  },
+  {
+   "key": "error.busy",
+   "text": [
+    "Too many attempts. Wait a moment.",
+    "Muitas tentativas. Espere um momento.",
+    "Demasiados intentos. Espera un momento."
+   ]
+  },
+  {
+   "key": "menu.mods",
+   "text": [
+    "Mods",
+    "Mods",
+    "Mods"
+   ]
+  },
+  {
+   "key": "mods.empty",
+   "text": [
+    "No mods installed. Open the folder and put the mods there, as folders or as .zip files.",
+    "Nenhum mod instalado. Abra a pasta e coloque os mods nela, como pastas ou arquivos .zip.",
+    "No hay mods instalados. Abre la carpeta y pon los mods en ella, como carpetas o archivos .zip."
+   ]
+  },
+  {
+   "key": "mods.warning",
+   "text": [
+    "Mods are programs and can do anything on your computer. Only install mods from people you trust.",
+    "Mods são programas e podem fazer qualquer coisa no seu computador. Só instale mods de quem você confia.",
+    "Los mods son programas y pueden hacer cualquier cosa en tu computadora. Instala solo mods de personas en las que confías."
+   ]
+  },
+  {
+   "key": "mods.paused",
+   "text": [
+    "The game did not start well the last time, so no mod is in use now.",
+    "O jogo não abriu direito da última vez, então nenhum mod está em uso agora.",
+    "El juego no abrió bien la última vez, así que ahora no se usa ningún mod."
+   ]
+  },
+  {
+   "key": "mods.resume",
+   "text": [
+    "Use the mods",
+    "Usar os mods",
+    "Usar los mods"
+   ]
+  },
+  {
+   "key": "mods.folder",
+   "text": [
+    "Open folder",
+    "Abrir pasta",
+    "Abrir carpeta"
+   ]
+  },
+  {
+   "key": "mods.by",
+   "text": [
+    "by {0}",
+    "por {0}",
+    "por {0}"
+   ]
+  },
+  {
+   "key": "mods.active",
+   "text": [
+    "Active mods: {0}",
+    "Mods ativos: {0}",
+    "Mods activos: {0}"
+   ]
+  },
+  {
+   "key": "mods.looks",
+   "text": [
+    "Only you need this mod. It also works on servers without it.",
+    "Só você precisa deste mod. Ele também funciona em servidores que não o usam.",
+    "Solo tú necesitas este mod. También funciona en servidores que no lo usan."
+   ]
+  },
+  {
+   "key": "mods.rules",
+   "text": [
+    "Everyone in the match needs this mod.",
+    "Todos na partida precisam deste mod.",
+    "Todos en la partida necesitan este mod."
+   ]
+  },
+  {
+   "key": "error.mods",
+   "text": [
+    "This server needs mods that you do not have",
+    "Este servidor precisa de mods que você não tem",
+    "Este servidor necesita mods que no tienes"
+   ]
+  },
+  {
+   "key": "mods.installed",
+   "text": [
+    "installed",
+    "instalado",
+    "instalado"
+   ]
+  },
+  {
+   "key": "mods.absent",
+   "text": [
+    "not installed",
+    "não instalado",
+    "no instalado"
+   ]
+  },
+  {
+   "key": "mods.off",
+   "text": [
+    "turned off",
+    "desligado",
+    "apagado"
+   ]
+  },
+  {
+   "key": "mods.have",
+   "text": [
+    "you have version {0}",
+    "você tem a versão {0}",
+    "tienes la versión {0}"
+   ]
+  },
+  {
+   "key": "mods.install",
+   "text": [
+    "Put the mods in the folder and try again. Only install mods from people you trust: they can do anything on your computer.",
+    "Coloque os mods na pasta e tente de novo. Só instale mods de quem você confia: eles podem fazer qualquer coisa no seu computador.",
+    "Pon los mods en la carpeta e inténtalo de nuevo. Instala solo mods de personas en las que confías: pueden hacer cualquier cosa en tu computadora."
+   ]
+  },
+  {
+   "key": "mods.copy",
+   "text": [
+    "Copy list",
+    "Copiar lista",
+    "Copiar lista"
+   ]
+  },
+  {
+   "key": "mods.retry",
+   "text": [
+    "Try again",
+    "Tentar de novo",
+    "Reintentar"
+   ]
+  },
+  {
+   "key": "servers.needs",
+   "text": [
+    "Players will need: {0}",
+    "Os jogadores vão precisar de: {0}",
+    "Los jugadores necesitarán: {0}"
+   ]
+  },
+  {
+   "key": "shop.unknown",
+   "text": [
+    "Item of a mod that is not active",
+    "Item de um mod que não está ativo",
+    "Objeto de un mod que no está activo"
+   ]
+  },
+  {
+   "key": "file.error.read",
+   "text": [
+    "The files cannot be read. {0}",
+    "Não foi possível ler os arquivos. {0}",
+    "No se pueden leer los archivos. {0}"
+   ]
+  },
+  {
+   "key": "file.error.missing",
+   "text": [
+    "This file is missing",
+    "Este arquivo está faltando",
+    "Falta este archivo"
+   ]
+  },
+  {
+   "key": "file.error.json",
+   "text": [
+    "This line is not valid JSON",
+    "Esta linha não é um JSON válido",
+    "Esta línea no es un JSON válido"
+   ]
+  },
+  {
+   "key": "file.error.name",
+   "text": [
+    "\"{0}\" is not known here",
+    "\"{0}\" não é conhecido aqui",
+    "\"{0}\" no se conoce aquí"
+   ]
+  },
+  {
+   "key": "file.error.similar",
+   "text": [
+    "\"{0}\" is not known here. Did you mean \"{1}\"?",
+    "\"{0}\" não é conhecido aqui. Você quis dizer \"{1}\"?",
+    "\"{0}\" no se conoce aquí. ¿Querías decir \"{1}\"?"
+   ]
+  },
+  {
+   "key": "file.error.format",
+   "text": [
+    "Made for a newer version of the game",
+    "Feito para uma versão mais nova do jogo",
+    "Hecho para una versión más nueva del juego"
+   ]
+  },
+  {
+   "key": "mods.error.id",
+   "text": [
+    "The id \"{0}\" is not valid. Use 3 to 40 small letters, digits, \"-\" or \"_\"",
+    "O id \"{0}\" não é válido. Use de 3 a 40 letras minúsculas, números, \"-\" ou \"_\"",
+    "El id \"{0}\" no es válido. Usa de 3 a 40 letras minúsculas, números, \"-\" o \"_\""
+   ]
+  },
+  {
+   "key": "mods.error.requires",
+   "text": [
+    "\"requires\" has to be a list of mod ids",
+    "\"requires\" precisa ser uma lista de ids de mods",
+    "\"requires\" tiene que ser una lista de ids de mods"
+   ]
+  },
+  {
+   "key": "mods.error.needs",
+   "text": [
+    "Needs the mod \"{0}\", which is not active",
+    "Precisa do mod \"{0}\", que não está ativo",
+    "Necesita el mod \"{0}\", que no está activo"
+   ]
+  },
+  {
+   "key": "mods.error.copy",
+   "text": [
+    "Second copy of a mod that is already installed",
+    "Segunda cópia de um mod que já está instalado",
+    "Segunda copia de un mod que ya está instalado"
+   ]
+  },
+  {
+   "key": "file.error.text",
+   "text": [
+    "\"{0}\" has to be a text",
+    "\"{0}\" precisa ser um texto",
+    "\"{0}\" tiene que ser un texto"
+   ]
+  },
+  {
+   "key": "file.error.bool",
+   "text": [
+    "\"{0}\" has to be true or false",
+    "\"{0}\" precisa ser true ou false",
+    "\"{0}\" tiene que ser true o false"
+   ]
+  },
+  {
+   "key": "file.error.number",
+   "text": [
+    "\"{0}\" has to be a number",
+    "\"{0}\" precisa ser um número",
+    "\"{0}\" tiene que ser un número"
+   ]
+  },
+  {
+   "key": "file.error.whole",
+   "text": [
+    "\"{0}\" has to be a whole number",
+    "\"{0}\" precisa ser um número inteiro",
+    "\"{0}\" tiene que ser un número entero"
+   ]
+  },
+  {
+   "key": "file.error.range",
+   "text": [
+    "\"{0}\" has to be between {1} and {2}",
+    "\"{0}\" precisa ficar entre {1} e {2}",
+    "\"{0}\" tiene que estar entre {1} y {2}"
+   ]
+  },
+  {
+   "key": "file.error.color",
+   "text": [
+    "\"{0}\" has to be a colour like \"#FF8800\"",
+    "\"{0}\" precisa ser uma cor como \"#FF8800\"",
+    "\"{0}\" tiene que ser un color como \"#FF8800\""
+   ]
+  },
+  {
+   "key": "file.error.list",
+   "text": [
+    "\"{0}\" has to be a list of {1} numbers",
+    "\"{0}\" precisa ser uma lista de {1} números",
+    "\"{0}\" tiene que ser una lista de {1} números"
+   ]
+  },
+  {
+   "key": "file.error.choice",
+   "text": [
+    "\"{0}\" has to be one of: {1}",
+    "\"{0}\" precisa ser um destes: {1}",
+    "\"{0}\" tiene que ser uno de estos: {1}"
+   ]
+  },
+  {
+   "key": "file.error.value",
+   "text": [
+    "\"{0}\" has a value of the wrong kind",
+    "\"{0}\" tem um valor do tipo errado",
+    "\"{0}\" tiene un valor del tipo equivocado"
+   ]
+  },
+  {
+   "key": "mods.error.item",
+   "text": [
+    "There is no item called \"{0}\"",
+    "Não existe item chamado \"{0}\"",
+    "No existe un objeto llamado \"{0}\""
+   ]
+  },
+  {
+   "key": "mods.error.kind",
+   "text": [
+    "\"{0}\" is not a {1}",
+    "\"{0}\" não é um {1}",
+    "\"{0}\" no es un {1}"
+   ]
+  },
+  {
+   "key": "mods.error.twice",
+   "text": [
+    "The mod adds \"{0}\" twice",
+    "O mod adiciona \"{0}\" duas vezes",
+    "El mod añade \"{0}\" dos veces"
+   ]
+  },
+  {
+   "key": "mods.error.sound",
+   "text": [
+    "There is no sound called \"{0}\"",
+    "Não existe som chamado \"{0}\"",
+    "No existe un sonido llamado \"{0}\""
+   ]
+  },
+  {
+   "key": "mods.error.texture",
+   "text": [
+    "There is no texture called \"{0}\"",
+    "Não existe textura chamada \"{0}\"",
+    "No existe una textura llamada \"{0}\""
+   ]
+  },
+  {
+   "key": "mods.error.code",
+   "text": [
+    "The code of the mod failed. {0}",
+    "O código do mod falhou. {0}",
+    "El código del mod falló. {0}"
+   ]
+  },
+  {
+   "key": "mods.error.source",
+   "text": [
+    "The code of this mod was not compiled yet. A .dll file is missing",
+    "O código deste mod ainda não foi compilado. Falta um arquivo .dll",
+    "El código de este mod aún no fue compilado. Falta un archivo .dll"
+   ]
+  },
+  {
+   "key": "mods.error.empty",
+   "text": [
+    "This mod has neither code (.dll) nor maps",
+    "Este mod não tem código (.dll) nem mapas",
+    "Este mod no tiene código (.dll) ni mapas"
+   ]
+  },
+  {
+   "key": "mods.error.braces",
+   "text": [
+    "Braces can only hold {{0}}, {{1}} or {{2}}",
+    "As chaves só podem conter {{0}}, {{1}} ou {{2}}",
+    "Las llaves solo pueden contener {{0}}, {{1}} o {{2}}"
+   ]
+  },
+  {
+   "key": "file.error.picture",
+   "text": [
+    "This is not a PNG or JPG picture",
+    "Isto não é uma imagem PNG ou JPG",
+    "Esto no es una imagen PNG o JPG"
+   ]
+  },
+  {
+   "key": "file.error.picturesize",
+   "text": [
+    "The picture is larger than {0} pixels",
+    "A imagem tem mais de {0} pixels",
+    "La imagen tiene más de {0} píxeles"
+   ]
+  },
+  {
+   "key": "file.error.sound",
+   "text": [
+    "Sounds have to be .ogg, .wav or .mp3",
+    "Os sons precisam ser .ogg, .wav ou .mp3",
+    "Los sonidos tienen que ser .ogg, .wav o .mp3"
+   ]
+  },
+  {
+   "key": "file.error.glb",
+   "text": [
+    "This model cannot be read. Export it as glTF Binary (.glb)",
+    "Não foi possível ler este modelo. Exporte como glTF Binary (.glb)",
+    "No se puede leer este modelo. Expórtalo como glTF Binary (.glb)"
+   ]
+  },
+  {
+   "key": "file.error.glbextension",
+   "text": [
+    "Export the model without compression ({0})",
+    "Exporte o modelo sem compressão ({0})",
+    "Exporta el modelo sin compresión ({0})"
+   ]
+  },
+  {
+   "key": "file.error.glblink",
+   "text": [
+    "The pictures have to be inside the .glb file",
+    "As imagens precisam estar dentro do arquivo .glb",
+    "Las imágenes tienen que estar dentro del archivo .glb"
+   ]
+  },
+  {
+   "key": "file.error.glbempty",
+   "text": [
+    "There is no mesh in the model",
+    "Não há nenhuma malha no modelo",
+    "No hay ninguna malla en el modelo"
+   ]
+  },
+  {
+   "key": "file.error.glbsize",
+   "text": [
+    "The model has more than {0} vertices",
+    "O modelo tem mais de {0} vértices",
+    "El modelo tiene más de {0} vértices"
+   ]
+  },
+  {
+   "key": "file.error.glbobjects",
+   "text": [
+    "The model has more than {0} objects",
+    "O modelo tem mais de {0} objetos",
+    "El modelo tiene más de {0} objetos"
+   ]
+  },
+  {
+   "key": "file.error.part",
+   "text": [
+    "There is no object called \"{0}\" in the model",
+    "Não existe objeto chamado \"{0}\" no modelo",
+    "No existe un objeto llamado \"{0}\" en el modelo"
+   ]
+  },
+  {
+   "key": "file.error.bundle",
+   "text": [
+    "This asset bundle cannot be read. It has to be made with the same version of Unity as the game",
+    "Não foi possível ler este pacote de assets. Ele precisa ser feito com a mesma versão da Unity do jogo",
+    "No se puede leer este paquete de assets. Tiene que estar hecho con la misma versión de Unity que el juego"
+   ]
+  },
+  {
+   "key": "mods.new",
+   "text": [
+    "New mod",
+    "Criar mod",
+    "Crear mod"
+   ]
+  },
+  {
+   "key": "mods.newname",
+   "text": [
+    "{0}'s mod",
+    "Mod de {0}",
+    "Mod de {0}"
+   ]
+  },
+  {
+   "key": "mods.create",
+   "text": [
+    "Create and open",
+    "Criar e abrir",
+    "Crear y abrir"
+   ]
+  },
+  {
+   "key": "mods.newhelp",
+   "text": [
+    "Creates a small mod in C# with a new weapon, ready to be compiled. The guide in the folder Docs of the project explains the rest.",
+    "Cria um mod pequeno em C# com uma arma nova, pronto para ser compilado. O guia na pasta Docs do projeto explica o resto.",
+    "Crea un mod pequeño en C# con un arma nueva, listo para compilar. La guía en la carpeta Docs del proyecto explica el resto."
+   ]
+  },
+  {
+   "key": "menu.maps",
+   "text": [
+    "Map editor",
+    "Editor de mapas",
+    "Editor de mapas"
+   ]
+  },
+  {
+   "key": "maps.city",
+   "text": [
+    "City",
+    "Cidade",
+    "Ciudad"
+   ]
+  },
+  {
+   "key": "maps.original",
+   "text": [
+    "Map of the game",
+    "Mapa do jogo",
+    "Mapa del juego"
+   ]
+  },
+  {
+   "key": "maps.own",
+   "text": [
+    "Your map",
+    "Seu mapa",
+    "Tu mapa"
+   ]
+  },
+  {
+   "key": "maps.choose",
+   "text": [
+    "Choose the map",
+    "Escolha o mapa",
+    "Elige el mapa"
+   ]
+  },
+  {
+   "key": "maps.play",
+   "text": [
+    "Play",
+    "Jogar",
+    "Jugar"
+   ]
+  },
+  {
+   "key": "maps.new",
+   "text": [
+    "New map",
+    "Novo mapa",
+    "Mapa nuevo"
+   ]
+  },
+  {
+   "key": "maps.newname",
+   "text": [
+    "My map",
+    "Meu mapa",
+    "Mi mapa"
+   ]
+  },
+  {
+   "key": "maps.copyname",
+   "text": [
+    "{0} (copy)",
+    "{0} (cópia)",
+    "{0} (copia)"
+   ]
+  },
+  {
+   "key": "maps.edit",
+   "text": [
+    "Edit",
+    "Editar",
+    "Editar"
+   ]
+  },
+  {
+   "key": "maps.copy",
+   "text": [
+    "Edit a copy",
+    "Editar cópia",
+    "Editar copia"
+   ]
+  },
+  {
+   "key": "maps.unfinished",
+   "text": [
+    "not ready to play",
+    "ainda não dá para jogar",
+    "aún no se puede jugar"
+   ]
+  },
+  {
+   "key": "maps.error.many",
+   "text": [
+    "A map can have {0} objects at most",
+    "Um mapa pode ter no máximo {0} objetos",
+    "Un mapa puede tener {0} objetos como máximo"
+   ]
+  },
+  {
+   "key": "maps.error.kind",
+   "text": [
+    "This object needs one of these names: {0}",
+    "Este objeto precisa de um destes nomes: {0}",
+    "Este objeto necesita uno de estos nombres: {0}"
+   ]
+  },
+  {
+   "key": "maps.error.piece",
+   "text": [
+    "There is no piece called \"{0}\"",
+    "Não existe nenhuma peça chamada \"{0}\"",
+    "No existe ninguna pieza llamada \"{0}\""
+   ]
+  },
+  {
+   "key": "maps.error.place",
+   "text": [
+    "This object has no place (\"at\")",
+    "Este objeto não tem posição (\"at\")",
+    "Este objeto no tiene posición (\"at\")"
+   ]
+  },
+  {
+   "key": "maps.error.far",
+   "text": [
+    "Too far away. The limits are {0} m to each side and heights from {1} to {2} m",
+    "Longe demais. Os limites são {0} m para cada lado e alturas de {1} a {2} m",
+    "Demasiado lejos. Los límites son {0} m a cada lado y alturas de {1} a {2} m"
+   ]
+  },
+  {
+   "key": "error.map",
+   "text": [
+    "This map could not be loaded",
+    "Não foi possível carregar este mapa",
+    "No se pudo cargar este mapa"
+   ]
+  },
+  {
+   "key": "servers.map",
+   "text": [
+    "Map",
+    "Mapa",
+    "Mapa"
+   ]
+  },
+  {
+   "key": "servers.usedmap",
+   "text": [
+    "Map: {0}",
+    "Mapa: {0}",
+    "Mapa: {0}"
+   ]
+  },
+  {
+   "key": "mods.maps",
+   "text": [
+    "Others only need this mod to play on its maps.",
+    "Os outros só precisam deste mod para jogar nos mapas dele.",
+    "Los demás solo necesitan este mod para jugar en sus mapas."
+   ]
+  },
+  {
+   "key": "mods.sent",
+   "text": [
+    "Nobody else needs this mod. Its maps are sent to the players who join.",
+    "Ninguém mais precisa deste mod. Os mapas dele são enviados para quem entra.",
+    "Nadie más necesita este mod. Sus mapas se envían a quienes entran."
+   ]
+  },
+  {
+   "key": "pause.editor",
+   "text": [
+    "Back to the editor",
+    "Voltar ao editor",
+    "Volver al editor"
+   ]
+  },
+  {
+   "key": "editor.exit",
+   "text": [
+    "Leave",
+    "Sair",
+    "Salir"
+   ]
+  },
+  {
+   "key": "editor.save",
+   "text": [
+    "Save (Ctrl+S)",
+    "Salvar (Ctrl+S)",
+    "Guardar (Ctrl+S)"
+   ]
+  },
+  {
+   "key": "editor.saved",
+   "text": [
+    "Map saved",
+    "Mapa salvo",
+    "Mapa guardado"
+   ]
+  },
+  {
+   "key": "editor.notsaved",
+   "text": [
+    "The map could not be saved",
+    "Não foi possível salvar o mapa",
+    "No se pudo guardar el mapa"
+   ]
+  },
+  {
+   "key": "editor.undo",
+   "text": [
+    "Undo (Ctrl+Z)",
+    "Desfazer (Ctrl+Z)",
+    "Deshacer (Ctrl+Z)"
+   ]
+  },
+  {
+   "key": "editor.redo",
+   "text": [
+    "Redo (Ctrl+Y)",
+    "Refazer (Ctrl+Y)",
+    "Rehacer (Ctrl+Y)"
+   ]
+  },
+  {
+   "key": "editor.move",
+   "text": [
+    "Move (1)",
+    "Mover (1)",
+    "Mover (1)"
+   ]
+  },
+  {
+   "key": "editor.turn",
+   "text": [
+    "Turn (2)",
+    "Girar (2)",
+    "Girar (2)"
+   ]
+  },
+  {
+   "key": "editor.resize",
+   "text": [
+    "Resize (3)",
+    "Mudar tamanho (3)",
+    "Cambiar tamaño (3)"
+   ]
+  },
+  {
+   "key": "editor.free",
+   "text": [
+    "free",
+    "livre",
+    "libre"
+   ]
+  },
+  {
+   "key": "editor.step",
+   "text": [
+    "Step of the movement",
+    "Passo do movimento",
+    "Paso del movimiento"
+   ]
+  },
+  {
+   "key": "editor.angle",
+   "text": [
+    "Step of the rotation",
+    "Passo do giro",
+    "Paso del giro"
+   ]
+  },
+  {
+   "key": "editor.grid",
+   "text": [
+    "Grid",
+    "Grade",
+    "Cuadrícula"
+   ]
+  },
+  {
+   "key": "editor.marks",
+   "text": [
+    "Areas and lamps",
+    "Áreas e lâmpadas",
+    "Áreas y lámparas"
+   ]
+  },
+  {
+   "key": "editor.walkable",
+   "text": [
+    "Where zombies can walk",
+    "Onde os zumbis andam",
+    "Por dónde andan los zombis"
+   ]
+  },
+  {
+   "key": "editor.night",
+   "text": [
+    "See it at night",
+    "Ver de noite",
+    "Ver de noche"
+   ]
+  },
+  {
+   "key": "editor.settings",
+   "text": [
+    "Map settings",
+    "Dados do mapa",
+    "Datos del mapa"
+   ]
+  },
+  {
+   "key": "editor.check",
+   "text": [
+    "Check the map",
+    "Verificar o mapa",
+    "Revisar el mapa"
+   ]
+  },
+  {
+   "key": "editor.help",
+   "text": [
+    "Help (F1)",
+    "Ajuda (F1)",
+    "Ayuda (F1)"
+   ]
+  },
+  {
+   "key": "editor.play",
+   "text": [
+    "Try the map (F5)",
+    "Testar o mapa (F5)",
+    "Probar el mapa (F5)"
+   ]
+  },
+  {
+   "key": "editor.playanyway",
+   "text": [
+    "Play anyway",
+    "Jogar mesmo assim",
+    "Jugar de todos modos"
+   ]
+  },
+  {
+   "key": "editor.search",
+   "text": [
+    "Search",
+    "Buscar",
+    "Buscar"
+   ]
+  },
+  {
+   "key": "lamp.Point",
+   "text": [
+    "Lamp",
+    "Lâmpada",
+    "Lámpara"
+   ]
+  },
+  {
+   "key": "lamp.Cone",
+   "text": [
+    "Spotlight",
+    "Holofote",
+    "Foco"
+   ]
+  },
+  {
+   "key": "lamp.effect.Steady",
+   "text": [
+    "Steady light",
+    "Luz constante",
+    "Luz constante"
+   ]
+  },
+  {
+   "key": "lamp.effect.Flicker",
+   "text": [
+    "Flickers",
+    "Falhando",
+    "Parpadea"
+   ]
+  },
+  {
+   "key": "lamp.effect.Pulse",
+   "text": [
+    "Pulses",
+    "Pulsando",
+    "Pulsa"
+   ]
+  },
+  {
+   "key": "editor.count",
+   "text": [
+    "{0} objects",
+    "{0} objetos",
+    "{0} objetos"
+   ]
+  },
+  {
+   "key": "editor.full",
+   "text": [
+    "A map can have {0} objects at most",
+    "Um mapa pode ter no máximo {0} objetos",
+    "Un mapa puede tener {0} objetos como máximo"
+   ]
+  },
+  {
+   "key": "editor.position",
+   "text": [
+    "Place",
+    "Posição",
+    "Posición"
+   ]
+  },
+  {
+   "key": "editor.rotation",
+   "text": [
+    "Rotation",
+    "Giro",
+    "Giro"
+   ]
+  },
+  {
+   "key": "editor.scale",
+   "text": [
+    "Scale",
+    "Escala",
+    "Escala"
+   ]
+  },
+  {
+   "key": "editor.size",
+   "text": [
+    "Size",
+    "Tamanho",
+    "Tamaño"
+   ]
+  },
+  {
+   "key": "editor.paint",
+   "text": [
+    "Colours: {0}",
+    "Cores: {0}",
+    "Colores: {0}"
+   ]
+  },
+  {
+   "key": "editor.range",
+   "text": [
+    "Range",
+    "Alcance",
+    "Alcance"
+   ]
+  },
+  {
+   "key": "editor.power",
+   "text": [
+    "Strength",
+    "Força",
+    "Fuerza"
+   ]
+  },
+  {
+   "key": "editor.cone",
+   "text": [
+    "Angle",
+    "Abertura",
+    "Apertura"
+   ]
+  },
+  {
+   "key": "editor.softness",
+   "text": [
+    "Soft edge",
+    "Suavizar",
+    "Suavizar"
+   ]
+  },
+  {
+   "key": "editor.nightonly",
+   "text": [
+    "Only at night",
+    "Só à noite",
+    "Solo de noche"
+   ]
+  },
+  {
+   "key": "editor.hue",
+   "text": [
+    "Hue",
+    "Matiz",
+    "Tono"
+   ]
+  },
+  {
+   "key": "editor.strength",
+   "text": [
+    "Colour",
+    "Cor",
+    "Color"
+   ]
+  },
+  {
+   "key": "editor.light",
+   "text": [
+    "Light",
+    "Brilho",
+    "Brillo"
+   ]
+  },
+  {
+   "key": "editor.code",
+   "text": [
+    "Code",
+    "Código",
+    "Código"
+   ]
+  },
+  {
+   "key": "editor.duplicate",
+   "text": [
+    "Copy here (Ctrl+D)",
+    "Duplicar (Ctrl+D)",
+    "Duplicar (Ctrl+D)"
+   ]
+  },
+  {
+   "key": "editor.drop",
+   "text": [
+    "Drop to the ground (G)",
+    "Soltar no chão (G)",
+    "Soltar al suelo (G)"
+   ]
+  },
+  {
+   "key": "editor.focus",
+   "text": [
+    "Look at it (F)",
+    "Olhar para ele (F)",
+    "Mirarlo (F)"
+   ]
+  },
+  {
+   "key": "editor.delete",
+   "text": [
+    "Delete (Del)",
+    "Apagar (Del)",
+    "Borrar (Supr)"
+   ]
+  },
+  {
+   "key": "editor.close",
+   "text": [
+    "Close",
+    "Fechar",
+    "Cerrar"
+   ]
+  },
+  {
+   "key": "editor.show",
+   "text": [
+    "Show",
+    "Mostrar",
+    "Mostrar"
+   ]
+  },
+  {
+   "key": "editor.unsaved",
+   "text": [
+    "Save the changes first?",
+    "Salvar as mudanças antes?",
+    "¿Guardar los cambios antes?"
+   ]
+  },
+  {
+   "key": "editor.savequit",
+   "text": [
+    "Save",
+    "Salvar",
+    "Guardar"
+   ]
+  },
+  {
+   "key": "editor.discard",
+   "text": [
+    "Do not save",
+    "Não salvar",
+    "No guardar"
+   ]
+  },
+  {
+   "key": "editor.stay",
+   "text": [
+    "Cancel",
+    "Cancelar",
+    "Cancelar"
+   ]
+  },
+  {
+   "key": "editor.name",
+   "text": [
+    "Name",
+    "Nome",
+    "Nombre"
+   ]
+  },
+  {
+   "key": "editor.description",
+   "text": [
+    "Description",
+    "Descrição",
+    "Descripción"
+   ]
+  },
+  {
+   "key": "editor.hour",
+   "text": [
+    "Time",
+    "Horário",
+    "Hora"
+   ]
+  },
+  {
+   "key": "editor.gamehour",
+   "text": [
+    "As in the city",
+    "Igual ao da cidade",
+    "Como en la ciudad"
+   ]
+  },
+  {
+   "key": "editor.ownhour",
+   "text": [
+    "Starts at",
+    "Começa às",
+    "Empieza a las"
+   ]
+  },
+  {
+   "key": "editor.hourstays",
+   "text": [
+    "The time does not pass",
+    "O tempo não passa",
+    "El tiempo no pasa"
+   ]
+  },
+  {
+   "key": "editor.hint.select",
+   "text": [
+    "Click: select  ·  Drag: move  ·  Shift: add  ·  Right button: look around  ·  W A S D: fly  ·  F1: help",
+    "Clique: selecionar  ·  Arrastar: mover  ·  Shift: somar  ·  Botão direito: olhar  ·  W A S D: voar  ·  F1: ajuda",
+    "Clic: seleccionar  ·  Arrastrar: mover  ·  Shift: sumar  ·  Botón derecho: mirar  ·  W A S D: volar  ·  F1: ayuda"
+   ]
+  },
+  {
+   "key": "editor.hint.place",
+   "text": [
+    "Click: place  ·  R: turn  ·  Alt: without steps  ·  Esc: stop",
+    "Clique: colocar  ·  R: girar  ·  Alt: sem passos  ·  Esc: parar",
+    "Clic: colocar  ·  R: girar  ·  Alt: sin pasos  ·  Esc: parar"
+   ]
+  },
+  {
+   "key": "editor.hint.draw",
+   "text": [
+    "Click: place  ·  Drag: draw from corner to corner, the wheel sets the height  ·  R: turn  ·  Esc: stop",
+    "Clique: colocar  ·  Arrastar: desenhar de canto a canto, a roda muda a altura  ·  R: girar  ·  Esc: parar",
+    "Clic: colocar  ·  Arrastrar: dibujar de esquina a esquina, la rueda cambia la altura  ·  R: girar  ·  Esc: parar"
+   ]
+  },
+  {
+   "key": "editor.key.look",
+   "text": [
+    "Right button",
+    "Botão direito",
+    "Botón derecho"
+   ]
+  },
+  {
+   "key": "editor.key.wheel",
+   "text": [
+    "Wheel",
+    "Roda do mouse",
+    "Rueda del ratón"
+   ]
+  },
+  {
+   "key": "editor.key.arrows",
+   "text": [
+    "Arrows, Page Up/Down",
+    "Setas, Page Up/Down",
+    "Flechas, Re Pág/Av Pág"
+   ]
+  },
+  {
+   "key": "editor.key.add",
+   "text": [
+    "Shift + click",
+    "Shift + clique",
+    "Shift + clic"
+   ]
+  },
+  {
+   "key": "editor.do.look",
+   "text": [
+    "Look around while it is held. The wheel then changes the speed.",
+    "Olhar em volta enquanto estiver apertado. A roda muda a velocidade.",
+    "Mirar alrededor mientras se mantiene. La rueda cambia la velocidad."
+   ]
+  },
+  {
+   "key": "editor.do.move",
+   "text": [
+    "Fly. Shift flies faster.",
+    "Voar. Shift voa mais rápido.",
+    "Volar. Shift vuela más rápido."
+   ]
+  },
+  {
+   "key": "editor.do.wheel",
+   "text": [
+    "Go closer or away. Press it to slide the view.",
+    "Aproximar ou afastar. Aperte a roda para deslizar a vista.",
+    "Acercar o alejar. Pulsa la rueda para deslizar la vista."
+   ]
+  },
+  {
+   "key": "editor.do.focus",
+   "text": [
+    "Look at the selected objects",
+    "Olhar para os objetos selecionados",
+    "Mirar los objetos seleccionados"
+   ]
+  },
+  {
+   "key": "editor.do.handles",
+   "text": [
+    "Move, turn, resize",
+    "Mover, girar, mudar tamanho",
+    "Mover, girar, cambiar tamaño"
+   ]
+  },
+  {
+   "key": "editor.do.turn",
+   "text": [
+    "Turn by 45 degrees. Shift turns back.",
+    "Girar 45 graus. Com Shift, gira ao contrário.",
+    "Girar 45 grados. Con Shift, gira al revés."
+   ]
+  },
+  {
+   "key": "editor.do.nudge",
+   "text": [
+    "Move by one step",
+    "Mover um passo",
+    "Mover un paso"
+   ]
+  },
+  {
+   "key": "editor.do.drop",
+   "text": [
+    "Drop to the ground",
+    "Soltar no chão",
+    "Soltar al suelo"
+   ]
+  },
+  {
+   "key": "editor.do.add",
+   "text": [
+    "Add to the selection. Drag to select with a frame.",
+    "Somar à seleção. Arraste para selecionar com um quadro.",
+    "Sumar a la selección. Arrastra para seleccionar con un marco."
+   ]
+  },
+  {
+   "key": "editor.do.free",
+   "text": [
+    "Move without steps while it is held",
+    "Mover sem passos enquanto estiver apertado",
+    "Mover sin pasos mientras se mantiene"
+   ]
+  },
+  {
+   "key": "editor.do.copy",
+   "text": [
+    "Copy, paste, duplicate",
+    "Copiar, colar, duplicar",
+    "Copiar, pegar, duplicar"
+   ]
+  },
+  {
+   "key": "editor.do.delete",
+   "text": [
+    "Delete",
+    "Apagar",
+    "Borrar"
+   ]
+  },
+  {
+   "key": "editor.do.undo",
+   "text": [
+    "Undo, redo",
+    "Desfazer, refazer",
+    "Deshacer, rehacer"
+   ]
+  },
+  {
+   "key": "editor.do.save",
+   "text": [
+    "Save",
+    "Salvar",
+    "Guardar"
+   ]
+  },
+  {
+   "key": "editor.do.play",
+   "text": [
+    "Try the map in a match",
+    "Testar o mapa em uma partida",
+    "Probar el mapa en una partida"
+   ]
+  },
+  {
+   "key": "editor.about.Players",
+   "text": [
+    "Players appear here. Every map needs one.",
+    "Os jogadores aparecem aqui. Todo mapa precisa de uma.",
+    "Los jugadores aparecen aquí. Todo mapa necesita una."
+   ]
+  },
+  {
+   "key": "editor.about.Zombies",
+   "text": [
+    "Zombies appear here, on ground where they can walk. Every map needs one.",
+    "Os zumbis aparecem aqui, em chão onde eles conseguem andar. Todo mapa precisa de uma.",
+    "Los zombis aparecen aquí, en suelo por el que puedan andar. Todo mapa necesita una."
+   ]
+  },
+  {
+   "key": "editor.about.Items",
+   "text": [
+    "Weapons and items appear here during the match.",
+    "Armas e itens aparecem aqui durante a partida.",
+    "Las armas y objetos aparecen aquí durante la partida."
+   ]
+  },
+  {
+   "key": "editor.about.Supplies",
+   "text": [
+    "Supply boxes fall here from the sky. Leave the sky above it free.",
+    "As caixas de suprimentos caem do céu aqui. Deixe o céu livre em cima dela.",
+    "Las cajas de suministros caen aquí del cielo. Deja libre el cielo encima."
+   ]
+  },
+  {
+   "key": "editor.about.Ladder",
+   "text": [
+    "Players climb here. It is invisible, so put it in front of something that looks like a ladder.",
+    "Os jogadores sobem por aqui. Ela é invisível, então coloque na frente de algo que pareça uma escada.",
+    "Los jugadores suben por aquí. Es invisible, así que ponla delante de algo que parezca una escalera."
+   ]
+  },
+  {
+   "key": "check.good",
+   "text": [
+    "Everything is ready. Have fun!",
+    "Tudo pronto. Divirta-se!",
+    "Todo listo. ¡A disfrutar!"
+   ]
+  },
+  {
+   "key": "check.noplayers",
+   "text": [
+    "There is no area for the players",
+    "Falta uma área para os jogadores",
+    "Falta un área para los jugadores"
+   ]
+  },
+  {
+   "key": "check.nozombies",
+   "text": [
+    "There is no area for the zombies",
+    "Falta uma área para os zumbis",
+    "Falta un área para los zombis"
+   ]
+  },
+  {
+   "key": "check.noitems",
+   "text": [
+    "There is no area for items, so none will appear",
+    "Não há área de itens, então nenhum vai aparecer",
+    "No hay área de objetos, así que no aparecerá ninguno"
+   ]
+  },
+  {
+   "key": "check.nosupplies",
+   "text": [
+    "There is no area for supplies, so no boxes will fall",
+    "Não há área de suprimentos, então nenhuma caixa vai cair",
+    "No hay área de suministros, así que no caerán cajas"
+   ]
+  },
+  {
+   "key": "check.playerfall",
+   "text": [
+    "Players can fall here, part of the area has no ground",
+    "Os jogadores podem cair aqui, parte da área não tem chão",
+    "Los jugadores pueden caerse aquí, parte del área no tiene suelo"
+   ]
+  },
+  {
+   "key": "check.itemfall",
+   "text": [
+    "Items will fall off the map here",
+    "Os itens vão cair para fora do mapa aqui",
+    "Los objetos se caerán del mapa aquí"
+   ]
+  },
+  {
+   "key": "check.zombieground",
+   "text": [
+    "Zombies cannot appear here, they need ground where they can walk",
+    "Os zumbis não conseguem aparecer aqui, eles precisam de chão onde andar",
+    "Los zombis no pueden aparecer aquí, necesitan suelo por el que andar"
+   ]
+  },
+  {
+   "key": "check.unreachable",
+   "text": [
+    "Zombies from here have no way to the players",
+    "Os zumbis daqui não têm caminho até os jogadores",
+    "Los zombis de aquí no tienen camino hasta los jugadores"
+   ]
+  },
+  {
+   "key": "check.lamps",
+   "text": [
+    "So many lamps can make the game slow",
+    "Tantas lâmpadas podem deixar o jogo lento",
+    "Tantas lámparas pueden hacer lento el juego"
+   ]
+  },
+  {
+   "key": "pieces.Blocks",
+   "text": [
+    "Blocks",
+    "Blocos",
+    "Bloques"
+   ]
+  },
+  {
+   "key": "pieces.Areas",
+   "text": [
+    "Areas",
+    "Áreas",
+    "Áreas"
+   ]
+  },
+  {
+   "key": "pieces.Buildings",
+   "text": [
+    "Buildings",
+    "Prédios",
+    "Edificios"
+   ]
+  },
+  {
+   "key": "pieces.Fences",
+   "text": [
+    "Fences",
+    "Cercas",
+    "Vallas"
+   ]
+  },
+  {
+   "key": "pieces.Street",
+   "text": [
+    "Street",
+    "Rua",
+    "Calle"
+   ]
+  },
+  {
+   "key": "pieces.Nature",
+   "text": [
+    "Nature",
+    "Natureza",
+    "Naturaleza"
+   ]
+  },
+  {
+   "key": "pieces.Objects",
+   "text": [
+    "Objects",
+    "Objetos",
+    "Objetos"
+   ]
+  },
+  {
+   "key": "pieces.Mods",
+   "text": [
+    "Mods",
+    "Mods",
+    "Mods"
+   ]
+  },
+  {
+   "key": "block.Box",
+   "text": [
+    "Block",
+    "Bloco",
+    "Bloque"
+   ]
+  },
+  {
+   "key": "block.Ramp",
+   "text": [
+    "Ramp",
+    "Rampa",
+    "Rampa"
+   ]
+  },
+  {
+   "key": "block.Stairs",
+   "text": [
+    "Stairs",
+    "Escadaria",
+    "Escalones"
+   ]
+  },
+  {
+   "key": "block.Cylinder",
+   "text": [
+    "Cylinder",
+    "Cilindro",
+    "Cilindro"
+   ]
+  },
+  {
+   "key": "surface.Default",
+   "text": [
+    "Stone and earth",
+    "Pedra e terra",
+    "Piedra y tierra"
+   ]
+  },
+  {
+   "key": "surface.Metal",
+   "text": [
+    "Metal",
+    "Metal",
+    "Metal"
+   ]
+  },
+  {
+   "key": "surface.Wood",
+   "text": [
+    "Wood",
+    "Madeira",
+    "Madera"
+   ]
+  },
+  {
+   "key": "area.Players",
+   "text": [
+    "Players",
+    "Jogadores",
+    "Jugadores"
+   ]
+  },
+  {
+   "key": "area.Zombies",
+   "text": [
+    "Zombies",
+    "Zumbis",
+    "Zombis"
+   ]
+  },
+  {
+   "key": "area.Items",
+   "text": [
+    "Items",
+    "Itens",
+    "Objetos"
+   ]
+  },
+  {
+   "key": "area.Supplies",
+   "text": [
+    "Supplies",
+    "Suprimentos",
+    "Suministros"
+   ]
+  },
+  {
+   "key": "area.Ladder",
+   "text": [
+    "Climbing area",
+    "Área de escalar",
+    "Área para trepar"
+   ]
+  },
+  {
+   "key": "piece.SmallHouse_Flat",
+   "text": [
+    "Small house, flat roof",
+    "Casinha de teto reto",
+    "Casita de techo plano"
+   ]
+  },
+  {
+   "key": "piece.SmallHouse_Shed",
+   "text": [
+    "Small house, sloped roof",
+    "Casinha de teto inclinado",
+    "Casita de techo inclinado"
+   ]
+  },
+  {
+   "key": "piece.House_Garage",
+   "text": [
+    "House with garage",
+    "Casa com garagem",
+    "Casa con garaje"
+   ]
+  },
+  {
+   "key": "piece.House_RoofHatch",
+   "text": [
+    "House with roof hatch",
+    "Casa com alçapão",
+    "Casa con trampilla"
+   ]
+  },
+  {
+   "key": "piece.House_TwoStorey",
+   "text": [
+    "Two-storey house",
+    "Casa de dois andares",
+    "Casa de dos plantas"
+   ]
+  },
+  {
+   "key": "piece.ApartmentBlock",
+   "text": [
+    "Apartment block",
+    "Prédio de apartamentos",
+    "Bloque de pisos"
+   ]
+  },
+  {
+   "key": "piece.ClosedBlock_A",
+   "text": [
+    "Closed building A",
+    "Prédio fechado A",
+    "Edificio cerrado A"
+   ]
+  },
+  {
+   "key": "piece.ClosedBlock_B",
+   "text": [
+    "Closed building B",
+    "Prédio fechado B",
+    "Edificio cerrado B"
+   ]
+  },
+  {
+   "key": "piece.ClosedBlock_C",
+   "text": [
+    "Closed building C",
+    "Prédio fechado C",
+    "Edificio cerrado C"
+   ]
+  },
+  {
+   "key": "piece.Office",
+   "text": [
+    "Office",
+    "Escritório",
+    "Oficina"
+   ]
+  },
+  {
+   "key": "piece.Supermarket",
+   "text": [
+    "Supermarket",
+    "Supermercado",
+    "Supermercado"
+   ]
+  },
+  {
+   "key": "piece.SupermarketWall",
+   "text": [
+    "Wall of the supermarket",
+    "Muro do supermercado",
+    "Muro del supermercado"
+   ]
+  },
+  {
+   "key": "piece.PoliceStation",
+   "text": [
+    "Police station",
+    "Delegacia",
+    "Comisaría"
+   ]
+  },
+  {
+   "key": "piece.MilitaryBarrack",
+   "text": [
+    "Military barrack",
+    "Quartel",
+    "Cuartel"
+   ]
+  },
+  {
+   "key": "piece.Watchtower",
+   "text": [
+    "Watchtower",
+    "Torre de vigia",
+    "Torre de vigilancia"
+   ]
+  },
+  {
+   "key": "piece.Fence_Low",
+   "text": [
+    "Low fence",
+    "Cerca baixa",
+    "Valla baja"
+   ]
+  },
+  {
+   "key": "piece.Fence_Low_Short",
+   "text": [
+    "Short low fence",
+    "Cerca baixa curta",
+    "Valla baja corta"
+   ]
+  },
+  {
+   "key": "piece.PerimeterWall",
+   "text": [
+    "Perimeter wall",
+    "Muro externo",
+    "Muro exterior"
+   ]
+  },
+  {
+   "key": "piece.Sidewalk",
+   "text": [
+    "Sidewalk",
+    "Calçada",
+    "Acera"
+   ]
+  },
+  {
+   "key": "piece.StreetLamp",
+   "text": [
+    "Street lamp",
+    "Poste de luz",
+    "Farola"
+   ]
+  },
+  {
+   "key": "piece.Sign_Stop",
+   "text": [
+    "Stop sign",
+    "Placa de pare",
+    "Señal de stop"
+   ]
+  },
+  {
+   "key": "piece.Sign_TurnRight",
+   "text": [
+    "Turn right sign",
+    "Placa de vire à direita",
+    "Señal de giro a la derecha"
+   ]
+  },
+  {
+   "key": "piece.WaitingBench",
+   "text": [
+    "Waiting bench",
+    "Banco de espera",
+    "Banco de espera"
+   ]
+  },
+  {
+   "key": "piece.Tree_Large",
+   "text": [
+    "Large tree",
+    "Árvore grande",
+    "Árbol grande"
+   ]
+  },
+  {
+   "key": "piece.Tree_Small",
+   "text": [
+    "Small tree",
+    "Árvore pequena",
+    "Árbol pequeño"
+   ]
+  },
+  {
+   "key": "piece.TreePlanter",
+   "text": [
+    "Tree planter",
+    "Canteiro de árvore",
+    "Jardinera"
+   ]
+  },
+  {
+   "key": "piece.Water",
+   "text": [
+    "Water",
+    "Água",
+    "Agua"
+   ]
+  },
+  {
+   "key": "piece.Ladder_OneStorey",
+   "text": [
+    "Short ladder",
+    "Escada curta",
+    "Escalera corta"
+   ]
+  },
+  {
+   "key": "piece.Ladder_TwoStorey",
+   "text": [
+    "Long ladder",
+    "Escada longa",
+    "Escalera larga"
+   ]
+  },
+  {
+   "key": "piece.ShippingContainer",
+   "text": [
+    "Container",
+    "Contêiner",
+    "Contenedor"
+   ]
+  },
+  {
+   "key": "piece.StoreCounter",
+   "text": [
+    "Counter",
+    "Balcão",
+    "Mostrador"
+   ]
+  },
+  {
+   "key": "piece.StoreShelf",
+   "text": [
+    "Shelf",
+    "Prateleira",
+    "Estantería"
+   ]
+  },
+  {
+   "key": "piece.WaterTank",
+   "text": [
+    "Water tank",
+    "Caixa d'água",
+    "Tanque de agua"
+   ]
+  },
+  {
+   "key": "piece.WoodChair",
+   "text": [
+    "Wooden chair",
+    "Cadeira de madeira",
+    "Silla de madera"
+   ]
+  },
+  {
+   "key": "piece.WoodCrate",
+   "text": [
+    "Wooden crate",
+    "Caixote de madeira",
+    "Caja de madera"
+   ]
+  },
+  {
+   "key": "piece.WoodPlankPile",
+   "text": [
+    "Pile of planks",
+    "Pilha de tábuas",
+    "Pila de tablas"
+   ]
+  }
+ ]
+}

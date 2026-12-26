@@ -1,0 +1,105 @@
+/* Sizes and positions are in units of a screen 720 units high. */
+
+/* Life and stamina. The bar pictures have four pixels for every unit. */
+.life-bar, .stamina-bar, .meter-bar, .throw-bar, .revive, .revive-bar { -unity-slice-left: 16; -unity-slice-right: 16; -unity-slice-top: 1; -unity-slice-bottom: 1; -unity-slice-scale: 0.25px; }
+.life-bar { position: absolute; left: 5px; bottom: 10px; width: 210px; height: 20px; background-image: url("../Icons/Hud/UI_Bar_Life.png"); }
+.life-back { opacity: 0.6; background-image: url("../Icons/Hud/UI_Bar_Back.png"); }
+.life-text { position: absolute; bottom: 9px; font-size: 20px; color: rgb(217, 0, 0); }
+.stamina-bar { position: absolute; left: 5px; bottom: 30px; width: 210px; height: 10px; background-image: url("../Icons/Hud/UI_Bar_Stamina.png"); }
+.stance { position: absolute; left: 5px; bottom: 42px; width: 48px; height: 61px; background-repeat: no-repeat; background-position: left bottom; background-size: auto; }
+.meter-icon { position: absolute; left: 55px; width: 24px; height: 19px; background-repeat: no-repeat; -unity-background-scale-mode: scale-to-fit; }
+.meter-bar { position: absolute; left: 85px; width: 10px; height: 10px; background-image: url("../Icons/Hud/UI_Bar_Meter.png"); }
+.noise-icon { bottom: 65px; }
+.noise-bar { bottom: 69px; }
+.sight-icon { bottom: 45px; height: 13px; }
+.sight-bar { bottom: 46px; }
+
+/* Weapon */
+.weapon-name { position: absolute; right: 10px; bottom: 3px; font-size: 20px; color: rgb(1, 190, 0); }
+.weapon-loaded { position: absolute; right: 55px; bottom: 33px; font-size: 20px; color: rgb(1, 190, 0); }
+.weapon-reserve { position: absolute; left: 100%; margin-left: -50px; bottom: 34px; font-size: 15px; color: rgb(0, 255, 41); }
+.hud-slots { position: absolute; right: 4px; top: 50%; margin-top: -175px; }
+.hud-slots > .slot {
+    width: 96px; height: 33px; margin: 0 0 2px 0; background-color: rgba(0, 0, 0, 0);
+    background-image: url("../Icons/Hud/UI_Slot_Fade.png"); -unity-background-image-tint-color: rgba(255, 255, 255, 0.1);
+}
+.hud-slots > .slot > .slot-icon { height: 33px; opacity: 0.6; }
+.hud-slots > .slot--selected { -unity-background-image-tint-color: rgba(255, 255, 255, 0.3); }
+.hud-slots > .slot--selected > .slot-icon { opacity: 1; }
+
+/* Centre of the view */
+.centre { position: absolute; left: 50%; top: 50%; translate: -50% -50%; }
+.dot { width: 16px; height: 16px; opacity: 0.4; background-image: url("../Icons/Hud/UI_Dot.svg"); }
+.crosshair { position: absolute; width: 32px; height: 32px; translate: -50% -50%; background-image: url("../Icons/Hud/UI_Crosshair.svg"); }
+.hit-marker { width: 32px; height: 32px; background-image: url("../Icons/Hud/UI_HitMarker.svg"); -unity-background-image-tint-color: rgb(255, 0, 0); }
+.interact { width: 32px; height: 32px; }
+
+/* The picture holds the lens only. Four black areas, slightly under its rim, cover the rest of the screen. */
+.scope-lens { position: absolute; left: 50%; top: 121.8px; width: 500.4px; height: 500.4px; margin-left: -250.2px; background-image: url("../Icons/Hud/UI_Scope.svg"); }
+.scope-shade { position: absolute; left: 0; right: 0; top: 0; bottom: 0; background-color: rgb(0, 0, 0); }
+.scope-shade--top { bottom: auto; height: 125px; }
+.scope-shade--bottom { top: 619px; }
+.scope-shade--left { right: 50%; margin-right: 247px; }
+.scope-shade--right { left: 50%; margin-left: 247px; }
+.bleeding { background-color: rgb(255, 0, 0); }
+.splash { position: absolute; }
+
+/* Texts */
+.clock { position: absolute; left: 0; right: 0; top: 10px; height: 40px; -unity-text-align: middle-center; color: rgb(255, 235, 4); font-size: 24px; }
+.big-message { position: absolute; left: 0; right: 0; top: 50%; translate: 0 -50%; -unity-text-align: middle-center; font-size: 80px; color: rgb(184, 0, 0); -unity-font: url("../Fonts/Hud_Title.ttf"); -unity-font-definition: none; }
+.notice { position: absolute; left: 0; right: 0; top: 50%; translate: 0 -50%; -unity-text-align: middle-center; font-size: 24px; }
+/* Leaves the crosshair, or the bar of a revive, free. */
+.notice--start { margin-top: -75px; }
+.notice--revive { margin-top: -25px; }
+.pickup { position: absolute; left: 0; right: 0; top: 50%; translate: 0 -50%; -unity-text-align: middle-center; font-size: 24px; }
+.tag { position: absolute; font-size: 15px; -unity-text-align: middle-center; translate: -50% -50%; }
+.revive { width: 510px; height: 20px; background-image: url("../Icons/Hud/UI_Bar_Back.png"); }
+.revive-bar { height: 100%; background-image: url("../Icons/Hud/UI_Bar_Revive.png"); }
+.throw-bar { position: absolute; left: 50%; bottom: 36px; translate: -50% 0; height: 9px; opacity: 0.4; background-image: url("../Icons/Hud/UI_Bar_Throw.png"); }
+
+.chat { position: absolute; left: 5px; top: 25px; width: 520px; }
+.chat-line { font-size: 12px; white-space: normal; }
+.chat-input { position: absolute; left: -2px; top: -22px; margin: 0; width: 320px; height: 20px; flex-grow: 0; font-size: 12px; }
+
+/* List of players */
+.scoreboard { position: absolute; left: 50%; top: 50%; width: 620px; height: 500px; margin: -270px 0 0 -310px; background-color: rgba(0, 0, 0, 0.4); font-size: 15px; color: rgb(228, 228, 228); }
+.score-title { height: 35px; margin: 0 10px; flex-direction: row; border-bottom-width: 1px; border-bottom-color: rgb(255, 255, 255); }
+.score-title > .unity-label { width: 50%; margin: 5px 0 2px 0; padding-left: 30px; -unity-text-align: middle-left; }
+.score-title > .score-wave { border-left-width: 1px; border-left-color: rgb(255, 255, 255); }
+.score-row { height: 27px; margin: 0 10px; flex-direction: row; border-bottom-width: 1px; border-bottom-color: rgba(255, 255, 255, 0.2); }
+.score-row > .unity-label { padding-left: 10px; -unity-text-align: middle-left; border-left-width: 1px; border-left-color: rgba(255, 255, 255, 0.5); }
+.score-row > .score-id { width: 30px; padding-left: 4px; border-left-width: 0; }
+.score-row > .score-name { width: 290px; padding-left: 5px; overflow: hidden; }
+.score-row > .score-kills { width: 90px; }
+.score-row > .score-money { width: 130px; }
+.score-row > .score-ping { width: 60px; }
+.score-row--header { height: 25px; border-bottom-color: rgb(255, 255, 255); }
+.score-row--header > .unity-label { border-left-color: rgba(255, 255, 255, 0); }
+.score-row--local { background-color: rgba(255, 255, 255, 0.12); }
+.score-row--dead { color: rgb(200, 70, 70); }
+
+/* Inventory */
+.inventory { position: absolute; left: 50%; top: 50%; width: 460px; height: 280px; margin: -180px 0 0 -230px; background-color: rgba(0, 0, 0, 0.7); }
+.inventory-title { height: 30px; padding-bottom: 5px; -unity-text-align: middle-center; font-size: 20px; color: rgb(255, 235, 4); background-color: rgba(255, 255, 255, 0.1); }
+.inventory-divider { position: absolute; left: 190px; top: 50px; width: 1px; height: 195px; background-color: rgba(255, 255, 255, 0.4); }
+.equipment { position: absolute; left: 30px; top: 60px; width: 140px; }
+.equipment-row { height: 61px; flex-direction: row; flex-wrap: wrap; align-content: flex-start; }
+.equipment-icon { width: 33px; height: 33px; margin-right: 7px; align-items: center; justify-content: center; background-color: rgba(255, 255, 255, 0.1); }
+.equipment-icon > .picture { width: 28px; height: 28px; opacity: 0.2; -unity-background-scale-mode: scale-to-fit; }
+.equipment-slot { width: 96px; height: 33px; background-color: rgba(255, 255, 255, 0.1); }
+.equipment-state { width: 136px; height: 12px; margin-top: 5px; background-color: rgba(255, 255, 255, 0.1); }
+.inventory > .slots { position: absolute; left: 210px; top: 60px; flex-direction: row; }
+.inventory .slot { width: 96px; margin: 0 19px 2px 0; background-color: rgba(255, 255, 255, 0.1); }
+.inventory .slot:hover { background-color: rgba(255, 255, 255, 0.2); }
+.inventory .slot--selected { background-color: rgba(255, 0, 0, 0.4); }
+.slot-amount { position: absolute; left: 0; bottom: 0; font-size: 14px; color: rgb(230, 230, 230); }
+
+/* Buttons over the match */
+.pause { align-items: center; justify-content: center; }
+.pause-title { font-size: 30px; margin-bottom: 6px; -unity-text-align: middle-center; color: rgb(217, 0, 0); }
+.pause-code { font-size: 20px; margin-bottom: 14px; -unity-text-align: middle-center; color: rgb(255, 235, 4); }
+.pause-answers { flex-direction: row; }
+.pause-button { width: 400px; height: 32px; margin: 0 0 3px 0; padding: 0; font-size: 30px; -unity-text-align: middle-center; color: rgb(183, 0, 0); background-color: rgba(0, 0, 0, 0); border-width: 0; }
+.pause-button:hover { color: rgb(255, 42, 42); }
+.pause-button:active { color: rgb(255, 225, 225); }
+.pause-answers > .pause-button { width: 90px; }

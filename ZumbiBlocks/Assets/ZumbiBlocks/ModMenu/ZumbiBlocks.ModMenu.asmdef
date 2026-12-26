@@ -1,0 +1,7 @@
+{
+    "name": "ZumbiBlocks.ModMenu",
+    "rootNamespace": "ZumbiBlocks.ModMenu",
+    "references": ["ZumbiBlocks.Core", "ZumbiBlocks.Data", "ZumbiBlocks.Maps", "ZumbiBlocks.Mods", "ZumbiBlocks.Gameplay", "Unity.Netcode.Runtime", "Unity.InputSystem"],
+    "autoReferenced": false,
+    "defineConstraints": ["UNITY_EDITOR"]
+}

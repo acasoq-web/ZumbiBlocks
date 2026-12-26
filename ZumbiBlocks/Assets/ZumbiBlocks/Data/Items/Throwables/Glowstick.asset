@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 188852d4d51e80848a1b52fe2a687b5a, type: 3}
+  m_Name: Glowstick
+  m_EditorClassIdentifier: ZumbiBlocks.Data::ZumbiBlocks.Data.ThrowableDefinition
+  <Key>k__BackingField: Glowstick
+  <DisplayName>k__BackingField: Glowstick
+  <Icon>k__BackingField: {fileID: 2800000, guid: ca29aa389a7c2274589a3d8503fbf808, type: 3}
+  <Model>k__BackingField: {fileID: 919132149155446097, guid: a7eef32d03d15da4e97326a64a68fb83, type: 3}
+  <Price>k__BackingField: 750
+  <SellPrice>k__BackingField: 180
+  <HoldClip>k__BackingField: A_Upper_Syringe_Idle
+  <GripSide>k__BackingField: 0
+  <ThrowSpeed>k__BackingField: 24
+  <Explodes>k__BackingField: 0
+  <FuseTime>k__BackingField: 0
+  <Blast>k__BackingField:
+    damage: 0
+    radius: 0
+    push: 0
+    effect: Fx_Explosion
+  <EmitsLight>k__BackingField: 1
+  <LightColor>k__BackingField: {r: 0.537, g: 1, b: 0.54, a: 1}
+  <LightIntensity>k__BackingField: 2
+  <LightRange>k__BackingField: 35
+  <GroundLifetime>k__BackingField: 180
+  <BeltLifetime>k__BackingField: 180
+  <BurnEffect>k__BackingField: 

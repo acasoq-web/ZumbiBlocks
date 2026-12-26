@@ -1,0 +1,26 @@
+{
+  "name": "ContainerPort",
+  "rootNamespace": "ContainerPort",
+  "references": [
+    "ZumbiBlocks.Core",
+    "ZumbiBlocks.Data",
+    "ZumbiBlocks.Maps",
+    "ZumbiBlocks.Mods",
+    "ZumbiBlocks.Gameplay",
+    "ZumbiBlocks.UI",
+    "Unity.Netcode.Runtime",
+    "Unity.Collections",
+    "Unity.InputSystem",
+    "Unity.RenderPipelines.Core.Runtime",
+    "Unity.RenderPipelines.Universal.Runtime"
+  ],
+  "overrideReferences": true,
+  "precompiledReferences": [
+    "0Harmony.dll",
+    "Newtonsoft.Json.dll"
+  ],
+  "autoReferenced": false,
+  "defineConstraints": [
+    "UNITY_EDITOR || ZUMBIBLOCKS_MODS"
+  ]
+}

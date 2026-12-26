@@ -1,0 +1,57 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bab3384893853e54b82b52936af950a8, type: 3}
+  m_Name: AppearancePalette
+  m_EditorClassIdentifier: ZumbiBlocks.Data::ZumbiBlocks.Data.AppearancePalette
+  <Skins>k__BackingField:
+  - {r: 1, g: 0.802, b: 0.61, a: 1}
+  - {r: 0.809, g: 0.577, b: 0.262, a: 1}
+  - {r: 0.309, g: 0.218, b: 0.095, a: 1}
+  <Shirts>k__BackingField:
+  - {r: 0.297, g: 0.175, b: 0.507, a: 1}
+  - {r: 0.507, g: 0.175, b: 0.052, a: 1}
+  - {r: 0.274, g: 0.249, b: 0, a: 1}
+  - {r: 0.023, g: 0, b: 0.301, a: 1}
+  - {r: 0, g: 0.048, b: 1, a: 1}
+  - {r: 1, g: 0, b: 0, a: 1}
+  - {r: 1, g: 1, b: 1, a: 1}
+  - {r: 1, g: 0.931, b: 0, a: 1}
+  - {r: 0, g: 1, b: 0.09, a: 1}
+  - {r: 0.051, g: 0.051, b: 0.051, a: 1}
+  - {r: 1, g: 0.517, b: 0, a: 1}
+  - {r: 1, g: 0, b: 0.972, a: 1}
+  - {r: 0.584, g: 0, b: 0.75, a: 1}
+  <Hairs>k__BackingField:
+  - {r: 0.846, g: 0.721, b: 0.025, a: 1}
+  - {r: 0.618, g: 0.474, b: 0.095, a: 1}
+  - {r: 0.044, g: 0.044, b: 0.044, a: 1}
+  - {r: 0.265, g: 0.137, b: 0, a: 1}
+  - {r: 0.64, g: 0.199, b: 0, a: 1}
+  <Beards>k__BackingField:
+  - {fileID: 919132149155446097, guid: 7d896dbbcb24e094ab81e348035c3e7f, type: 3}
+  - {fileID: 919132149155446097, guid: d3ddcc3a1ca056e4ca0560d181882d57, type: 3}
+  - {fileID: 919132149155446097, guid: 1820b05fdd9242049bfaa68cb3ff2134, type: 3}
+  - {fileID: 919132149155446097, guid: f61a81b9e4e98df4caf42d30afbf1f31, type: 3}
+  - {fileID: 919132149155446097, guid: fc315e153621f0e47a43ffeee75b87a6, type: 3}
+  - {fileID: 919132149155446097, guid: fd9156352ded7d84ea720fe8211f1d2d, type: 3}
+  <ZombieSkins>k__BackingField:
+  - {r: 0.442, g: 0.458, b: 0.136, a: 1}
+  - {r: 0.312, g: 0.41, b: 0.341, a: 1}
+  - {r: 0.56, g: 0.332, b: 0.246, a: 1}
+  - {r: 1, g: 0.997, b: 0.478, a: 1}
+  <ZombieShirts>k__BackingField:
+  - {r: 0.274, g: 0.182, b: 0.186, a: 1}
+  - {r: 0.328, g: 0.336, b: 0.296, a: 1}
+  - {r: 0.089, g: 0.233, b: 0.239, a: 1}
+  - {r: 0.108, g: 0.201, b: 0.089, a: 1}
+  - {r: 0.274, g: 0.249, b: 0, a: 1}
+  - {r: 0.127, g: 0.127, b: 0.127, a: 1}

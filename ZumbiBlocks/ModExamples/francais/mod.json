@@ -1,0 +1,8 @@
+{
+  "id": "francais",
+  "name": "Français",
+  "version": "2.0",
+  "author": "ZumbiBlocks",
+  "description": "Adds a language to the game. Texts that are not translated yet stay in English.",
+  "clientSide": true
+}

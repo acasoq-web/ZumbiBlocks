@@ -1,0 +1,38 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3c148423e9cd1fb43bf04ce3d831feb7, type: 3}
+  m_Name: Flashlight
+  m_EditorClassIdentifier: ZumbiBlocks.Data::ZumbiBlocks.Data.MeleeDefinition
+  <Key>k__BackingField: Flashlight
+  <DisplayName>k__BackingField: Weak FlashLight
+  <Icon>k__BackingField: {fileID: 2800000, guid: bdc6bc6f80e23be4daa57cde8357f884, type: 3}
+  <Model>k__BackingField: {fileID: 919132149155446097, guid: 563bf65af8d25a64abf7555d91703ae1, type: 3}
+  <Price>k__BackingField: 500
+  <SellPrice>k__BackingField: 125
+  <HoldClip>k__BackingField: A_Upper_Flashlight_Idle
+  <GripSide>k__BackingField: 0
+  <Beam>k__BackingField:
+    color: {r: 1, g: 1, b: 1, a: 1}
+    intensity: 2.48
+    range: 45.2
+    angle: 54.2
+    core: 0.745
+    origin: {x: 0, y: -0.317, z: -0.047}
+    direction: {x: 0, y: -1, z: 0}
+  <Damage>k__BackingField: 15
+  <DamageVariation>k__BackingField: 10
+  <Range>k__BackingField: 1.5
+  <Blunt>k__BackingField: 1
+  <SwingDuration>k__BackingField: 0.45
+  <HitMoment>k__BackingField: 0.225
+  <AttackClip>k__BackingField: A_Upper_Flashlight_Attack
+  <AttackClipSpeed>k__BackingField: 3.5

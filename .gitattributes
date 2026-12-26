@@ -1,0 +1,17 @@
+* text=auto eol=lf
+*.png binary
+*.jpg binary
+*.wav binary
+*.ogg binary
+*.mp3 binary
+*.fbx binary
+*.blend binary
+*.dll binary
+*.ttf binary
+*.otf binary
+*.pdf binary
+*.zip binary
+*.mp4 binary
+site/public/** linguist-generated
+# The project is kept byte by byte: players compare mods by a fingerprint of their files.
+ZumbiBlocks/** -text

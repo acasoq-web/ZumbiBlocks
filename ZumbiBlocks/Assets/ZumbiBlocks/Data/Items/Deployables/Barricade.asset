@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 25cce6ed2ef91da498b7e87c407ab3ed, type: 3}
+  m_Name: Barricade
+  m_EditorClassIdentifier: ZumbiBlocks.Data::ZumbiBlocks.Data.DeployableDefinition
+  <Key>k__BackingField: Barricade
+  <DisplayName>k__BackingField: GroundBarricade
+  <Icon>k__BackingField: {fileID: 2800000, guid: 52005b032383f534da4411d05321e87d, type: 3}
+  <Model>k__BackingField: {fileID: 919132149155446097, guid: 09022525b308f24409820ffb7d16a1cf, type: 3}
+  <Price>k__BackingField: 0
+  <SellPrice>k__BackingField: 0
+  <HoldClip>k__BackingField: A_Upper_Deployable_Idle
+  <GripSide>k__BackingField: 0
+  <PlacedPrefab>k__BackingField: {fileID: 510504996917662462, guid: b716b17197ef09943bc7fdbcdefb57ca, type: 3}
+  <PreviewModel>k__BackingField: {fileID: 919132149155446097, guid: 9f6b88489385f9748a11905776ebe254, type: 3}
+  <PreviewOffset>k__BackingField: {x: -0, y: 0.69085884, z: -0}
+  <Clearance>k__BackingField:
+    m_Center: {x: 0, y: 0.95, z: 0}
+    m_Extent: {x: 0.86, y: 0.95, z: 0.26}
+  <PlacementHeight>k__BackingField: 0.7
+  <PlacementTime>k__BackingField: 1.1

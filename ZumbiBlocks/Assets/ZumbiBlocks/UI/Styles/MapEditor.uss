@@ -1,0 +1,86 @@
+/* Map editor: compact dark panels around the scene, with the red edges and yellow marks of the menu. */
+.ed-bar {
+    position: absolute; left: 0; right: 0; top: 0; height: 42px; flex-direction: row; align-items: center; padding: 0 4px;
+    background-color: rgba(0, 0, 0, 0.85); border-bottom-width: 1px; border-bottom-color: rgb(255, 0, 0);
+}
+.ed-panel { position: absolute; top: 48px; bottom: 32px; background-color: rgba(0, 0, 0, 0.8); border-width: 1px; border-color: rgba(255, 0, 0, 0.7); padding: 6px; }
+.ed-pieces { left: 6px; width: 262px; }
+.ed-inspector { right: 6px; width: 262px; bottom: auto; max-height: 636px; }
+.ed-hint {
+    position: absolute; left: 0; right: 0; bottom: 0; height: 26px; font-size: 13px; -unity-text-align: middle-center;
+    background-color: rgba(0, 0, 0, 0.75); -unity-font: url("../Fonts/Hud_Medium.ttf");
+}
+.ed-message {
+    position: absolute; top: 52px; left: 50%; translate: -50% 0; padding: 6px 18px; font-size: 16px; color: rgb(255, 235, 4);
+    background-color: rgba(0, 0, 0, 0.85); border-width: 1px; border-color: rgb(255, 0, 0);
+}
+.ed-frame { position: absolute; border-width: 1px; border-color: rgb(255, 235, 4); background-color: rgba(255, 235, 4, 0.12); }
+
+/* Tools */
+.ed-icon { width: 34px; height: 34px; margin: 0 1px; padding: 0; border-width: 1px; border-radius: 3px; border-color: rgba(0, 0, 0, 0); background-color: rgba(0, 0, 0, 0); align-items: center; justify-content: center; }
+.ed-icon:hover { background-color: rgba(255, 255, 255, 0.18); }
+.ed-icon:disabled { opacity: 0.3; }
+.ed-icon-picture { width: 24px; height: 24px; }
+.ed-active { border-color: rgb(255, 235, 4); background-color: rgba(255, 235, 4, 0.2); }
+.ed-play { background-color: rgba(30, 140, 30, 0.75); width: 44px; }
+.ed-play:hover { background-color: rgb(40, 180, 40); }
+.ed-space { width: 1px; height: 26px; margin: 0 7px; background-color: rgba(255, 255, 255, 0.25); }
+.ed-fill { flex-grow: 1; }
+.ed-name { max-width: 190px; margin: 0 8px; color: rgb(255, 235, 4); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-size: 15px; }
+.ed-tip {
+    position: absolute; top: 38px; left: 0; padding: 3px 8px; font-size: 13px; color: rgb(255, 255, 255); white-space: nowrap;
+    background-color: rgb(0, 0, 0); border-width: 1px; border-color: rgba(255, 255, 255, 0.4); -unity-font: url("../Fonts/Hud_Medium.ttf");
+}
+.ed-tip--left { left: auto; right: 0; }
+.ed-picker { flex-direction: row; align-items: center; height: 28px; margin: 2px; background-color: rgba(255, 255, 255, 0.08); border-width: 1px; border-color: rgba(255, 255, 255, 0.25); }
+.ed-picker-value { min-width: 52px; flex-grow: 1; font-size: 14px; -unity-text-align: middle-center; }
+.ed-picker-arrow { width: 24px; height: 26px; margin: 0; padding: 0; border-width: 0; font-size: 15px; background-color: rgba(0, 0, 0, 0); color: rgb(255, 90, 70); }
+.ed-picker-arrow:hover { color: rgb(255, 200, 180); }
+.ed-button { height: 28px; margin: 2px; padding: 0 12px; font-size: 14px; border-width: 1px; border-radius: 0; border-color: rgba(255, 0, 0, 0.8); background-color: rgba(60, 0, 0, 0.8); color: rgb(255, 255, 255); }
+.ed-button:hover { background-color: rgb(130, 10, 10); }
+
+/* Pieces */
+.ed-search { height: 28px; margin: 0 2px 4px 2px; flex-grow: 0; flex-shrink: 0; font-size: 14px; }
+.ed-tabs { flex-direction: row; flex-wrap: wrap; flex-shrink: 0; margin-bottom: 4px; }
+.ed-tab { width: 78px; height: 25px; padding: 0; font-size: 12px; background-color: rgba(255, 255, 255, 0.06); border-color: rgba(255, 255, 255, 0.2); }
+.ed-tab.ed-active { border-color: rgb(255, 235, 4); color: rgb(255, 235, 4); background-color: rgba(255, 235, 4, 0.15); }
+.ed-scroll { flex-shrink: 1; flex-grow: 0; }
+.ed-tiles { flex-direction: row; flex-wrap: wrap; }
+.ed-tile { width: 108px; height: 98px; margin: 2px; padding: 2px; border-width: 1px; border-radius: 0; border-color: rgba(255, 255, 255, 0.2); background-color: rgba(255, 255, 255, 0.16); align-items: center; justify-content: flex-start; }
+.ed-tile:hover { background-color: rgba(255, 255, 255, 0.3); }
+.ed-tile.ed-active { border-color: rgb(255, 235, 4); background-color: rgba(255, 235, 4, 0.2); }
+.ed-tile-picture { width: 100px; height: 66px; -unity-background-scale-mode: scale-to-fit; }
+.ed-tile-icon { width: 46px; height: 46px; margin: 10px 0; }
+.ed-tile-name { width: 102px; height: 26px; font-size: 11px; white-space: normal; -unity-text-align: middle-center; overflow: hidden; -unity-font: url("../Fonts/Hud_Medium.ttf"); }
+
+/* Values */
+.ed-title { font-size: 17px; color: rgb(255, 235, 4); -unity-text-align: middle-center; margin-bottom: 6px; white-space: normal; flex-shrink: 0; }
+.ed-row { flex-direction: row; align-items: center; min-height: 28px; flex-shrink: 0; }
+.ed-caption { width: 62px; font-size: 13px; flex-shrink: 0; }
+.ed-number { flex-grow: 1; flex-basis: 0; height: 24px; margin: 1px; font-size: 13px; }
+.ed-number .unity-base-text-field__input { padding: 1px 3px; }
+.ed-text { height: 26px; margin: 1px; font-size: 14px; }
+.ed-slider { flex-grow: 1; margin: 0 4px; }
+.ed-slider .unity-base-slider__dragger { width: 12px; height: 16px; margin-top: -7px; background-image: none; background-color: rgb(255, 235, 4); }
+.ed-swatches { flex-direction: row; flex-wrap: wrap; margin: 4px 0; }
+.ed-swatch { width: 23px; height: 20px; margin: 1px 2px; padding: 0; border-width: 1px; border-radius: 0; border-color: rgba(255, 255, 255, 0.35); }
+.ed-swatch:hover { border-color: rgb(255, 235, 4); }
+.ed-sample { width: 40px; height: 22px; border-width: 1px; border-color: rgba(255, 255, 255, 0.5); }
+.ed-commands { flex-direction: row; justify-content: center; margin-top: 6px; flex-shrink: 0; }
+.ed-note { font-size: 13px; white-space: normal; margin: 4px 2px; -unity-font: url("../Fonts/Hud_Medium.ttf"); }
+
+/* Windows */
+.ed-cover { background-color: rgba(0, 0, 0, 0.55); align-items: center; justify-content: center; }
+.ed-window { width: 580px; padding: 16px 20px; background-color: rgba(10, 6, 6, 0.97); border-width: 2px; border-color: rgb(255, 0, 0); }
+.ed-window .ed-title { font-size: 21px; margin-bottom: 12px; }
+.ed-window .ed-caption { width: 110px; font-size: 14px; }
+.ed-window .ed-row .ed-picker { flex-grow: 1; flex-basis: 0; margin-left: 1px; }
+.ed-buttons { flex-direction: row; justify-content: center; margin-top: 14px; }
+.ed-buttons .ed-button { height: 34px; min-width: 120px; font-size: 16px; margin: 0 6px; }
+.ed-long { height: 70px; white-space: normal; }
+.ed-hour { width: 52px; -unity-text-align: middle-right; }
+.ed-keys { width: 200px; font-size: 14px; color: rgb(255, 235, 4); -unity-text-align: middle-right; margin-right: 16px; }
+.ed-help { flex-grow: 1; flex-basis: 0; font-size: 14px; white-space: normal; }
+.ed-good { color: rgb(60, 255, 60); -unity-text-align: middle-center; font-size: 16px; }
+.ed-bad { color: rgb(255, 80, 60); }
+.ed-warning { color: rgb(255, 200, 60); }

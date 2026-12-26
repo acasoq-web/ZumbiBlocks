@@ -1,0 +1,9 @@
+{
+    "name": "ZumbiBlocks.ModMenu.Tests",
+    "rootNamespace": "ZumbiBlocks.ModMenu.Tests",
+    "references": ["ZumbiBlocks.Core", "ZumbiBlocks.Data", "ZumbiBlocks.Gameplay", "ZumbiBlocks.ModMenu", "ZumbiBlocks.Tests.PlayMode", "Unity.Netcode.Runtime", "Unity.InputSystem", "UnityEngine.TestRunner", "UnityEditor.TestRunner"],
+    "overrideReferences": true,
+    "precompiledReferences": ["nunit.framework.dll"],
+    "autoReferenced": false,
+    "defineConstraints": ["UNITY_INCLUDE_TESTS", "UNITY_EDITOR"]
+}

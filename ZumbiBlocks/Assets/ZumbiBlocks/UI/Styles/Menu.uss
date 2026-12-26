@@ -1,0 +1,89 @@
+.menu { flex-direction: row; }
+
+/* Panel with the logo, the character and the money */
+.side { width: 222px; height: 100%; border-right-width: 1px; border-right-color: rgba(255, 255, 255, 0.5); }
+.side > .logo { position: absolute; left: 10px; top: 10px; width: 202px; height: 123px; background-image: url("../Icons/Hud/UI_Logo.png"); }
+.side > .build { position: absolute; left: 0; right: 0; top: 137px; font-size: 13px; -unity-text-align: middle-center; }
+.side-box {
+    position: absolute; left: 10px; width: 200px; height: 34px; -unity-text-align: middle-left; padding-left: 12px; color: rgb(255, 235, 4);
+    background-color: rgba(0, 0, 0, 0.7); border-width: 1px; border-color: rgb(255, 0, 0); border-top-left-radius: 7px; border-bottom-right-radius: 7px;
+}
+.side-name { top: 168px; }
+.side-price { top: 480px; }
+.side-money { top: 516px; }
+.price-buy { color: rgb(255, 60, 40); }
+.price-sell { color: rgb(60, 255, 60); }
+.side-flags { position: absolute; left: 6px; bottom: 8px; flex-direction: row; }
+.side-hint { position: absolute; left: 10px; bottom: 46px; font-size: 14px; }
+
+/* Current screen */
+.content { flex-grow: 1; }
+.column { flex-grow: 1; align-items: center; justify-content: center; }
+.authors { position: absolute; right: 8px; bottom: 4px; align-items: flex-end; font-size: 13px; opacity: 0.7; }
+
+/* Equipment */
+.slot { flex-shrink: 0; }
+.slots { flex-direction: row; justify-content: center; }
+.slots-title { width: 250px; -unity-text-align: middle-center; margin-bottom: 6px; }
+.item-name { height: 32px; margin-top: 10px; color: rgb(255, 235, 4); -unity-text-align: middle-center; }
+
+/* Tables: shop and server list */
+.table { background-color: rgba(0, 0, 0, 0.65); border-width: 1px; border-color: rgb(255, 0, 0); }
+.table-header { height: 30px; flex-shrink: 0; flex-direction: row; align-items: center; border-bottom-width: 1px; border-bottom-color: rgb(255, 0, 0); padding-right: 20px; }
+.row { height: 38px; flex-direction: row; align-items: center; margin-bottom: 2px; background-color: rgba(255, 255, 255, 0.04); }
+.row:hover { background-color: rgba(255, 255, 255, 0.15); }
+.row--selected { background-color: rgba(255, 60, 30, 0.35); }
+.cell { padding: 0 10px; border-right-width: 1px; border-right-color: rgba(255, 255, 255, 0.2); height: 100%; -unity-text-align: middle-left; justify-content: center; }
+.cell-icon { width: 170px; }
+.cell-icon > .slot-icon { width: 96px; height: 32px; }
+.cell-name { width: 220px; flex-shrink: 1; }
+.cell-price { width: 160px; color: rgb(255, 235, 4); }
+.shop { flex-grow: 1; margin: 5px; }
+.shop > .table { flex-grow: 1; flex-basis: 0; min-height: 0; }
+.shop-bottom { height: 240px; flex-shrink: 0; flex-direction: row; justify-content: center; align-items: center; }
+.shop-equipment { width: 250px; height: 228px; align-items: center; justify-content: center; background-color: rgba(255, 255, 255, 0.03); margin-right: 30px; }
+.shop-actions { justify-content: center; }
+
+.stats { position: absolute; left: 12px; top: 558px; }
+.stat { height: 20px; flex-direction: row; align-items: center; }
+.stat > .stat-name { width: 42px; font-size: 14px; color: rgb(255, 235, 4); }
+.stat-block { width: 5px; height: 10px; margin-right: 1px; background-color: rgb(60, 220, 40); }
+.stat-block--strong { background-color: rgb(255, 120, 20); }
+
+.servers { width: 760px; height: 420px; margin-bottom: 10px; }
+.servers .cell-number { width: 46px; }
+.servers .cell-server { flex-grow: 1; width: 100px; }
+.servers .cell-players { width: 114px; }
+.servers .cell-place { width: 100px; }
+.servers .cell-lock { width: 40px; align-items: center; border-right-width: 0; }
+.lock { width: 13px; height: 16px; background-image: url("../Icons/Hud/UI_Lock.svg"); }
+.server-tools { flex-direction: row; align-items: center; }
+.tool { width: 50px; height: 41px; margin: 0 6px; padding: 0; border-width: 0; background-color: rgba(0, 0, 0, 0); -unity-background-image-tint-color: rgb(255, 90, 70); }
+.tool:hover { -unity-background-image-tint-color: rgb(255, 200, 180); }
+
+.key-list { align-items: flex-start; margin-bottom: 20px; }
+.key-list > .unity-label { margin: 3px; }
+
+/* Mods */
+.mods { width: 700px; height: 430px; margin-bottom: 6px; }
+.mods--short { height: 300px; }
+.mods-empty { margin: 40px 60px; align-self: center; }
+.mods-active { position: absolute; left: 8px; bottom: 4px; font-size: 13px; opacity: 0.7; }
+.mod-row { height: 64px; flex-shrink: 0; padding: 0 10px 0 8px; }
+.mod-picture { width: 48px; height: 48px; flex-shrink: 0; margin-right: 12px; align-items: center; justify-content: center; background-color: rgba(255, 60, 30, 0.2); -unity-background-scale-mode: scale-and-crop; }
+.mod-letter { font-size: 26px; color: rgb(255, 235, 4); }
+.mod-texts { flex-grow: 1; flex-basis: 0; justify-content: center; overflow: hidden; }
+.mod-name { font-size: 18px; color: rgb(255, 235, 4); }
+.mod-details { font-size: 13px; margin-top: 3px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.mod-row--off .mod-picture, .mod-row--off .mod-texts { opacity: 0.45; }
+.mod-installed { color: rgb(60, 255, 60); }
+.mod-switch { width: 96px; height: 32px; margin: 0 0 0 10px; padding: 0; border-width: 1px; border-radius: 0; border-color: rgb(128, 128, 128); background-color: rgba(0, 0, 0, 0.7); color: rgb(160, 160, 160); }
+.mod-switch--on { border-color: rgb(60, 255, 60); color: rgb(60, 255, 60); }
+.mod-switch:hover { background-color: rgba(255, 255, 255, 0.15); }
+.mod-options { width: 100%; max-height: 420px; margin-bottom: 12px; }
+.mod-options .unity-scroll-view__content-container { align-items: center; }
+.mod-description { height: 62px; font-size: 15px; }
+.servers .cell-mods { width: 70px; }
+.servers .cell-map { width: 165px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.language { width: 32px; height: 32px; margin: 0 4px; padding: 0; font-size: 14px; border-width: 1px; border-radius: 0; border-color: rgba(255, 255, 255, 0.5); background-color: rgba(0, 0, 0, 0.6); color: rgb(255, 255, 255); }
+.language:hover { background-color: rgba(255, 255, 255, 0.2); }

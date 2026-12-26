@@ -1,0 +1,64 @@
+/* Dark side window with red marks, the colours of the game interface. */
+.mod-root { font-size: 14px; color: rgb(240, 240, 240); }
+.mod-root .unity-label { padding: 0; margin: 0; }
+
+.mod-window {
+    position: absolute; left: 14px; top: 14px; bottom: 14px; width: 660px; flex-direction: row;
+    background-color: rgba(12, 12, 14, 0.93); border-width: 1px; border-color: rgb(150, 20, 20);
+}
+.mod-side { width: 140px; background-color: rgba(0, 0, 0, 0.45); padding: 8px 0; }
+.mod-name { font-size: 18px; color: rgb(255, 60, 50); -unity-text-align: middle-center; margin-bottom: 10px; }
+.mod-hint { font-size: 12px; color: rgb(150, 150, 150); -unity-text-align: middle-center; margin-top: 10px; }
+.mod-tab {
+    height: 34px; margin: 0; padding: 0 0 0 12px; border-width: 0; border-left-width: 3px; border-color: rgba(0, 0, 0, 0); border-radius: 0;
+    background-color: rgba(0, 0, 0, 0); color: rgb(200, 200, 200); font-size: 14px; -unity-text-align: middle-left;
+}
+.mod-tab:hover { background-color: rgba(255, 255, 255, 0.08); }
+.mod-tab.mod-on { border-left-color: rgb(255, 60, 50); background-color: rgba(255, 60, 50, 0.16); color: rgb(255, 255, 255); }
+.mod-content { flex-grow: 1; flex-shrink: 1; flex-basis: 0; }
+.mod-page { flex-grow: 1; padding: 10px 6px 10px 14px; }
+
+.mod-section { margin: 0 8px 16px 0; }
+.mod-title { font-size: 16px; color: rgb(255, 215, 60); margin-bottom: 6px; }
+.mod-note { color: rgb(185, 185, 185); white-space: normal; margin: 2px 0 6px 0; }
+.mod-row { flex-direction: row; align-items: center; min-height: 28px; margin: 2px 0; }
+.mod-wrap { flex-wrap: wrap; }
+.mod-caption { width: 240px; }
+.mod-search { width: 76px; }
+
+.mod-toggle {
+    flex-direction: row; align-items: center; height: 28px; margin: 2px 0; padding: 0 10px; border-width: 0; border-radius: 3px;
+    background-color: rgba(255, 255, 255, 0.06); color: rgb(225, 225, 225); font-size: 14px;
+}
+.mod-toggle:hover { background-color: rgba(255, 255, 255, 0.14); }
+.mod-toggle > .unity-label { flex-grow: 1; -unity-text-align: middle-left; }
+.mod-toggle > .mod-key { flex-grow: 0; font-size: 12px; color: rgb(150, 150, 150); margin-right: 12px; }
+.mod-toggle > .mod-state { flex-grow: 0; width: 84px; -unity-text-align: middle-right; color: rgb(140, 140, 140); font-size: 12px; }
+.mod-toggle.mod-on { background-color: rgba(40, 150, 60, 0.32); }
+.mod-toggle.mod-on > .mod-state { color: rgb(110, 255, 130); }
+
+.mod-button {
+    height: 26px; margin: 2px 5px 2px 0; padding: 0 10px; border-width: 0; border-radius: 3px;
+    background-color: rgba(200, 35, 30, 0.5); color: rgb(255, 255, 255); font-size: 13px;
+}
+.mod-button:hover { background-color: rgba(235, 50, 40, 0.75); }
+.mod-button:active { background-color: rgb(255, 90, 70); }
+.mod-button.mod-on { background-color: rgba(40, 150, 60, 0.75); }
+
+.mod-grid { flex-direction: row; flex-wrap: wrap; margin-top: 4px; }
+.mod-item {
+    width: 111px; height: 62px; margin: 0 5px 5px 0; padding: 3px; border-width: 0; border-radius: 3px; align-items: center;
+    background-color: rgba(255, 255, 255, 0.08); color: rgb(225, 225, 225); font-size: 12px;
+}
+.mod-item:hover { background-color: rgba(235, 50, 40, 0.45); }
+.mod-icon { width: 96px; height: 32px; margin-bottom: 3px; }
+
+.mod-window .unity-base-slider { flex-grow: 1; margin: 0 12px 0 4px; }
+
+.mod-canvas { position: absolute; left: 0; right: 0; top: 0; bottom: 0; overflow: hidden; }
+.mod-label { position: absolute; translate: -50% -100%; -unity-text-align: lower-center; font-size: 13px; text-shadow: 1px 1px 0 rgb(0, 0, 0); }
+.mod-info {
+    position: absolute; right: 10px; top: 60px; font-size: 13px; white-space: normal; max-width: 420px;
+    background-color: rgba(0, 0, 0, 0.6); padding: 6px 10px;
+}
+.mod-active { position: absolute; left: 0; right: 0; bottom: 4px; -unity-text-align: lower-center; font-size: 12px; color: rgb(120, 255, 140); text-shadow: 1px 1px 0 rgb(0, 0, 0); }

@@ -1,0 +1,1497 @@
+{
+ "languages": [
+  "en",
+  "pt",
+  "es"
+ ],
+ "entries": [
+  {
+   "key": "page.player",
+   "text": [
+    "Player",
+    "Jogador",
+    "Jugador"
+   ]
+  },
+  {
+   "key": "page.weapons",
+   "text": [
+    "Weapons, items",
+    "Armas e itens",
+    "Armas y objetos"
+   ]
+  },
+  {
+   "key": "page.zombies",
+   "text": [
+    "Zombies",
+    "Zumbis",
+    "Zombis"
+   ]
+  },
+  {
+   "key": "page.match",
+   "text": [
+    "Match",
+    "Partida",
+    "Partida"
+   ]
+  },
+  {
+   "key": "page.world",
+   "text": [
+    "World",
+    "Mundo",
+    "Mundo"
+   ]
+  },
+  {
+   "key": "page.view",
+   "text": [
+    "View",
+    "Visual",
+    "Visual"
+   ]
+  },
+  {
+   "key": "page.effects",
+   "text": [
+    "Effects, sounds",
+    "Efeitos e sons",
+    "Efectos, sonido"
+   ]
+  },
+  {
+   "key": "page.keys",
+   "text": [
+    "Shortcuts",
+    "Atalhos",
+    "Atajos"
+   ]
+  },
+  {
+   "key": "window.close",
+   "text": [
+    "F1 closes",
+    "F1 fecha",
+    "F1 cierra"
+   ]
+  },
+  {
+   "key": "window.normal",
+   "text": [
+    "Normal",
+    "Normal",
+    "Normal"
+   ]
+  },
+  {
+   "key": "player.life",
+   "text": [
+    "Life",
+    "Vida",
+    "Vida"
+   ]
+  },
+  {
+   "key": "player.god",
+   "text": [
+    "Endless life",
+    "Vida infinita",
+    "Vida infinita"
+   ]
+  },
+  {
+   "key": "player.keepplaying",
+   "text": [
+    "Never end the match (respawns by itself)",
+    "Nunca encerrar a partida (renasce sozinho)",
+    "No terminar nunca la partida (reaparece solo)"
+   ]
+  },
+  {
+   "key": "player.nofall",
+   "text": [
+    "No fall damage",
+    "Sem dano de queda",
+    "Sin daño por caída"
+   ]
+  },
+  {
+   "key": "player.health",
+   "text": [
+    "Life {0:0}  ·  {1}",
+    "Vida {0:0}  ·  {1}",
+    "Vida {0:0}  ·  {1}"
+   ]
+  },
+  {
+   "key": "player.standing",
+   "text": [
+    "standing",
+    "de pé",
+    "de pie"
+   ]
+  },
+  {
+   "key": "player.downed",
+   "text": [
+    "downed",
+    "caído",
+    "caído"
+   ]
+  },
+  {
+   "key": "player.dead",
+   "text": [
+    "dead",
+    "morto",
+    "muerto"
+   ]
+  },
+  {
+   "key": "player.bleeding",
+   "text": [
+    "bleeding",
+    "sangrando",
+    "sangrando"
+   ]
+  },
+  {
+   "key": "player.nobody",
+   "text": [
+    "No body in the match",
+    "Sem corpo na partida",
+    "Sin cuerpo en la partida"
+   ]
+  },
+  {
+   "key": "player.heal",
+   "text": [
+    "Heal",
+    "Curar",
+    "Curar"
+   ]
+  },
+  {
+   "key": "player.hurtlittle",
+   "text": [
+    "Take 10",
+    "Tirar 10",
+    "Quitar 10"
+   ]
+  },
+  {
+   "key": "player.hurtmuch",
+   "text": [
+    "Take 50",
+    "Tirar 50",
+    "Quitar 50"
+   ]
+  },
+  {
+   "key": "player.bleed",
+   "text": [
+    "Bleed",
+    "Sangrar",
+    "Sangrar"
+   ]
+  },
+  {
+   "key": "player.fall",
+   "text": [
+    "Go down",
+    "Cair",
+    "Caer"
+   ]
+  },
+  {
+   "key": "player.die",
+   "text": [
+    "Die",
+    "Morrer",
+    "Morir"
+   ]
+  },
+  {
+   "key": "player.revive",
+   "text": [
+    "Get up / respawn",
+    "Levantar / renascer",
+    "Levantarse / reaparecer"
+   ]
+  },
+  {
+   "key": "player.movement",
+   "text": [
+    "Movement",
+    "Movimento",
+    "Movimiento"
+   ]
+  },
+  {
+   "key": "player.stamina",
+   "text": [
+    "Endless stamina",
+    "Fôlego infinito",
+    "Resistencia infinita"
+   ]
+  },
+  {
+   "key": "player.fly",
+   "text": [
+    "Fly and go through walls",
+    "Voar e atravessar paredes",
+    "Volar y atravesar paredes"
+   ]
+  },
+  {
+   "key": "player.flyspeed",
+   "text": [
+    "Flight speed",
+    "Velocidade do voo",
+    "Velocidad de vuelo"
+   ]
+  },
+  {
+   "key": "player.speed",
+   "text": [
+    "Speed",
+    "Velocidade",
+    "Velocidad"
+   ]
+  },
+  {
+   "key": "player.jump",
+   "text": [
+    "Jump",
+    "Pulo",
+    "Salto"
+   ]
+  },
+  {
+   "key": "player.gravity",
+   "text": [
+    "Gravity",
+    "Gravidade",
+    "Gravedad"
+   ]
+  },
+  {
+   "key": "player.goto",
+   "text": [
+    "Go to",
+    "Ir para",
+    "Ir a"
+   ]
+  },
+  {
+   "key": "player.aim",
+   "text": [
+    "Where I am looking (F11)",
+    "Onde estou olhando (F11)",
+    "Donde estoy mirando (F11)"
+   ]
+  },
+  {
+   "key": "player.saveplace",
+   "text": [
+    "Save this place",
+    "Salvar este lugar",
+    "Guardar este lugar"
+   ]
+  },
+  {
+   "key": "player.returnplace",
+   "text": [
+    "Return to the saved place",
+    "Voltar ao lugar salvo",
+    "Volver al lugar guardado"
+   ]
+  },
+  {
+   "key": "place.entrance",
+   "text": [
+    "Entrance:",
+    "Entrada:",
+    "Entrada:"
+   ]
+  },
+  {
+   "key": "place.roof",
+   "text": [
+    "Roof:",
+    "Telhado:",
+    "Tejado:"
+   ]
+  },
+  {
+   "key": "place.police",
+   "text": [
+    "Police station",
+    "Delegacia",
+    "Comisaría"
+   ]
+  },
+  {
+   "key": "place.market",
+   "text": [
+    "Supermarket",
+    "Supermercado",
+    "Supermercado"
+   ]
+  },
+  {
+   "key": "place.office",
+   "text": [
+    "Office",
+    "Escritório",
+    "Oficina"
+   ]
+  },
+  {
+   "key": "place.barrack",
+   "text": [
+    "Barracks",
+    "Quartel",
+    "Cuartel"
+   ]
+  },
+  {
+   "key": "place.tower",
+   "text": [
+    "Watchtower",
+    "Torre",
+    "Torre"
+   ]
+  },
+  {
+   "key": "place.twostorey",
+   "text": [
+    "Two-storey house",
+    "Sobrado",
+    "Casa de dos pisos"
+   ]
+  },
+  {
+   "key": "place.garage",
+   "text": [
+    "House with garage",
+    "Casa com garagem",
+    "Casa con garaje"
+   ]
+  },
+  {
+   "key": "place.small",
+   "text": [
+    "Small house",
+    "Casa pequena",
+    "Casa pequeña"
+   ]
+  },
+  {
+   "key": "place.container",
+   "text": [
+    "Container",
+    "Contêiner",
+    "Contenedor"
+   ]
+  },
+  {
+   "key": "weapon.shooting",
+   "text": [
+    "Ammunition and shooting",
+    "Munição e tiro",
+    "Munición y disparo"
+   ]
+  },
+  {
+   "key": "weapon.endlessmagazine",
+   "text": [
+    "Endless ammunition, no reloading",
+    "Munição infinita, sem recarregar",
+    "Munición infinita, sin recargar"
+   ]
+  },
+  {
+   "key": "weapon.endlessreserve",
+   "text": [
+    "Endless magazines, with reloading",
+    "Pentes infinitos, recarregando",
+    "Cargadores infinitos, recargando"
+   ]
+  },
+  {
+   "key": "weapon.endlessitems",
+   "text": [
+    "Endless grenades and items",
+    "Granadas e itens infinitos",
+    "Granadas y objetos infinitos"
+   ]
+  },
+  {
+   "key": "weapon.norecoil",
+   "text": [
+    "No recoil",
+    "Sem coice",
+    "Sin retroceso"
+   ]
+  },
+  {
+   "key": "weapon.nospread",
+   "text": [
+    "No spread (exact shots)",
+    "Sem dispersão (tiro exato)",
+    "Sin dispersión (tiro exacto)"
+   ]
+  },
+  {
+   "key": "weapon.onehit",
+   "text": [
+    "Kill with one hit",
+    "Matar com um golpe",
+    "Matar de un golpe"
+   ]
+  },
+  {
+   "key": "weapon.automatic",
+   "text": [
+    "All weapons automatic",
+    "Todas as armas automáticas",
+    "Todas las armas automáticas"
+   ]
+  },
+  {
+   "key": "weapon.damage",
+   "text": [
+    "Damage",
+    "Dano",
+    "Daño"
+   ]
+  },
+  {
+   "key": "weapon.firerate",
+   "text": [
+    "Fire rate",
+    "Cadência",
+    "Cadencia"
+   ]
+  },
+  {
+   "key": "weapon.items",
+   "text": [
+    "Take items",
+    "Pegar itens",
+    "Tomar objetos"
+   ]
+  },
+  {
+   "key": "weapon.tohand",
+   "text": [
+    "Click puts it in the hand",
+    "Clique põe na mão",
+    "El clic lo pone en la mano"
+   ]
+  },
+  {
+   "key": "weapon.toground",
+   "text": [
+    "Click drops it on the ground",
+    "Clique solta no chão",
+    "El clic lo deja en el suelo"
+   ]
+  },
+  {
+   "key": "weapon.fill",
+   "text": [
+    "Fill the magazines",
+    "Encher os pentes",
+    "Llenar los cargadores"
+   ]
+  },
+  {
+   "key": "weapon.clear",
+   "text": [
+    "Empty the inventory",
+    "Esvaziar o inventário",
+    "Vaciar el inventario"
+   ]
+  },
+  {
+   "key": "weapon.dropall",
+   "text": [
+    "All items on the ground",
+    "Todos os itens no chão",
+    "Todos los objetos en el suelo"
+   ]
+  },
+  {
+   "key": "weapon.none",
+   "text": [
+    "Empty hands",
+    "Mãos vazias",
+    "Manos vacías"
+   ]
+  },
+  {
+   "key": "weapon.firearm",
+   "text": [
+    "{0}: damage {1}, {2:0.#} shots/s, magazine {3}\nspread {4:0.##} (+{5:0.##} without aiming), recoil {6:0.##}, zoom {7:0}",
+    "{0}: dano {1}, {2:0.#} tiros/s, pente {3}\ndispersão {4:0.##} (+{5:0.##} sem mirar), coice {6:0.##}, zoom {7:0}",
+    "{0}: daño {1}, {2:0.#} disparos/s, cargador {3}\ndispersión {4:0.##} (+{5:0.##} sin apuntar), retroceso {6:0.##}, zoom {7:0}"
+   ]
+  },
+  {
+   "key": "weapon.melee",
+   "text": [
+    "{0}: damage {1:0.#} (+{2:0.#}), range {3:0.#} m",
+    "{0}: dano {1:0.#} (+{2:0.#}), alcance {3:0.#} m",
+    "{0}: daño {1:0.#} (+{2:0.#}), alcance {3:0.#} m"
+   ]
+  },
+  {
+   "key": "weapon.units",
+   "text": [
+    "{0}: {1} left",
+    "{0}: {1} un.",
+    "{0}: {1} uds."
+   ]
+  },
+  {
+   "key": "items.all",
+   "text": [
+    "All",
+    "Tudo",
+    "Todo"
+   ]
+  },
+  {
+   "key": "items.firearms",
+   "text": [
+    "Firearms",
+    "Armas de fogo",
+    "Armas de fuego"
+   ]
+  },
+  {
+   "key": "items.melee",
+   "text": [
+    "Melee",
+    "Corpo a corpo",
+    "Cuerpo a cuerpo"
+   ]
+  },
+  {
+   "key": "items.throwables",
+   "text": [
+    "Throwables",
+    "Arremesso",
+    "Arrojadizos"
+   ]
+  },
+  {
+   "key": "items.consumables",
+   "text": [
+    "Consumables",
+    "Consumíveis",
+    "Consumibles"
+   ]
+  },
+  {
+   "key": "items.deployables",
+   "text": [
+    "Building",
+    "Construção",
+    "Construcción"
+   ]
+  },
+  {
+   "key": "items.search",
+   "text": [
+    "Search:",
+    "Procurar:",
+    "Buscar:"
+   ]
+  },
+  {
+   "key": "zombie.behaviour",
+   "text": [
+    "Behaviour",
+    "Comportamento",
+    "Comportamiento"
+   ]
+  },
+  {
+   "key": "zombie.ignore",
+   "text": [
+    "Ignore the players",
+    "Ignoram os jogadores",
+    "Ignoran a los jugadores"
+   ]
+  },
+  {
+   "key": "zombie.freeze",
+   "text": [
+    "Stay in place",
+    "Parados no lugar",
+    "Quietos en su lugar"
+   ]
+  },
+  {
+   "key": "zombie.immortal",
+   "text": [
+    "Do not die (training target)",
+    "Não morrem (alvo de treino)",
+    "No mueren (blanco de práctica)"
+   ]
+  },
+  {
+   "key": "zombie.speed",
+   "text": [
+    "Speed of the next ones",
+    "Velocidade dos próximos",
+    "Velocidad de los próximos"
+   ]
+  },
+  {
+   "key": "zombie.damage",
+   "text": [
+    "Damage of the next ones",
+    "Dano dos próximos",
+    "Daño de los próximos"
+   ]
+  },
+  {
+   "key": "zombie.create",
+   "text": [
+    "Create",
+    "Criar",
+    "Crear"
+   ]
+  },
+  {
+   "key": "zombie.count",
+   "text": [
+    "{0} zombies now (the limit of the game is 64)",
+    "{0} zumbis agora (o limite do jogo é 64)",
+    "{0} zombis ahora (el límite del juego es 64)"
+   ]
+  },
+  {
+   "key": "zombie.wave",
+   "text": [
+    "As strong as in wave",
+    "Força igual à da onda",
+    "Fuerza igual a la oleada"
+   ]
+  },
+  {
+   "key": "zombie.usual",
+   "text": [
+    "Common zombie",
+    "Zumbi comum",
+    "Zombi común"
+   ]
+  },
+  {
+   "key": "zombie.standing",
+   "text": [
+    "Appear already standing",
+    "Já nascem de pé",
+    "Aparecen ya de pie"
+   ]
+  },
+  {
+   "key": "zombie.ataim",
+   "text": [
+    "At the aim (F5)",
+    "Na mira (F5)",
+    "En la mira (F5)"
+   ]
+  },
+  {
+   "key": "zombie.one",
+   "text": [
+    "1 in front",
+    "1 na frente",
+    "1 delante"
+   ]
+  },
+  {
+   "key": "zombie.five",
+   "text": [
+    "5 around",
+    "5 em volta",
+    "5 alrededor"
+   ]
+  },
+  {
+   "key": "zombie.twenty",
+   "text": [
+    "20 around",
+    "20 em volta",
+    "20 alrededor"
+   ]
+  },
+  {
+   "key": "zombie.row",
+   "text": [
+    "One every 5 m",
+    "Fila a cada 5 m",
+    "Fila cada 5 m"
+   ]
+  },
+  {
+   "key": "zombie.city",
+   "text": [
+    "10 in the city",
+    "10 pela cidade",
+    "10 por la ciudad"
+   ]
+  },
+  {
+   "key": "zombie.fill",
+   "text": [
+    "Fill (64)",
+    "Encher (64)",
+    "Llenar (64)"
+   ]
+  },
+  {
+   "key": "zombie.everyone",
+   "text": [
+    "All at once",
+    "Todos de uma vez",
+    "Todos a la vez"
+   ]
+  },
+  {
+   "key": "zombie.kill",
+   "text": [
+    "Kill (F6)",
+    "Matar (F6)",
+    "Matar (F6)"
+   ]
+  },
+  {
+   "key": "zombie.remove",
+   "text": [
+    "Remove",
+    "Sumir",
+    "Quitar"
+   ]
+  },
+  {
+   "key": "zombie.stagger",
+   "text": [
+    "Push",
+    "Empurrar",
+    "Empujar"
+   ]
+  },
+  {
+   "key": "zombie.gather",
+   "text": [
+    "Bring to me",
+    "Trazer até mim",
+    "Traer hasta mí"
+   ]
+  },
+  {
+   "key": "zombie.rising",
+   "text": [
+    "rising",
+    "nascendo",
+    "apareciendo"
+   ]
+  },
+  {
+   "key": "zombie.idle",
+   "text": [
+    "idle",
+    "parado",
+    "quieto"
+   ]
+  },
+  {
+   "key": "zombie.looking",
+   "text": [
+    "looking",
+    "olhando",
+    "mirando"
+   ]
+  },
+  {
+   "key": "zombie.chasing",
+   "text": [
+    "chasing",
+    "perseguindo",
+    "persiguiendo"
+   ]
+  },
+  {
+   "key": "zombie.attacking",
+   "text": [
+    "attacking",
+    "atacando",
+    "atacando"
+   ]
+  },
+  {
+   "key": "zombie.stunned",
+   "text": [
+    "stunned",
+    "atordoado",
+    "aturdido"
+   ]
+  },
+  {
+   "key": "zombie.dead",
+   "text": [
+    "dead",
+    "morto",
+    "muerto"
+   ]
+  },
+  {
+   "key": "match.state",
+   "text": [
+    "Match",
+    "Partida",
+    "Partida"
+   ]
+  },
+  {
+   "key": "match.wave",
+   "text": [
+    "Wave {0}",
+    "Onda {0}",
+    "Oleada {0}"
+   ]
+  },
+  {
+   "key": "match.notstarted",
+   "text": [
+    "Not started yet",
+    "Ainda não começou",
+    "Aún no ha empezado"
+   ]
+  },
+  {
+   "key": "match.numbers",
+   "text": [
+    "{0}  ·  {1} killed  ·  {2}:{3:00}  ·  $ {4}",
+    "{0}  ·  {1} mortos  ·  {2}:{3:00}  ·  $ {4}",
+    "{0}  ·  {1} muertos  ·  {2}:{3:00}  ·  $ {4}"
+   ]
+  },
+  {
+   "key": "match.inmenu",
+   "text": [
+    "In the menu  ·  $ {0}",
+    "No menu  ·  $ {0}",
+    "En el menú  ·  $ {0}"
+   ]
+  },
+  {
+   "key": "match.restart",
+   "text": [
+    "New solo match",
+    "Nova partida solo",
+    "Nueva partida en solitario"
+   ]
+  },
+  {
+   "key": "match.leave",
+   "text": [
+    "Leave to the menu",
+    "Sair para o menu",
+    "Salir al menú"
+   ]
+  },
+  {
+   "key": "match.waves",
+   "text": [
+    "Waves",
+    "Ondas",
+    "Oleadas"
+   ]
+  },
+  {
+   "key": "match.begin",
+   "text": [
+    "Start",
+    "Começar",
+    "Empezar"
+   ]
+  },
+  {
+   "key": "match.next",
+   "text": [
+    "Next wave",
+    "Próxima onda",
+    "Siguiente oleada"
+   ]
+  },
+  {
+   "key": "match.chosen",
+   "text": [
+    "Chosen wave",
+    "Onda escolhida",
+    "Oleada elegida"
+   ]
+  },
+  {
+   "key": "match.gotowave",
+   "text": [
+    "Go to the chosen wave",
+    "Ir para a onda escolhida",
+    "Ir a la oleada elegida"
+   ]
+  },
+  {
+   "key": "match.pausewaves",
+   "text": [
+    "Pause the waves",
+    "Pausar as ondas",
+    "Pausar las oleadas"
+   ]
+  },
+  {
+   "key": "match.money",
+   "text": [
+    "Money (separate profile, yours is not touched)",
+    "Dinheiro (perfil separado, não mexe no seu)",
+    "Dinero (perfil aparte, no toca el tuyo)"
+   ]
+  },
+  {
+   "key": "match.nomoney",
+   "text": [
+    "Set to zero",
+    "Zerar",
+    "Poner a cero"
+   ]
+  },
+  {
+   "key": "world.day",
+   "text": [
+    "Time of day",
+    "Hora do dia",
+    "Hora del día"
+   ]
+  },
+  {
+   "key": "world.hour",
+   "text": [
+    "Hour",
+    "Hora",
+    "Hora"
+   ]
+  },
+  {
+   "key": "world.night",
+   "text": [
+    "Midnight",
+    "Madrugada",
+    "Medianoche"
+   ]
+  },
+  {
+   "key": "world.dawn",
+   "text": [
+    "Dawn",
+    "Amanhecer",
+    "Amanecer"
+   ]
+  },
+  {
+   "key": "world.noon",
+   "text": [
+    "Noon",
+    "Meio-dia",
+    "Mediodía"
+   ]
+  },
+  {
+   "key": "world.dusk",
+   "text": [
+    "Dusk",
+    "Anoitecer",
+    "Anochecer"
+   ]
+  },
+  {
+   "key": "world.stopclock",
+   "text": [
+    "Stop the clock of the day",
+    "Parar o relógio do dia",
+    "Parar el reloj del día"
+   ]
+  },
+  {
+   "key": "world.gamespeed",
+   "text": [
+    "Speed of the game",
+    "Velocidade do jogo",
+    "Velocidad del juego"
+   ]
+  },
+  {
+   "key": "world.time",
+   "text": [
+    "Time",
+    "Tempo",
+    "Tiempo"
+   ]
+  },
+  {
+   "key": "world.stoptime",
+   "text": [
+    "Stop the time",
+    "Parar o tempo",
+    "Parar el tiempo"
+   ]
+  },
+  {
+   "key": "world.frame",
+   "text": [
+    "Advance 1 frame",
+    "Avançar 1 quadro",
+    "Avanzar 1 fotograma"
+   ]
+  },
+  {
+   "key": "world.slow",
+   "text": [
+    "Slow motion (F7)",
+    "Câmera lenta (F7)",
+    "Cámara lenta (F7)"
+   ]
+  },
+  {
+   "key": "world.normal",
+   "text": [
+    "Normal",
+    "Normal",
+    "Normal"
+   ]
+  },
+  {
+   "key": "world.place",
+   "text": [
+    "Place where I am looking",
+    "Colocar onde estou olhando",
+    "Poner donde estoy mirando"
+   ]
+  },
+  {
+   "key": "world.supplies",
+   "text": [
+    "Airdrop here",
+    "Airdrop aqui",
+    "Airdrop aquí"
+   ]
+  },
+  {
+   "key": "world.suppliesfar",
+   "text": [
+    "Normal airdrop",
+    "Airdrop comum",
+    "Airdrop normal"
+   ]
+  },
+  {
+   "key": "world.crate",
+   "text": [
+    "Ammunition crate",
+    "Caixa de munição",
+    "Caja de munición"
+   ]
+  },
+  {
+   "key": "world.explosion",
+   "text": [
+    "Explosion",
+    "Explosão",
+    "Explosión"
+   ]
+  },
+  {
+   "key": "world.bigexplosion",
+   "text": [
+    "Big explosion",
+    "Explosão grande",
+    "Explosión grande"
+   ]
+  },
+  {
+   "key": "world.clean",
+   "text": [
+    "Clean up items and objects",
+    "Limpar itens e objetos",
+    "Limpiar objetos"
+   ]
+  },
+  {
+   "key": "view.camera",
+   "text": [
+    "Camera",
+    "Câmera",
+    "Cámara"
+   ]
+  },
+  {
+   "key": "view.first",
+   "text": [
+    "First person",
+    "Primeira pessoa",
+    "Primera persona"
+   ]
+  },
+  {
+   "key": "view.third",
+   "text": [
+    "Third person",
+    "Terceira pessoa",
+    "Tercera persona"
+   ]
+  },
+  {
+   "key": "view.front",
+   "text": [
+    "From the front",
+    "De frente",
+    "De frente"
+   ]
+  },
+  {
+   "key": "view.free",
+   "text": [
+    "Free",
+    "Livre",
+    "Libre"
+   ]
+  },
+  {
+   "key": "view.field",
+   "text": [
+    "Field of view",
+    "Campo de visão",
+    "Campo de visión"
+   ]
+  },
+  {
+   "key": "view.hide",
+   "text": [
+    "Hide the interface",
+    "Esconder a interface",
+    "Ocultar la interfaz"
+   ]
+  },
+  {
+   "key": "view.picture",
+   "text": [
+    "Take a picture (folder Pictures/ZumbiBlocks)",
+    "Tirar foto (pasta Imagens/ZumbiBlocks)",
+    "Sacar foto (carpeta Imágenes/ZumbiBlocks)"
+   ]
+  },
+  {
+   "key": "view.show",
+   "text": [
+    "Show on the screen",
+    "Mostrar na tela",
+    "Mostrar en la pantalla"
+   ]
+  },
+  {
+   "key": "view.info",
+   "text": [
+    "Information about the game",
+    "Informações do jogo",
+    "Información del juego"
+   ]
+  },
+  {
+   "key": "view.sights",
+   "text": [
+    "Check the sights",
+    "Conferir a mira",
+    "Comprobar la mira"
+   ]
+  },
+  {
+   "key": "view.labels",
+   "text": [
+    "State, life and distance of the zombies",
+    "Estado, vida e distância dos zumbis",
+    "Estado, vida y distancia de los zombis"
+   ]
+  },
+  {
+   "key": "view.damage",
+   "text": [
+    "Damage of each hit",
+    "Dano de cada acerto",
+    "Daño de cada impacto"
+   ]
+  },
+  {
+   "key": "view.areas",
+   "text": [
+    "Hit areas",
+    "Áreas de acerto",
+    "Zonas de impacto"
+   ]
+  },
+  {
+   "key": "view.paths",
+   "text": [
+    "Paths of the zombies",
+    "Caminho dos zumbis",
+    "Camino de los zombis"
+   ]
+  },
+  {
+   "key": "effects.effects",
+   "text": [
+    "Effects, where I am looking",
+    "Efeitos, onde estou olhando",
+    "Efectos, donde estoy mirando"
+   ]
+  },
+  {
+   "key": "effects.sounds",
+   "text": [
+    "Sounds",
+    "Sons",
+    "Sonidos"
+   ]
+  },
+  {
+   "key": "keys.title",
+   "text": [
+    "Keys",
+    "Teclas",
+    "Teclas"
+   ]
+  },
+  {
+   "key": "keys.flight",
+   "text": [
+    "Flight and free camera",
+    "Voo e câmera livre",
+    "Vuelo y cámara libre"
+   ]
+  },
+  {
+   "key": "keys.flying",
+   "text": [
+    "WASD moves  ·  Space goes up  ·  C goes down  ·  Shift goes faster",
+    "WASD move  ·  Espaço sobe  ·  C desce  ·  Shift acelera",
+    "WASD mueve  ·  Espacio sube  ·  C baja  ·  Shift acelera"
+   ]
+  },
+  {
+   "key": "keys.menu",
+   "text": [
+    "Open or close the menu",
+    "Abrir ou fechar o menu",
+    "Abrir o cerrar el menú"
+   ]
+  },
+  {
+   "key": "keys.ammo",
+   "text": [
+    "Endless ammunition",
+    "Munição infinita",
+    "Munición infinita"
+   ]
+  },
+  {
+   "key": "keys.fly",
+   "text": [
+    "Fly",
+    "Voar",
+    "Volar"
+   ]
+  },
+  {
+   "key": "keys.zombie",
+   "text": [
+    "Create a zombie at the aim",
+    "Criar zumbi na mira",
+    "Crear un zombi en la mira"
+   ]
+  },
+  {
+   "key": "keys.kill",
+   "text": [
+    "Kill all zombies",
+    "Matar todos os zumbis",
+    "Matar a todos los zombis"
+   ]
+  },
+  {
+   "key": "keys.slow",
+   "text": [
+    "Slow motion",
+    "Câmera lenta",
+    "Cámara lenta"
+   ]
+  },
+  {
+   "key": "keys.camera",
+   "text": [
+    "Change the camera",
+    "Trocar de câmera",
+    "Cambiar de cámara"
+   ]
+  },
+  {
+   "key": "keys.teleport",
+   "text": [
+    "Go to where I am looking",
+    "Ir para onde estou olhando",
+    "Ir a donde estoy mirando"
+   ]
+  },
+  {
+   "key": "keys.info",
+   "text": [
+    "Information on the screen",
+    "Informações na tela",
+    "Información en la pantalla"
+   ]
+  },
+  {
+   "key": "info.frames",
+   "text": [
+    "{0:0} fps · {1:0.0} ms · worst {2:0.0} ms",
+    "{0:0} fps · {1:0.0} ms · pior {2:0.0} ms",
+    "{0:0} fps · {1:0.0} ms · peor {2:0.0} ms"
+   ]
+  },
+  {
+   "key": "info.memory",
+   "text": [
+    "memory {0} MB",
+    "memória {0} MB",
+    "memoria {0} MB"
+   ]
+  },
+  {
+   "key": "info.counts",
+   "text": [
+    "zombies {0} · items on the ground {1}",
+    "zumbis {0} · itens no chão {1}",
+    "zombis {0} · objetos en el suelo {1}"
+   ]
+  },
+  {
+   "key": "info.position",
+   "text": [
+    "position {0:0.0}  {1:0.0}  {2:0.0}",
+    "posição {0:0.0}  {1:0.0}  {2:0.0}",
+    "posición {0:0.0}  {1:0.0}  {2:0.0}"
+   ]
+  },
+  {
+   "key": "info.body",
+   "text": [
+    "speed {0:0.0} m/s · stamina {1:0} · life {2:0}",
+    "velocidade {0:0.0} m/s · fôlego {1:0} · vida {2:0}",
+    "velocidad {0:0.0} m/s · resistencia {1:0} · vida {2:0}"
+   ]
+  },
+  {
+   "key": "info.senses",
+   "text": [
+    "noise {0:0} · visible {1:0}% from the front, {2:0}% from behind",
+    "barulho {0:0} · visível {1:0}% de frente, {2:0}% de costas",
+    "ruido {0:0} · visible {1:0}% de frente, {2:0}% de espaldas"
+   ]
+  },
+  {
+   "key": "info.time",
+   "text": [
+    "hour {0:0.0} · time {1:0.00}x",
+    "hora {0:0.0} · tempo {1:0.00}x",
+    "hora {0:0.0} · tiempo {1:0.00}x"
+   ]
+  },
+  {
+   "key": "active.life",
+   "text": [
+    "endless life",
+    "vida infinita",
+    "vida infinita"
+   ]
+  },
+  {
+   "key": "active.ammo",
+   "text": [
+    "endless ammunition",
+    "munição infinita",
+    "munición infinita"
+   ]
+  },
+  {
+   "key": "active.fly",
+   "text": [
+    "flying",
+    "voando",
+    "volando"
+   ]
+  },
+  {
+   "key": "active.freeze",
+   "text": [
+    "zombies stopped",
+    "zumbis parados",
+    "zombis quietos"
+   ]
+  },
+  {
+   "key": "active.ignore",
+   "text": [
+    "zombies ignore",
+    "zumbis ignoram",
+    "zombis ignoran"
+   ]
+  },
+  {
+   "key": "active.immortal",
+   "text": [
+    "immortal zombies",
+    "zumbis imortais",
+    "zombis inmortales"
+   ]
+  },
+  {
+   "key": "active.waves",
+   "text": [
+    "waves paused",
+    "ondas pausadas",
+    "oleadas en pausa"
+   ]
+  },
+  {
+   "key": "active.stopped",
+   "text": [
+    "time stopped",
+    "tempo parado",
+    "tiempo parado"
+   ]
+  },
+  {
+   "key": "active.speed",
+   "text": [
+    "time {0:0.0#}x",
+    "tempo {0:0.0#}x",
+    "tiempo {0:0.0#}x"
+   ]
+  }
+ ]
+}

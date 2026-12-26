@@ -1,0 +1,8 @@
+{
+  "id": "golden-ak47",
+  "name": "Golden AK47",
+  "version": "2.0",
+  "author": "ZumbiBlocks",
+  "description": "Only changes the picture of a weapon. The simplest kind of mod: every player can use it on any server.",
+  "clientSide": true
+}

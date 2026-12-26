@@ -1,0 +1,542 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Manual de mods - ZumbiBlocks</title>
+<meta name="description" content="ZumbiBlocks reescrito do zero em C# na Unity 6.7 LTS. Jogo grátis para Windows e Linux, com servidores online, mods, editor de mapas e projeto aberto.">
+<link rel="canonical" href="https://acasoq-web.github.io/ZumbiBlocks/manual.html">
+<meta property="og:type" content="website"><meta property="og:title" content="Manual de mods - ZumbiBlocks"><meta property="og:description" content="ZumbiBlocks reescrito do zero em C# na Unity 6.7 LTS. Jogo grátis para Windows e Linux, com servidores online, mods, editor de mapas e projeto aberto.">
+<meta property="og:url" content="https://acasoq-web.github.io/ZumbiBlocks/manual.html"><meta property="og:image" content="https://acasoq-web.github.io/ZumbiBlocks/img/share.jpg"><meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#8b0000">
+<link rel="icon" href="img/icon.png">
+<link rel="stylesheet" href="assets/style.css">
+<script src="assets/site.js" defer></script>
+</head>
+<body class="docs">
+<a class="skip" href="#content">Ir para o conteúdo</a>
+<header class="top"><canvas aria-hidden="true"></canvas><div class="wrap">
+<button class="head" aria-label="Atirar na cabeça do zumbi"><span class="cube"><i style="background-image:url(img/face0.png)"></i><i style="background-image:url(img/face1.png)"></i><i style="background-image:url(img/face2.png)"></i><i style="background-image:url(img/face3.png)"></i><i style="background-image:url(img/face4.png)"></i><i style="background-image:url(img/face5.png)"></i></span></button>
+<div><p class="name"><a href="index.html">ZumbiBlocks</a></p><p class="slogan">Manual de mods</p></div>
+</div></header>
+<nav class="menu"><div class="wrap"><a href="index.html#inicio">Início</a><a href="index.html#baixar">Baixar</a><a href="index.html#mods">Mods</a><a href="index.html#mapas">Mapas</a><a href="index.html#projeto">Projeto</a><a href="manual.html" aria-current=page>Manual</a><a class="lang" lang="en" href="en/manual.html">English</a></div></nav>
+<div id="content">
+<div class="wrap guide"><aside class="toc"><input class="find" type="search" placeholder="Procurar no manual" aria-label="Procurar no manual" data-none="Nada encontrado."><div class="got" aria-live="polite"></div><nav><ul><li><a href="#instalar-um-mod">Instalar um mod</a></li><li><a href="#mods-e-servidores">Mods e servidores</a></li><li><a href="#seu-primeiro-mod">Seu primeiro mod</a><ul><li><a href="#com-o-projeto-da-unity">Com o projeto da Unity</a></li><li><a href="#sem-a-unity">Sem a Unity</a></li></ul></li><li><a href="#pasta-de-um-mod">Pasta de um mod</a></li><li><a href="#a-classe-de-um-mod">A classe de um mod</a></li><li><a href="#itens-sons-textos-e-regras">Itens, sons, textos e regras</a></li><li><a href="#mudar-o-código-do-jogo">Mudar o código do jogo</a></li><li><a href="#eventos-e-componentes-próprios">Eventos e componentes próprios</a></li><li><a href="#zumbis-e-chefes">Zumbis e chefes</a></li><li><a href="#rede">Rede</a></li><li><a href="#arquivos-feitos-na-unity">Arquivos feitos na Unity</a></li><li><a href="#página-de-opções">Página de opções</a></li><li><a href="#mapas">Mapas</a></li><li><a href="#modelos-no-blender">Modelos no Blender</a></li><li><a href="#encontrar-erros">Encontrar erros</a></li><li><a href="#exemplos">Exemplos</a></li></ul></nav><p style="margin-top:14px"><a class="btn" href="downloads/ZumbiBlocks-Manual-de-mods.pdf" download>Baixar em PDF</a></p></aside><main class="text"><h1 id="como-criar-mods">Como criar mods</h1>
+<p>Um mod é um programa em C#. Ele usa as mesmas classes do jogo, pode mudar qualquer valor e qualquer método, e pode trazer os próprios
+modelos, sons, cenas e objetos de rede. Não existe uma lista do que um mod pode fazer: tudo o que o jogo faz, um mod também faz.</p>
+<h2 id="instalar-um-mod">Instalar um mod</h2>
+<blockquote>
+<p><strong>Mods são programas.</strong> Eles podem fazer qualquer coisa no seu computador, como qualquer outro programa que você baixa. O jogo não
+verifica nada. Só instale mods de quem você confia.</p>
+</blockquote>
+<ol>
+<li>No jogo, abra <strong>Mods &gt; Abrir pasta</strong>.</li>
+<li>Coloque o mod lá, como pasta ou como arquivo <code>.zip</code>. Não precisa extrair.</li>
+<li>Volte para o jogo. O mod aparece na lista, ligado.</li>
+</ol>
+<p>No Linux, o arquivo do jogo é <code>ZumbiBlocks.x86_64</code> em vez de <code>ZumbiBlocks.exe</code>. O resto deste guia é igual.</p>
+<p>Uma pasta <code>Mods</code> ao lado do <code>ZumbiBlocks.exe</code> também funciona. É assim que uma versão do jogo pode vir com mods dentro.</p>
+<p>Cada mod da lista pode ser ligado e desligado. O código de um mod desligado nunca roda. Quando algo está errado, o motivo aparece em
+vermelho. Itens de um mod desligado continuam no seu inventário, marcados com <code>?</code>, e voltam junto com o mod.</p>
+<p>Se o jogo não abrir por causa de um mod, abra de novo: ele percebe que a última abertura falhou e deixa todos os mods de fora uma vez.
+Também dá para abrir com <code>ZumbiBlocks.exe -nomods</code>.</p>
+<h2 id="mods-e-servidores">Mods e servidores</h2>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Tipo de mod</th>
+<th>Quem precisa dele</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Muda a partida: itens, dano, zumbis, ondas, código</td>
+<td>Todos na partida</td>
+</tr>
+<tr>
+<td>Marcado com <code>"clientSide": true</code>: aparência, sons, textos, interface</td>
+<td>Só quem quiser</td>
+</tr>
+<tr>
+<td>Um mapa feito com peças do jogo</td>
+<td>Ninguém. O mapa é enviado para quem entra</td>
+</tr>
+<tr>
+<td>Um mapa com peças de um mod</td>
+<td>Todos na partida nesse mapa</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>A lista de servidores mostra quantos mods cada partida usa. O número fica verde quando você já tem todos.</li>
+<li>Enquanto você é visitante, os mods que o servidor não usa ficam desligados. Eles voltam quando você sai.</li>
+<li>Se faltar algum, o jogo mostra os nomes e as versões. Instale ou ligue os que faltam e clique em <strong>Tentar de novo</strong>.</li>
+<li>As cópias precisam ser iguais. Se alguém mudou um arquivo do mod, o jogo o trata como outra versão.</li>
+</ul>
+<p>O jogo nunca baixa mods e nunca liga um que você deixou desligado. Quem decide o que roda no seu computador é sempre você.</p>
+<h2 id="seu-primeiro-mod">Seu primeiro mod</h2>
+<h3 id="com-o-projeto-da-unity">Com o projeto da Unity</h3>
+<p>É o jeito mais fácil. O editor de código completa os nomes do jogo enquanto você digita e mostra os erros na hora.</p>
+<ol>
+<li>Abra <strong>ZumbiBlocks &gt; Mod Kit</strong>, escolha um nome e clique em <strong>Create in Assets/Mods</strong>.</li>
+<li>Abra o arquivo <code>.cs</code> na pasta <code>Source</code> do novo mod, mude o preço ou o dano da arma e salve.</li>
+<li>Aperte <strong>Play</strong>. Os mods da pasta <code>Assets/Mods</code> funcionam no editor sem mais nenhum passo.</li>
+<li>Clique em <strong>Build and install</strong> para testar no jogo pronto, ou em <strong>Build a .zip to share</strong> para passar para outras pessoas.</li>
+</ol>
+<p><strong>Copy to the project</strong>, na mesma janela, traz um dos exemplos pronto para ser mudado.</p>
+<p>Os mods que estão no projeto nunca entram no jogo quando você gera a build.</p>
+<h3 id="sem-a-unity">Sem a Unity</h3>
+<p>Você precisa do jogo e do <a href="https://dotnet.microsoft.com/download">.NET SDK</a>, que é gratuito.</p>
+<ol>
+<li>No jogo, abra <strong>Mods &gt; Criar mod</strong>, escolha um nome e clique em <strong>Criar e abrir</strong>.</li>
+<li>Mude o arquivo <code>.cs</code> da pasta <code>Source</code> com qualquer editor.</li>
+<li>Rode <code>dotnet build</code> nessa pasta. O projeto usa as bibliotecas do jogo que o criou e coloca o arquivo pronto na pasta do mod.</li>
+<li>Volte para a página de mods. O jogo percebe o arquivo novo e o carrega.</li>
+</ol>
+<p>Objetos de rede próprios (<code>NetworkBehaviour</code>) e arquivos feitos na Unity precisam do projeto da Unity. O resto funciona dos dois jeitos.</p>
+<h2 id="pasta-de-um-mod">Pasta de um mod</h2>
+<div class="code"><button class="copy" data-done="Copiado">Copiar</button><pre><span></span><code>meu-mod/
+  mod.json          descrição, obrigatório
+  MeuMod.dll        o código compilado
+  preview.png       imagem quadrada para a lista de mods
+  maps/             mapas, um .json para cada
+  Source/           o código. O jogo não precisa dele
+</code></pre></div>
+
+<p>O resto, como imagens, sons e modelos, pode ficar em qualquer lugar da pasta. O código encontra cada arquivo pelo caminho.</p>
+<div class="code"><button class="copy" data-done="Copiado">Copiar</button><pre><span></span><code><span class="p">{</span>
+<span class="w">  </span><span class="nt">&quot;id&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;meu-mod&quot;</span><span class="p">,</span>
+<span class="w">  </span><span class="nt">&quot;name&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;Meu Mod&quot;</span><span class="p">,</span>
+<span class="w">  </span><span class="nt">&quot;version&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;1.0&quot;</span><span class="p">,</span>
+<span class="w">  </span><span class="nt">&quot;author&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;Seu nome&quot;</span><span class="p">,</span>
+<span class="w">  </span><span class="nt">&quot;description&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;O que ele faz.&quot;</span><span class="p">,</span>
+<span class="w">  </span><span class="nt">&quot;requires&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="s2">&quot;outro-mod&quot;</span><span class="p">],</span>
+<span class="w">  </span><span class="nt">&quot;clientSide&quot;</span><span class="p">:</span><span class="w"> </span><span class="kc">false</span>
+<span class="p">}</span>
+</code></pre></div>
+
+<ul>
+<li><code>id</code> é o nome do mod para sempre: não mude depois de publicar. Só letras minúsculas, números, <code>-</code> e <code>_</code>.</li>
+<li><code>requires</code> lista os mods que carregam antes deste. O seu código pode usar as classes deles. Pode ficar de fora.</li>
+<li><code>clientSide</code> diz que os outros não precisam do mod. Só use quando a partida é igual sem ele.</li>
+</ul>
+<h2 id="a-classe-de-um-mod">A classe de um mod</h2>
+<p>O jogo cria todas as classes que derivam de <code>Mod</code>:</p>
+<div class="code"><button class="copy" data-done="Copiado">Copiar</button><pre><span></span><code><span class="k">using</span><span class="w"> </span><span class="nn">UnityEngine</span><span class="p">;</span>
+<span class="k">using</span><span class="w"> </span><span class="nn">ZumbiBlocks.Mods</span><span class="p">;</span>
+
+<span class="k">public</span><span class="w"> </span><span class="k">class</span><span class="w"> </span><span class="nc">LifeOfAMod</span><span class="w"> </span><span class="p">:</span><span class="w"> </span><span class="n">Mod</span>
+<span class="p">{</span>
+<span class="w">    </span><span class="c1">/// O mod foi ligado, ou o jogo abriu com ele.</span>
+<span class="w">    </span><span class="k">public</span><span class="w"> </span><span class="k">override</span><span class="w"> </span><span class="k">void</span><span class="w"> </span><span class="nf">OnLoad</span><span class="p">()</span><span class="w"> </span><span class="o">=&gt;</span><span class="w"> </span><span class="n">Debug</span><span class="p">.</span><span class="n">Log</span><span class="p">(</span><span class="s">$&quot;{Manifest.Name} está na pasta {Files.Folder}&quot;</span><span class="p">);</span>
+
+<span class="w">    </span><span class="c1">/// Itens, sons, textos e regras são montados. Roda de novo sempre que a lista de mods ativos muda.</span>
+<span class="w">    </span><span class="k">public</span><span class="w"> </span><span class="k">override</span><span class="w"> </span><span class="k">void</span><span class="w"> </span><span class="nf">OnContent</span><span class="p">(</span><span class="n">ModContent</span><span class="w"> </span><span class="n">content</span><span class="p">)</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="p">}</span>
+
+<span class="w">    </span><span class="c1">/// O mod foi desligado. Pare aqui o que começou em OnLoad.</span>
+<span class="w">    </span><span class="k">public</span><span class="w"> </span><span class="k">override</span><span class="w"> </span><span class="k">void</span><span class="w"> </span><span class="nf">OnUnload</span><span class="p">()</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="p">}</span>
+<span class="p">}</span>
+</code></pre></div>
+
+<p><code>Files</code> dá acesso à pasta do mod: <code>Files.Picture</code>, <code>Files.LoadSound</code>, <code>Files.Model</code>, <code>Files.Text</code>, <code>Files.Bytes</code>, <code>Files.PathOf</code> e
+<code>Files.Asset</code>. O que eles carregam é liberado sozinho quando o mod é desligado.</p>
+<h2 id="itens-sons-textos-e-regras">Itens, sons, textos e regras</h2>
+<p><code>OnContent</code> recebe uma cópia de tudo de que o jogo é feito. Mude como quiser: o original volta quando o mod é desligado.</p>
+<div class="code"><button class="copy" data-done="Copiado">Copiar</button><pre><span></span><code><span class="k">using</span><span class="w"> </span><span class="nn">UnityEngine</span><span class="p">;</span>
+<span class="k">using</span><span class="w"> </span><span class="nn">ZumbiBlocks.Core</span><span class="p">;</span>
+<span class="k">using</span><span class="w"> </span><span class="nn">ZumbiBlocks.Data</span><span class="p">;</span>
+<span class="k">using</span><span class="w"> </span><span class="nn">ZumbiBlocks.Mods</span><span class="p">;</span>
+
+<span class="k">public</span><span class="w"> </span><span class="k">class</span><span class="w"> </span><span class="nc">ManyChanges</span><span class="w"> </span><span class="p">:</span><span class="w"> </span><span class="n">Mod</span>
+<span class="p">{</span>
+<span class="w">    </span><span class="k">public</span><span class="w"> </span><span class="k">override</span><span class="w"> </span><span class="k">void</span><span class="w"> </span><span class="nf">OnContent</span><span class="p">(</span><span class="n">ModContent</span><span class="w"> </span><span class="n">content</span><span class="p">)</span>
+<span class="w">    </span><span class="p">{</span>
+<span class="w">        </span><span class="c1">// Uma arma nova que começa como cópia de outra. A chave dela é &quot;meu-mod.Cannon&quot;.</span>
+<span class="w">        </span><span class="kt">var</span><span class="w"> </span><span class="n">cannon</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">content</span><span class="p">.</span><span class="n">AddItem</span><span class="o">&lt;</span><span class="n">FirearmDefinition</span><span class="o">&gt;</span><span class="p">(</span><span class="s">&quot;Cannon&quot;</span><span class="p">,</span><span class="w"> </span><span class="s">&quot;M16&quot;</span><span class="p">);</span>
+<span class="w">        </span><span class="n">cannon</span><span class="p">.</span><span class="n">DisplayName</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">&quot;Canhão&quot;</span><span class="p">;</span>
+<span class="w">        </span><span class="n">cannon</span><span class="p">.</span><span class="n">Damage</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">300</span><span class="p">;</span>
+<span class="w">        </span><span class="n">cannon</span><span class="p">.</span><span class="n">ShotsPerSecond</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">1</span><span class="p">;</span>
+<span class="w">        </span><span class="n">content</span><span class="p">.</span><span class="n">SetSupplyWeight</span><span class="p">(</span><span class="n">cannon</span><span class="p">,</span><span class="w"> </span><span class="mi">20</span><span class="p">);</span>
+
+<span class="w">        </span><span class="c1">// Um item do jogo.</span>
+<span class="w">        </span><span class="n">content</span><span class="p">.</span><span class="n">Item</span><span class="o">&lt;</span><span class="n">MeleeDefinition</span><span class="o">&gt;</span><span class="p">(</span><span class="s">&quot;Machete&quot;</span><span class="p">).</span><span class="n">Range</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">4</span><span class="p">;</span>
+<span class="w">        </span><span class="n">content</span><span class="p">.</span><span class="n">SetForSale</span><span class="p">(</span><span class="n">content</span><span class="p">.</span><span class="n">Item</span><span class="p">(</span><span class="s">&quot;Glock&quot;</span><span class="p">),</span><span class="w"> </span><span class="k">false</span><span class="p">);</span>
+
+<span class="w">        </span><span class="c1">// Regras da partida, do jogador e do zumbi comum.</span>
+<span class="w">        </span><span class="n">content</span><span class="p">.</span><span class="n">Game</span><span class="p">.</span><span class="n">Match</span><span class="p">.</span><span class="n">zombiesPerWave</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">10</span><span class="p">;</span>
+<span class="w">        </span><span class="n">content</span><span class="p">.</span><span class="n">Game</span><span class="p">.</span><span class="n">Player</span><span class="p">.</span><span class="n">walkSpeed</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">6</span><span class="p">;</span>
+<span class="w">        </span><span class="n">content</span><span class="p">.</span><span class="n">Game</span><span class="p">.</span><span class="n">Zombie</span><span class="p">.</span><span class="n">health</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">40</span><span class="p">;</span>
+
+<span class="w">        </span><span class="n">content</span><span class="p">.</span><span class="n">Sound</span><span class="p">(</span><span class="n">SoundNames</span><span class="p">.</span><span class="n">Footstep</span><span class="p">).</span><span class="n">Volume</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mf">.2f</span><span class="p">;</span>
+<span class="w">        </span><span class="n">content</span><span class="p">.</span><span class="n">SetText</span><span class="p">(</span><span class="s">&quot;pt&quot;</span><span class="p">,</span><span class="w"> </span><span class="s">&quot;menu.start&quot;</span><span class="p">,</span><span class="w"> </span><span class="s">&quot;Lutar&quot;</span><span class="p">);</span>
+<span class="w">    </span><span class="p">}</span>
+<span class="p">}</span>
+</code></pre></div>
+
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Método</th>
+<th>O que faz</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>Item</code>, <code>AddItem</code>, <code>SetForSale</code>, <code>SetMapWeight</code>, <code>SetSupplyWeight</code></td>
+<td>Encontra e adiciona itens, e decide onde eles aparecem</td>
+</tr>
+<tr>
+<td><code>SetModel</code>, <code>SetSkin</code>, <code>RedrawIcon</code></td>
+<td>Aparência de um item. O ícone é desenhado a partir do modelo</td>
+</tr>
+<tr>
+<td><code>Sound</code>, <code>AddSound</code>, <code>SetClips</code></td>
+<td>Sons de <code>.wav</code>, <code>.ogg</code> ou <code>.mp3</code>. Com vários arquivos, um é sorteado a cada vez</td>
+</tr>
+<tr>
+<td><code>AddEffect</code>, <code>AddClip</code></td>
+<td>Partículas e animações dos personagens, que o código toca pelo nome</td>
+</tr>
+<tr>
+<td><code>ReplaceTexture</code></td>
+<td>Mostra outra imagem no lugar de uma do jogo</td>
+</tr>
+<tr>
+<td><code>SetText</code>, <code>LoadTexts</code></td>
+<td>Muda textos. Um código de idioma novo adiciona um idioma</td>
+</tr>
+<tr>
+<td><code>AddZombie</code></td>
+<td>Um novo tipo de zumbi</td>
+</tr>
+<tr>
+<td><code>AddPiece</code></td>
+<td>Um modelo para o editor de mapas</td>
+</tr>
+<tr>
+<td><code>Game</code></td>
+<td>Todo o resto: todos os valores do jogo</td>
+</tr>
+</tbody>
+</table></div>
+<p>Os nomes de itens, sons, efeitos, texturas e animações estão no arquivo <code>Names.md</code> do conteúdo exportado (veja
+<a href="#modelos-no-blender">Modelos no Blender</a>). Quando um nome não existe, a mensagem na lista de mods mostra o mais parecido.</p>
+<h2 id="mudar-o-código-do-jogo">Mudar o código do jogo</h2>
+<p>Com a <a href="https://harmony.pardeike.net/articles/intro.html">Harmony</a>, que já vem no jogo, um mod roda o próprio código antes, depois ou no
+lugar de qualquer método, até dos privados. O jogo aplica todas as classes com o atributo <code>HarmonyPatch</code> quando o mod é ligado e as
+remove quando ele é desligado.</p>
+<div class="code"><button class="copy" data-done="Copiado">Copiar</button><pre><span></span><code><span class="k">using</span><span class="w"> </span><span class="nn">HarmonyLib</span><span class="p">;</span>
+<span class="k">using</span><span class="w"> </span><span class="nn">ZumbiBlocks.Data</span><span class="p">;</span>
+<span class="k">using</span><span class="w"> </span><span class="nn">ZumbiBlocks.Gameplay</span><span class="p">;</span>
+
+<span class="c1">/// Roda antes do método. Os parâmetros têm o mesmo nome que no jogo, e &quot;ref&quot; deixa mudar o valor.</span>
+<span class="na">[HarmonyPatch(typeof(PlayerAvatar), nameof(PlayerAvatar.TakeDamage))]</span>
+<span class="k">static</span><span class="w"> </span><span class="k">class</span><span class="w"> </span><span class="nc">ToughPlayers</span>
+<span class="p">{</span>
+<span class="w">    </span><span class="k">static</span><span class="w"> </span><span class="k">void</span><span class="w"> </span><span class="nf">Prefix</span><span class="p">(</span><span class="k">ref</span><span class="w"> </span><span class="kt">float</span><span class="w"> </span><span class="n">amount</span><span class="p">)</span><span class="w"> </span><span class="o">=&gt;</span><span class="w"> </span><span class="n">amount</span><span class="w"> </span><span class="o">/=</span><span class="w"> </span><span class="mi">2</span><span class="p">;</span>
+<span class="p">}</span>
+
+<span class="c1">/// Roda depois do método e muda o resultado.</span>
+<span class="na">[HarmonyPatch(typeof(ZombieTuning), nameof(ZombieTuning.HealthAt))]</span>
+<span class="k">static</span><span class="w"> </span><span class="k">class</span><span class="w"> </span><span class="nc">MoreHealth</span>
+<span class="p">{</span>
+<span class="w">    </span><span class="k">static</span><span class="w"> </span><span class="k">void</span><span class="w"> </span><span class="nf">Postfix</span><span class="p">(</span><span class="k">ref</span><span class="w"> </span><span class="kt">float</span><span class="w"> </span><span class="n">__result</span><span class="p">)</span><span class="w"> </span><span class="o">=&gt;</span><span class="w"> </span><span class="n">__result</span><span class="w"> </span><span class="o">*=</span><span class="w"> </span><span class="mf">1.5f</span><span class="p">;</span>
+<span class="p">}</span>
+</code></pre></div>
+
+<ul>
+<li>Um <code>Prefix</code> que devolve <code>false</code> impede o método do jogo de rodar. O mod <code>endless-hunt</code> faz isso.</li>
+<li><code>__instance</code> é o objeto, e <code>___nome</code>, com três sublinhados, é um campo privado dele.</li>
+<li>Métodos muito pequenos, de uma ou duas linhas simples, podem ser embutidos no código que os chama. Uma mudança neles pode não ter
+  efeito. Mude o método que os chama.</li>
+</ul>
+<p>O código do jogo é aberto: leia para achar o método de que precisa. Sem o projeto, ferramentas como o ILSpy mostram o código dos
+arquivos <code>ZumbiBlocks.*.dll</code> em <code>ZumbiBlocks_Data/Managed</code>.</p>
+<h2 id="eventos-e-componentes-próprios">Eventos e componentes próprios</h2>
+<div class="code"><button class="copy" data-done="Copiado">Copiar</button><pre><span></span><code><span class="k">using</span><span class="w"> </span><span class="nn">UnityEngine</span><span class="p">;</span>
+<span class="k">using</span><span class="w"> </span><span class="nn">UnityEngine.InputSystem</span><span class="p">;</span>
+<span class="k">using</span><span class="w"> </span><span class="nn">ZumbiBlocks.Gameplay</span><span class="p">;</span>
+<span class="k">using</span><span class="w"> </span><span class="nn">ZumbiBlocks.Mods</span><span class="p">;</span>
+
+<span class="k">public</span><span class="w"> </span><span class="k">class</span><span class="w"> </span><span class="nc">HighJump</span><span class="w"> </span><span class="p">:</span><span class="w"> </span><span class="n">Mod</span>
+<span class="p">{</span>
+<span class="w">    </span><span class="k">public</span><span class="w"> </span><span class="k">override</span><span class="w"> </span><span class="k">void</span><span class="w"> </span><span class="nf">OnLoad</span><span class="p">()</span>
+<span class="w">    </span><span class="p">{</span>
+<span class="w">        </span><span class="n">AddComponent</span><span class="o">&lt;</span><span class="n">Booster</span><span class="o">&gt;</span><span class="p">();</span>
+<span class="w">        </span><span class="n">GameEvents</span><span class="p">.</span><span class="n">ZombieKilled</span><span class="w"> </span><span class="o">+=</span><span class="w"> </span><span class="n">OnKill</span><span class="p">;</span>
+<span class="w">    </span><span class="p">}</span>
+
+<span class="w">    </span><span class="k">public</span><span class="w"> </span><span class="k">override</span><span class="w"> </span><span class="k">void</span><span class="w"> </span><span class="nf">OnUnload</span><span class="p">()</span><span class="w"> </span><span class="o">=&gt;</span><span class="w"> </span><span class="n">GameEvents</span><span class="p">.</span><span class="n">ZombieKilled</span><span class="w"> </span><span class="o">-=</span><span class="w"> </span><span class="n">OnKill</span><span class="p">;</span>
+
+<span class="w">    </span><span class="k">void</span><span class="w"> </span><span class="nf">OnKill</span><span class="p">(</span><span class="n">ZombieAgent</span><span class="w"> </span><span class="n">zombie</span><span class="p">,</span><span class="w"> </span><span class="n">PlayerAvatar</span><span class="w"> </span><span class="n">killer</span><span class="p">)</span><span class="w"> </span><span class="o">=&gt;</span><span class="w"> </span><span class="n">Debug</span><span class="p">.</span><span class="n">Log</span><span class="p">(</span><span class="s">$&quot;{zombie.name} morreu&quot;</span><span class="p">);</span>
+<span class="p">}</span>
+
+<span class="c1">/// Fica em todas as cenas até o mod ser desligado.</span>
+<span class="k">public</span><span class="w"> </span><span class="k">class</span><span class="w"> </span><span class="nc">Booster</span><span class="w"> </span><span class="p">:</span><span class="w"> </span><span class="n">MonoBehaviour</span>
+<span class="p">{</span>
+<span class="w">    </span><span class="k">void</span><span class="w"> </span><span class="nf">Update</span><span class="p">()</span>
+<span class="w">    </span><span class="p">{</span>
+<span class="w">        </span><span class="kt">var</span><span class="w"> </span><span class="n">player</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">PlayerAvatar</span><span class="p">.</span><span class="n">Local</span><span class="p">;</span>
+<span class="w">        </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">player</span><span class="w"> </span><span class="o">!=</span><span class="w"> </span><span class="k">null</span><span class="w"> </span><span class="o">&amp;&amp;</span><span class="w"> </span><span class="n">player</span><span class="p">.</span><span class="n">IsAlive</span><span class="w"> </span><span class="o">&amp;&amp;</span><span class="w"> </span><span class="n">Keyboard</span><span class="p">.</span><span class="n">current</span><span class="p">.</span><span class="n">jKey</span><span class="p">.</span><span class="n">wasPressedThisFrame</span><span class="p">)</span><span class="w"> </span><span class="n">player</span><span class="p">.</span><span class="n">Motor</span><span class="p">.</span><span class="n">Teleport</span><span class="p">(</span><span class="n">player</span><span class="p">.</span><span class="n">transform</span><span class="p">.</span><span class="n">position</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="n">Vector3</span><span class="p">.</span><span class="n">up</span><span class="w"> </span><span class="o">*</span><span class="w"> </span><span class="mi">5</span><span class="p">);</span>
+<span class="w">    </span><span class="p">}</span>
+<span class="p">}</span>
+</code></pre></div>
+
+<p><code>GameEvents</code> tem <code>MatchLoaded</code>, <code>MatchStarted</code>, <code>WaveStarted</code>, <code>MatchLeft</code>, <code>ZombieSpawned</code>, <code>ZombieKilled</code>, <code>PlayerSpawned</code> e
+<code>PlayerLifeChanged</code>. <code>HudController.Created</code> entrega uma camada da tela para a sua própria interface.</p>
+<h2 id="zumbis-e-chefes">Zumbis e chefes</h2>
+<p>Um tipo de zumbi tem a própria força, tamanho, cores e habilidades. Uma habilidade é um componente com o código que o torna especial:</p>
+<div class="code"><button class="copy" data-done="Copiado">Copiar</button><pre><span></span><code><span class="k">using</span><span class="w"> </span><span class="nn">UnityEngine</span><span class="p">;</span>
+<span class="k">using</span><span class="w"> </span><span class="nn">ZumbiBlocks.Data</span><span class="p">;</span>
+<span class="k">using</span><span class="w"> </span><span class="nn">ZumbiBlocks.Gameplay</span><span class="p">;</span>
+<span class="k">using</span><span class="w"> </span><span class="nn">ZumbiBlocks.Mods</span><span class="p">;</span>
+
+<span class="k">public</span><span class="w"> </span><span class="k">class</span><span class="w"> </span><span class="nc">Leapers</span><span class="w"> </span><span class="p">:</span><span class="w"> </span><span class="n">Mod</span>
+<span class="p">{</span>
+<span class="w">    </span><span class="k">public</span><span class="w"> </span><span class="k">override</span><span class="w"> </span><span class="k">void</span><span class="w"> </span><span class="nf">OnContent</span><span class="p">(</span><span class="n">ModContent</span><span class="w"> </span><span class="n">content</span><span class="p">)</span>
+<span class="w">    </span><span class="p">{</span>
+<span class="w">        </span><span class="kt">var</span><span class="w"> </span><span class="n">leaper</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">content</span><span class="p">.</span><span class="n">AddZombie</span><span class="p">(</span><span class="s">&quot;Leaper&quot;</span><span class="p">);</span>
+<span class="w">        </span><span class="n">leaper</span><span class="p">.</span><span class="n">share</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mf">.2f</span><span class="p">;</span><span class="w">     </span><span class="c1">// Um em cada cinco zumbis,</span>
+<span class="w">        </span><span class="n">leaper</span><span class="p">.</span><span class="n">firstWave</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">3</span><span class="p">;</span><span class="w">   </span><span class="c1">// a partir da terceira onda.</span>
+<span class="w">        </span><span class="n">leaper</span><span class="p">.</span><span class="n">size</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mf">.8f</span><span class="p">;</span>
+<span class="w">        </span><span class="n">leaper</span><span class="p">.</span><span class="n">tuning</span><span class="p">.</span><span class="n">health</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">60</span><span class="p">;</span>
+<span class="w">        </span><span class="n">leaper</span><span class="p">.</span><span class="n">tuning</span><span class="p">.</span><span class="n">speed</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">6</span><span class="p">;</span>
+<span class="w">        </span><span class="n">leaper</span><span class="p">.</span><span class="n">abilities</span><span class="p">.</span><span class="n">Add</span><span class="p">(</span><span class="k">typeof</span><span class="p">(</span><span class="n">PoisonDeath</span><span class="p">));</span>
+<span class="w">    </span><span class="p">}</span>
+<span class="p">}</span>
+
+<span class="k">public</span><span class="w"> </span><span class="k">class</span><span class="w"> </span><span class="nc">PoisonDeath</span><span class="w"> </span><span class="p">:</span><span class="w"> </span><span class="n">ZombieAbility</span>
+<span class="p">{</span>
+<span class="w">    </span><span class="k">public</span><span class="w"> </span><span class="k">override</span><span class="w"> </span><span class="k">void</span><span class="w"> </span><span class="nf">OnDeath</span><span class="p">()</span>
+<span class="w">    </span><span class="p">{</span>
+<span class="w">        </span><span class="k">foreach</span><span class="w"> </span><span class="p">(</span><span class="kt">var</span><span class="w"> </span><span class="n">player</span><span class="w"> </span><span class="k">in</span><span class="w"> </span><span class="n">PlayerAvatar</span><span class="p">.</span><span class="n">All</span><span class="p">)</span>
+<span class="w">            </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">Vector3</span><span class="p">.</span><span class="n">Distance</span><span class="p">(</span><span class="n">player</span><span class="p">.</span><span class="n">transform</span><span class="p">.</span><span class="n">position</span><span class="p">,</span><span class="w"> </span><span class="n">transform</span><span class="p">.</span><span class="n">position</span><span class="p">)</span><span class="w"> </span><span class="o">&lt;</span><span class="w"> </span><span class="mi">4</span><span class="p">)</span><span class="w"> </span><span class="n">player</span><span class="p">.</span><span class="n">TakeDamage</span><span class="p">(</span><span class="mi">15</span><span class="p">,</span><span class="w"> </span><span class="k">false</span><span class="p">);</span>
+<span class="w">        </span><span class="n">Tell</span><span class="p">(</span><span class="mi">1</span><span class="p">);</span>
+<span class="w">    </span><span class="p">}</span>
+
+<span class="w">    </span><span class="c1">/// Roda em todos os computadores depois de Tell.</span>
+<span class="w">    </span><span class="k">public</span><span class="w"> </span><span class="k">override</span><span class="w"> </span><span class="k">void</span><span class="w"> </span><span class="nf">OnMessage</span><span class="p">(</span><span class="kt">byte</span><span class="w"> </span><span class="n">message</span><span class="p">,</span><span class="w"> </span><span class="n">Vector3</span><span class="w"> </span><span class="k">value</span><span class="p">)</span><span class="w"> </span><span class="o">=&gt;</span><span class="w"> </span><span class="n">EffectPlayer</span><span class="p">.</span><span class="n">Play</span><span class="p">(</span><span class="n">EffectNames</span><span class="p">.</span><span class="n">GroundBurst</span><span class="p">,</span><span class="w"> </span><span class="n">transform</span><span class="p">.</span><span class="n">position</span><span class="p">,</span><span class="w"> </span><span class="n">Quaternion</span><span class="p">.</span><span class="n">LookRotation</span><span class="p">(</span><span class="n">Vector3</span><span class="p">.</span><span class="n">up</span><span class="p">));</span>
+<span class="p">}</span>
+</code></pre></div>
+
+<ul>
+<li>Com <code>share</code> em 0, o tipo só aparece quando o código chama <code>ZombieDirector.Instance.Spawn(wave, kind, point)</code>.</li>
+<li><code>Zombie.TakeControl()</code> para o comportamento comum, e a habilidade passa a mover o zumbi com <code>Step</code> e <code>TurnTowards</code> e a mostrar
+  animações com <code>Show</code>. <code>GiveBackControl()</code> encerra.</li>
+</ul>
+<p>O mod <code>brute</code> é um chefe completo: três ataques, barra de vida, rugido, recompensa e página de opções.</p>
+<h2 id="rede">Rede</h2>
+<p>O servidor decide vida, dano, zumbis, itens e ondas. Cada jogador move o próprio personagem. Por isso, confira
+<code>NetworkManager.Singleton.IsServer</code> antes de criar ou ferir algo.</p>
+<ul>
+<li><code>ZombieAbility.Tell</code> manda uma mensagem pequena sobre um zumbi para todos os computadores.</li>
+<li>Para mais do que isso, faça um prefab com o seu próprio <code>NetworkBehaviour</code>, com <code>NetworkVariable</code> e <code>Rpc</code>, como em qualquer jogo com
+  Netcode for GameObjects. Chame <code>SpawnablePrefabs.Add(prefab)</code> em <code>OnLoad</code> e crie cópias dele no servidor. Isso precisa do projeto da
+  Unity, que completa o código das classes de rede ao compilar.</li>
+<li>Um mod com objetos de rede não pode ser <code>clientSide</code>.</li>
+</ul>
+<h2 id="arquivos-feitos-na-unity">Arquivos feitos na Unity</h2>
+<p>Coloque prefabs, materiais, shaders, animações, partículas ou cenas em uma pasta chamada <code>Bundle</code> dentro do seu mod em <code>Assets/Mods</code>. O
+Mod Kit empacota tudo, e o código pega com <code>Files.Asset&lt;GameObject&gt;("Nome")</code>. Componentes do seu mod nesses prefabs funcionam.
+Um <code>Bundle</code> empacotado só funciona no sistema escolhido em <strong>File &gt; Build Profiles</strong>, Windows ou Linux.</p>
+<p>Para modelos, imagens e sons isso não é necessário: arquivos comuns bastam.</p>
+<h2 id="página-de-opções">Página de opções</h2>
+<div class="code"><button class="copy" data-done="Copiado">Copiar</button><pre><span></span><code><span class="k">using</span><span class="w"> </span><span class="nn">UnityEngine.UIElements</span><span class="p">;</span>
+<span class="k">using</span><span class="w"> </span><span class="nn">ZumbiBlocks.Mods</span><span class="p">;</span>
+<span class="k">using</span><span class="w"> </span><span class="nn">ZumbiBlocks.UI</span><span class="p">;</span>
+
+<span class="k">public</span><span class="w"> </span><span class="k">class</span><span class="w"> </span><span class="nc">WithOptions</span><span class="w"> </span><span class="p">:</span><span class="w"> </span><span class="n">Mod</span>
+<span class="p">{</span>
+<span class="w">    </span><span class="na">[System.Serializable]</span>
+<span class="w">    </span><span class="k">public</span><span class="w"> </span><span class="k">class</span><span class="w"> </span><span class="nc">Options</span>
+<span class="w">    </span><span class="p">{</span>
+<span class="w">        </span><span class="k">public</span><span class="w"> </span><span class="kt">int</span><span class="w"> </span><span class="n">lives</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">3</span><span class="p">;</span>
+<span class="w">    </span><span class="p">}</span>
+
+<span class="w">    </span><span class="n">Options</span><span class="w"> </span><span class="n">options</span><span class="p">;</span>
+
+<span class="w">    </span><span class="k">public</span><span class="w"> </span><span class="k">override</span><span class="w"> </span><span class="k">void</span><span class="w"> </span><span class="nf">OnLoad</span><span class="p">()</span><span class="w"> </span><span class="o">=&gt;</span><span class="w"> </span><span class="n">options</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">LoadOptions</span><span class="o">&lt;</span><span class="n">Options</span><span class="o">&gt;</span><span class="p">();</span>
+
+<span class="w">    </span><span class="c1">/// O botão &quot;Opções&quot; aparece ao lado do mod na lista.</span>
+<span class="w">    </span><span class="k">public</span><span class="w"> </span><span class="k">override</span><span class="w"> </span><span class="k">void</span><span class="w"> </span><span class="nf">OnOptions</span><span class="p">(</span><span class="n">VisualElement</span><span class="w"> </span><span class="n">page</span><span class="p">)</span><span class="w"> </span><span class="o">=&gt;</span><span class="w"> </span><span class="n">page</span><span class="p">.</span><span class="n">Add</span><span class="p">(</span><span class="n">UiKit</span><span class="p">.</span><span class="n">Picker</span><span class="p">(()</span><span class="w"> </span><span class="o">=&gt;</span><span class="w"> </span><span class="s">$&quot;{options.lives} vidas&quot;</span><span class="p">,</span><span class="w"> </span><span class="n">step</span><span class="w"> </span><span class="o">=&gt;</span>
+<span class="w">    </span><span class="p">{</span>
+<span class="w">        </span><span class="n">options</span><span class="p">.</span><span class="n">lives</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">UnityEngine</span><span class="p">.</span><span class="n">Mathf</span><span class="p">.</span><span class="n">Clamp</span><span class="p">(</span><span class="n">options</span><span class="p">.</span><span class="n">lives</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="n">step</span><span class="p">,</span><span class="w"> </span><span class="mi">1</span><span class="p">,</span><span class="w"> </span><span class="mi">9</span><span class="p">);</span>
+<span class="w">        </span><span class="n">SaveOptions</span><span class="p">(</span><span class="n">options</span><span class="p">);</span>
+<span class="w">    </span><span class="p">}));</span>
+<span class="p">}</span>
+</code></pre></div>
+
+<p>A página é um elemento comum do UI Toolkit, então dá para colocar qualquer coisa nela.</p>
+<h2 id="mapas">Mapas</h2>
+<p>Mapas não precisam de código. O jogo tem um editor: <strong>Mods &gt; Editor de mapas &gt; Novo mapa</strong>. <strong>Editar cópia</strong> começa da cidade ou de
+qualquer outro mapa.</p>
+<ol>
+<li>Escolha algo no painel da esquerda e clique onde quer colocar. Blocos e áreas também podem ser desenhados arrastando.</li>
+<li>Clique em um objeto para selecionar. Arraste para mover, ou puxe as setas, os anéis (<strong>2</strong>) e os cubos (<strong>3</strong>).</li>
+<li>Coloque pelo menos uma área para os <strong>jogadores</strong> e uma para os <strong>zumbis</strong>. Áreas de itens e de suprimentos enchem o mapa.</li>
+<li>Aperte <strong>F5</strong> para testar o mapa em uma partida. Sair da partida traz você de volta para o editor.</li>
+<li><strong>Ctrl+S</strong> salva.</li>
+</ol>
+<p><strong>F1</strong> lista as teclas. Três botões no topo ajudam a achar erros: por onde os zumbis andam, como fica de noite e a verificação do mapa.</p>
+<p>Quando você joga um mapa com outras pessoas, o jogo envia o mapa sozinho. Ninguém precisa instalar nada. Para passar um mapa para
+alguém, mande o arquivo da pasta <code>Maps</code>, que fica ao lado da pasta <code>Mods</code>. Um mod também pode trazer mapas na própria pasta <code>maps</code>.</p>
+<p>Um mapa é um arquivo de texto com um objeto em cada linha, então também dá para mudar à mão:</p>
+<div class="code"><button class="copy" data-done="Copiado">Copiar</button><pre><span></span><code><span class="p">{</span>
+<span class="w">  </span><span class="nt">&quot;format&quot;</span><span class="p">:</span><span class="w"> </span><span class="mi">1</span><span class="p">,</span>
+<span class="w">  </span><span class="nt">&quot;name&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;Meu mapa&quot;</span><span class="p">,</span>
+<span class="w">  </span><span class="nt">&quot;description&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;Aparece quando o mapa é escolhido.&quot;</span><span class="p">,</span>
+<span class="w">  </span><span class="nt">&quot;hour&quot;</span><span class="p">:</span><span class="w"> </span><span class="mf">18.5</span><span class="p">,</span>
+<span class="w">  </span><span class="nt">&quot;hourStays&quot;</span><span class="p">:</span><span class="w"> </span><span class="kc">true</span><span class="p">,</span>
+<span class="w">  </span><span class="nt">&quot;objects&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">[</span>
+<span class="w">    </span><span class="p">{</span><span class="w"> </span><span class="nt">&quot;block&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;Box&quot;</span><span class="p">,</span><span class="w"> </span><span class="nt">&quot;at&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="mi">0</span><span class="p">,</span><span class="w"> </span><span class="mf">-0.5</span><span class="p">,</span><span class="w"> </span><span class="mi">0</span><span class="p">],</span><span class="w"> </span><span class="nt">&quot;size&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="mi">60</span><span class="p">,</span><span class="w"> </span><span class="mi">1</span><span class="p">,</span><span class="w"> </span><span class="mi">60</span><span class="p">],</span><span class="w"> </span><span class="nt">&quot;color&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;#4a5e2e&quot;</span><span class="w"> </span><span class="p">},</span>
+<span class="w">    </span><span class="p">{</span><span class="w"> </span><span class="nt">&quot;piece&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;House_Garage&quot;</span><span class="p">,</span><span class="w"> </span><span class="nt">&quot;at&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="mi">10</span><span class="p">,</span><span class="w"> </span><span class="mf">-0.15</span><span class="p">,</span><span class="w"> </span><span class="mi">5</span><span class="p">],</span><span class="w"> </span><span class="nt">&quot;turn&quot;</span><span class="p">:</span><span class="w"> </span><span class="mi">90</span><span class="p">,</span><span class="w"> </span><span class="nt">&quot;paint&quot;</span><span class="p">:</span><span class="w"> </span><span class="mi">2</span><span class="w"> </span><span class="p">},</span>
+<span class="w">    </span><span class="p">{</span><span class="w"> </span><span class="nt">&quot;light&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;#ffd696&quot;</span><span class="p">,</span><span class="w"> </span><span class="nt">&quot;at&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="mi">4</span><span class="p">,</span><span class="w"> </span><span class="mi">3</span><span class="p">,</span><span class="w"> </span><span class="mi">0</span><span class="p">],</span><span class="w"> </span><span class="nt">&quot;range&quot;</span><span class="p">:</span><span class="w"> </span><span class="mi">10</span><span class="p">,</span><span class="w"> </span><span class="nt">&quot;strength&quot;</span><span class="p">:</span><span class="w"> </span><span class="mf">1.5</span><span class="p">,</span><span class="w"> </span><span class="nt">&quot;nightOnly&quot;</span><span class="p">:</span><span class="w"> </span><span class="kc">true</span><span class="w"> </span><span class="p">},</span>
+<span class="w">    </span><span class="p">{</span><span class="w"> </span><span class="nt">&quot;light&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;#ffffff&quot;</span><span class="p">,</span><span class="w"> </span><span class="nt">&quot;at&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="mi">8</span><span class="p">,</span><span class="w"> </span><span class="mi">6</span><span class="p">,</span><span class="w"> </span><span class="mi">0</span><span class="p">],</span><span class="w"> </span><span class="nt">&quot;turn&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="mi">60</span><span class="p">,</span><span class="w"> </span><span class="mi">90</span><span class="p">,</span><span class="w"> </span><span class="mi">0</span><span class="p">],</span><span class="w"> </span><span class="nt">&quot;cone&quot;</span><span class="p">:</span><span class="w"> </span><span class="mi">45</span><span class="p">,</span><span class="w"> </span><span class="nt">&quot;softness&quot;</span><span class="p">:</span><span class="w"> </span><span class="mf">0.4</span><span class="p">,</span><span class="w"> </span><span class="nt">&quot;range&quot;</span><span class="p">:</span><span class="w"> </span><span class="mi">20</span><span class="p">,</span><span class="w"> </span><span class="nt">&quot;strength&quot;</span><span class="p">:</span><span class="w"> </span><span class="mi">3</span><span class="p">,</span><span class="w"> </span><span class="nt">&quot;effect&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;Flicker&quot;</span><span class="w"> </span><span class="p">},</span>
+<span class="w">    </span><span class="p">{</span><span class="w"> </span><span class="nt">&quot;area&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;Players&quot;</span><span class="p">,</span><span class="w"> </span><span class="nt">&quot;at&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="mi">0</span><span class="p">,</span><span class="w"> </span><span class="mi">0</span><span class="p">,</span><span class="w"> </span><span class="mi">0</span><span class="p">],</span><span class="w"> </span><span class="nt">&quot;size&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="mi">6</span><span class="p">,</span><span class="w"> </span><span class="mi">1</span><span class="p">,</span><span class="w"> </span><span class="mi">6</span><span class="p">]</span><span class="w"> </span><span class="p">},</span>
+<span class="w">    </span><span class="p">{</span><span class="w"> </span><span class="nt">&quot;area&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;Zombies&quot;</span><span class="p">,</span><span class="w"> </span><span class="nt">&quot;at&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="mi">-20</span><span class="p">,</span><span class="w"> </span><span class="mi">0</span><span class="p">,</span><span class="w"> </span><span class="mi">20</span><span class="p">],</span><span class="w"> </span><span class="nt">&quot;size&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="mi">8</span><span class="p">,</span><span class="w"> </span><span class="mi">1</span><span class="p">,</span><span class="w"> </span><span class="mi">8</span><span class="p">]</span><span class="w"> </span><span class="p">}</span>
+<span class="w">  </span><span class="p">]</span>
+<span class="p">}</span>
+</code></pre></div>
+
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Objeto</th>
+<th>Tipos</th>
+<th>Outros valores</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>piece</code></td>
+<td>Um modelo do jogo ou de um mod, como <code>container-port.Barrel</code></td>
+<td><code>turn</code>, <code>size</code> (1 é o original), <code>paint</code> de 0 a 5</td>
+</tr>
+<tr>
+<td><code>block</code></td>
+<td><code>Box</code>, <code>Ramp</code>, <code>Stairs</code>, <code>Cylinder</code></td>
+<td><code>turn</code>, <code>size</code> em metros, <code>color</code>, <code>surface</code>: <code>Default</code>, <code>Metal</code> ou <code>Wood</code></td>
+</tr>
+<tr>
+<td><code>light</code></td>
+<td>A cor dela</td>
+<td><code>range</code> em metros, <code>strength</code>, <code>nightOnly</code>, <code>effect</code>: <code>Steady</code>, <code>Flicker</code> ou <code>Pulse</code>. Com <code>cone</code>, a abertura em graus, ela só ilumina na direção de <code>turn</code>. <code>softness</code> de 0 a 1 suaviza a borda</td>
+</tr>
+<tr>
+<td><code>area</code></td>
+<td><code>Players</code>, <code>Zombies</code>, <code>Items</code>, <code>Supplies</code>, <code>Ladder</code></td>
+<td><code>turn</code>, <code>size</code> em metros</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><code>at</code> é lado, altura e frente, em metros. O centro de um bloco fica no meio dele, e o de uma peça, no pé.</li>
+<li><code>turn</code> é em graus. Uma lista de três números gira em todos os eixos.</li>
+<li><code>hour</code> vai de 0 a 24. Sem ele, a partida começa na mesma hora que na cidade.</li>
+<li>Um mapa vai até 300 m para cada lado do centro e tem até 5000 objetos. A cidade tem menos de 400.</li>
+</ul>
+<h2 id="modelos-no-blender">Modelos no Blender</h2>
+<p><strong>ZumbiBlocks &gt; Mod Kit &gt; Export the content of the game</strong> grava todos os modelos, ícones, imagens, sons, textos e nomes do jogo em uma
+pasta. Ela serve para ser entregue a quem cria mods sem ter o projeto.</p>
+<ol>
+<li>Abra um modelo do jogo com <strong>Arquivo &gt; Importar &gt; glTF 2.0</strong> para ver o tamanho e a posição certos.</li>
+<li>Faça o seu no mesmo lugar. A origem da cena é a mão que segura o objeto.</li>
+<li>Exporte com <strong>Arquivo &gt; Exportar &gt; glTF 2.0</strong>, formato <strong>glTF Binary (.glb)</strong>, sem compressão.</li>
+<li>Carregue com <code>Files.Model("katana.glb")</code>.</li>
+</ol>
+<ul>
+<li>Armas de fogo apontam para <strong>+X</strong>. Armas brancas apontam para cima, com o fio para <strong>+X</strong>.</li>
+<li>Cores simples e imagens dos materiais funcionam. Para animações e esqueletos, use <a href="#arquivos-feitos-na-unity">arquivos feitos na Unity</a>.</li>
+<li>Um material com o nome de um do jogo, como <code>M_Palette</code>, usa o do jogo. Dê outro nome para os seus.</li>
+</ul>
+<p>Em armas de fogo, estes objetos vazios (<strong>Adicionar &gt; Vazio</strong>) dizem onde fica cada coisa. O nome deles precisa terminar assim:</p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Fim do nome</th>
+<th>Lugar</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>_Muzzle</code></td>
+<td>Ponta do cano</td>
+</tr>
+<tr>
+<td><code>_SightAnchor</code></td>
+<td>Mira de trás, perto do olho</td>
+</tr>
+<tr>
+<td><code>_SightFront</code></td>
+<td>Mira da frente, na ponta</td>
+</tr>
+<tr>
+<td><code>_ShellEject</code></td>
+<td>Por onde saem as cápsulas</td>
+</tr>
+<tr>
+<td><code>_Magazine</code></td>
+<td>O carregador. Este é um objeto com malha e sai da arma durante a recarga</td>
+</tr>
+</tbody>
+</table></div>
+<p>Com os dois pontos da mira, o jogo alinha a arma com o olho sozinho.</p>
+<p>As armas do jogo tiram as cores de uma imagem só, <code>T_Palette.png</code>. Copie, pinte os quadrados e use com <code>SetSkin</code>. O exemplo <code>golden-ak47</code>
+faz isso com uma AK47.</p>
+<h2 id="encontrar-erros">Encontrar erros</h2>
+<ul>
+<li>A lista de mods mostra o motivo quando um mod não conseguiu começar.</li>
+<li>Tudo o que <code>Debug.Log</code> escreve, e todos os erros, ficam no arquivo <code>Player.log</code>, ao lado da pasta <code>Mods</code>.</li>
+<li>O jogo lê a pasta de novo cada vez que você volta para ele. Um <code>.dll</code> novo substitui o código antigo sem fechar o jogo.</li>
+<li><code>ZumbiBlocks.exe -mods "C:\minha pasta"</code> usa outra pasta de mods. <code>-nomods</code> abre sem nenhum.</li>
+<li>Os mods não mudam durante uma partida.</li>
+<li>Para testar com dois jogadores em um computador, abra uma segunda cópia com <code>ZumbiBlocks.exe -profile second.json</code>.</li>
+</ul>
+<h2 id="exemplos">Exemplos</h2>
+<p>Todos estão prontos e vêm com o código, na pasta <code>ModExamples</code>.</p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Mod</th>
+<th>Mostra</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>brute</code></td>
+<td>Um chefe com ataques próprios, sons, barra de vida, recompensa e opções</td>
+</tr>
+<tr>
+<td><code>endless-hunt</code></td>
+<td>Mudanças no código: ondas que chegam aos poucos, zumbis que sempre acham os jogadores</td>
+</tr>
+<tr>
+<td><code>horde-night</code></td>
+<td>Regras da partida, zumbis e luz do dia</td>
+</tr>
+<tr>
+<td><code>katana</code></td>
+<td>Arma nova com modelo do Blender</td>
+</tr>
+<tr>
+<td><code>laser-pistol</code></td>
+<td>Arma nova com som e cores próprios</td>
+</tr>
+<tr>
+<td><code>golden-ak47</code></td>
+<td>Cores novas para uma arma. Só aparência</td>
+</tr>
+<tr>
+<td><code>container-port</code></td>
+<td>Peças para o editor de mapas e um mapa que as usa</td>
+</tr>
+<tr>
+<td><code>francais</code></td>
+<td>Idioma novo</td>
+</tr>
+</tbody>
+</table></div></main></div>
+</div>
+<footer><div class="wrap"><p>Jogo original de <strong>AdrianKS</strong>. Atualizado por <strong>Acaso</strong>. Projeto de fã, não oficial e sem fins lucrativos.</p><p><a href="https://github.com/acasoq-web/ZumbiBlocks">GitHub</a><br><a href="https://zumbiblocks.yolasite.com/">Site original de ZumbiBlocks</a><br><a href="https://store.steampowered.com/app/1941780/">Zumbi Blocks 2 na Steam</a></p></div></footer>
+</body>
+</html>

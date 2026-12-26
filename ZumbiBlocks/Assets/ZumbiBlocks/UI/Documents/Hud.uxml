@@ -1,0 +1,54 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements">
+    <ui:VisualElement name="hud" class="fill hud" picking-mode="Ignore">
+        <ui:VisualElement name="scope" class="fill hidden" picking-mode="Ignore">
+            <ui:VisualElement class="scope-shade scope-shade--top" picking-mode="Ignore" />
+            <ui:VisualElement class="scope-shade scope-shade--bottom" picking-mode="Ignore" />
+            <ui:VisualElement class="scope-shade scope-shade--left" picking-mode="Ignore" />
+            <ui:VisualElement class="scope-shade scope-shade--right" picking-mode="Ignore" />
+            <ui:VisualElement name="scope-lens" class="scope-lens" picking-mode="Ignore" />
+        </ui:VisualElement>
+        <ui:VisualElement name="tags" class="fill" picking-mode="Ignore" />
+        <ui:VisualElement name="splashes" class="fill" picking-mode="Ignore" />
+        <ui:VisualElement name="bleeding" class="fill bleeding hidden" picking-mode="Ignore" />
+
+        <ui:VisualElement name="body" class="fill" picking-mode="Ignore">
+            <ui:VisualElement name="dot" class="centre dot" picking-mode="Ignore" />
+            <ui:VisualElement name="crosshair" class="crosshair" picking-mode="Ignore" />
+            <ui:VisualElement name="interact" class="centre interact hidden" picking-mode="Ignore" />
+            <ui:VisualElement name="hit-marker" class="crosshair hit-marker hidden" picking-mode="Ignore" />
+
+            <ui:VisualElement name="stance" class="stance" picking-mode="Ignore" />
+            <ui:VisualElement name="noise-icon" class="meter-icon noise-icon" picking-mode="Ignore" />
+            <ui:VisualElement name="noise-bar" class="meter-bar noise-bar" picking-mode="Ignore" />
+            <ui:VisualElement name="sight-icon" class="meter-icon sight-icon" picking-mode="Ignore" />
+            <ui:VisualElement name="sight-bar" class="meter-bar sight-bar" picking-mode="Ignore" />
+            <ui:VisualElement name="stamina-bar" class="stamina-bar" picking-mode="Ignore" />
+            <ui:VisualElement class="life-bar life-back" picking-mode="Ignore" />
+            <ui:VisualElement name="life-bar" class="life-bar" picking-mode="Ignore" />
+            <ui:Label name="life-text" class="life-text" picking-mode="Ignore" />
+
+            <ui:VisualElement name="slots" class="hud-slots" picking-mode="Ignore" />
+            <ui:Label name="weapon-loaded" class="weapon-loaded" picking-mode="Ignore" />
+            <ui:Label name="weapon-reserve" class="weapon-reserve" picking-mode="Ignore" />
+            <ui:Label name="weapon-name" class="weapon-name" picking-mode="Ignore" />
+            <ui:VisualElement name="revive" class="centre revive hidden" picking-mode="Ignore"><ui:VisualElement name="revive-bar" class="revive-bar" picking-mode="Ignore" /></ui:VisualElement>
+            <ui:VisualElement name="throw-bar" class="throw-bar" picking-mode="Ignore" />
+        </ui:VisualElement>
+
+        <ui:Label name="clock" class="clock" picking-mode="Ignore" />
+        <ui:Label name="big-message" class="big-message" picking-mode="Ignore" />
+        <ui:Label name="notice" class="notice" picking-mode="Ignore" />
+        <ui:Label name="pickup" class="pickup" picking-mode="Ignore" />
+
+        <ui:VisualElement name="chat" class="chat" picking-mode="Ignore">
+            <ui:VisualElement name="chat-lines" picking-mode="Ignore" />
+            <ui:TextField name="chat-input" class="chat-input hidden" max-length="100" />
+        </ui:VisualElement>
+
+        <ui:VisualElement name="scoreboard" class="scoreboard hidden" picking-mode="Ignore" />
+        <ui:VisualElement name="inventory" class="fill hidden">
+            <ui:VisualElement name="inventory-window" class="inventory" />
+        </ui:VisualElement>
+        <ui:VisualElement name="pause" class="fill pause hidden" />
+    </ui:VisualElement>
+</ui:UXML>

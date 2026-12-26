@@ -1,0 +1,42 @@
+<main>
+<section id="inicio"><div class="wrap cols">
+  <div class="film">{{trailer}}</div>
+  <aside class="side">
+    <a class="btn red" href="#baixar">Download the game</a>
+    <a class="btn" href="#projeto">Unity project</a>
+    <a class="btn" href="manual.html">Modding manual</a>
+    <p class="small">Made with <strong>{{unity}}</strong>.<br>Free, for Windows 10 and 11 and Linux.</p>
+  </aside>
+</div></section>
+
+<section id="baixar"><div class="wrap">
+  <h2>Download</h2>
+  <div class="pick">
+    <div class="card main"><h3>Clean game</h3><p>Only the game. Joins any server without mods.</p><div class="systems"><a class="btn red" href="{{url:game}}">Download for Windows<small>{{size:game}}</small></a><a class="btn red" href="{{url:game-linux}}">Download for Linux<small>{{size:game-linux}}</small></a></div></div>
+    <div class="card"><h3>Game with mods</h3><p>The same game with the example mods already installed.</p><div class="systems"><a class="btn" href="{{url:modded}}">Download for Windows<small>{{size:modded}}</small></a><a class="btn" href="{{url:modded-linux}}">Download for Linux<small>{{size:modded-linux}}</small></a></div></div>
+  </div>
+  <p><strong>Windows:</strong> extract the .zip and open <code>ZumbiBlocks.exe</code>. The game has no digital signature, so Windows may show a warning: click <strong>More info</strong> and then <strong>Run anyway</strong>.</p>
+  <p><strong>Linux (64-bit):</strong> extract the .tar.gz and open <code>ZumbiBlocks.x86_64</code>. Linux and Windows players share the same servers.</p>
+  <p>To play with friends, create a server in the menu and share the code. Matches over the internet use the servers of Unity, which create an anonymous account for each player.</p>
+</div></section>
+
+<section id="mods"><div class="wrap">
+  <h2>Mods</h2>
+  <div class="feature">{{loop:mods}}<div><p>A mod is a C# program with the same access as the code of the game. The manual goes from installing one to making your first boss, with code to copy.</p><div class="row"><a class="btn red" href="manual.html">Read the manual</a><a class="btn" href="{{pdf:manual}}">Download as PDF<small>{{pdfsize:manual}}</small></a></div></div></div>
+  <h3>Example mods</h3>
+  <p>All of them include their code. In the game, open <strong>Mods &gt; Open folder</strong> and extract the mod there.</p>
+  <div class="mods">{{mods}}</div>
+  <p class="small">Mods are programs, and the game does not check what they do. Install only mods from people you trust.</p>
+</div></section>
+
+<section id="mapas"><div class="wrap">
+  <h2>Map editor</h2>
+  <div class="feature">{{loop:maps}}<div><p>Build your map inside the game and press <kbd>F5</kbd> to play on it right away. Whoever joins your server gets the map automatically.</p><p>It is in <strong>Mods &gt; Map editor</strong>. <a href="manual.html#maps">See the manual</a></p></div></div>
+</div></section>
+
+<section id="projeto"><div class="wrap">
+  <h2>Unity project</h2>
+  <div class="feature">{{loop:project}}<div><p>Code, models, the map of the city and the example mods, ready to open and change.</p><ol class="steps"><li>Install <strong>{{unity}}</strong> with Unity Hub.</li><li>Extract the project and open the folder <code>ZumbiBlocks</code> in the Hub.</li><li>Open the scene <code>Menu</code> and press Play.</li></ol><div class="row"><a class="btn red" href="{{url:project}}">Download the project<small>{{size:project}}</small></a><a class="btn" href="{{repository}}">See it on GitHub</a></div></div></div>
+  <p>The project comes without a server account. To build your own version with matches over the internet, follow the guide <a href="servers.html">Servers on the internet</a>.</p>
+</div></section>
+</main>

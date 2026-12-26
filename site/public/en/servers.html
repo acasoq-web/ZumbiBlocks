@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Servers on the internet - ZumbiBlocks</title>
+<meta name="description" content="ZumbiBlocks rewritten from scratch in C# with Unity 6.7 LTS. Free game for Windows and Linux, with online servers, mods, a map editor and an open project.">
+<link rel="canonical" href="https://acasoq-web.github.io/ZumbiBlocks/en/servers.html">
+<meta property="og:type" content="website"><meta property="og:title" content="Servers on the internet - ZumbiBlocks"><meta property="og:description" content="ZumbiBlocks rewritten from scratch in C# with Unity 6.7 LTS. Free game for Windows and Linux, with online servers, mods, a map editor and an open project.">
+<meta property="og:url" content="https://acasoq-web.github.io/ZumbiBlocks/en/servers.html"><meta property="og:image" content="https://acasoq-web.github.io/ZumbiBlocks/img/share.jpg"><meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#8b0000">
+<link rel="icon" href="../img/icon.png">
+<link rel="stylesheet" href="../assets/style.css">
+<script src="../assets/site.js" defer></script>
+</head>
+<body class="docs">
+<a class="skip" href="#content">Skip to the content</a>
+<header class="top"><canvas aria-hidden="true"></canvas><div class="wrap">
+<button class="head" aria-label="Shoot the head of the zombie"><span class="cube"><i style="background-image:url(../img/face0.png)"></i><i style="background-image:url(../img/face1.png)"></i><i style="background-image:url(../img/face2.png)"></i><i style="background-image:url(../img/face3.png)"></i><i style="background-image:url(../img/face4.png)"></i><i style="background-image:url(../img/face5.png)"></i></span></button>
+<div><p class="name"><a href="index.html">ZumbiBlocks</a></p><p class="slogan">Servers on the internet</p></div>
+</div></header>
+<nav class="menu"><div class="wrap"><a href="index.html#inicio">Home</a><a href="index.html#baixar">Download</a><a href="index.html#mods">Mods</a><a href="index.html#mapas">Maps</a><a href="index.html#projeto">Project</a><a href="manual.html">Manual</a><a class="lang" lang="pt-BR" href="../servidores.html">Português</a></div></nav>
+<div id="content">
+<div class="wrap guide"><aside class="toc"><input class="find" type="search" placeholder="Search the manual" aria-label="Search the manual" data-none="Nothing found."><div class="got" aria-live="polite"></div><nav><ul><li><a href="#turning-it-on">Turning it on</a></li><li><a href="#playing">Playing</a></li><li><a href="#cost">Cost</a></li><li><a href="#before-you-distribute">Before you distribute</a></li><li><a href="#common-problems">Common problems</a></li><li><a href="#turning-it-off">Turning it off</a></li><li><a href="#for-programmers">For programmers</a></li></ul></nav><p style="margin-top:14px"><a class="btn" href="../downloads/ZumbiBlocks-Servers.pdf" download>Download as PDF</a></p></aside><main class="text"><h1 id="servers-on-the-internet">Servers on the internet</h1>
+<p>The game is ready to show matches of the internet in its server list. This part is <strong>off</strong> until you turn it on, because
+everyone who builds the game has to use their own Unity account.</p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th></th>
+<th>Off (default)</th>
+<th>On</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Alone, local network and by IP</td>
+<td>Yes</td>
+<td>Yes</td>
+</tr>
+<tr>
+<td>Server list</td>
+<td>Local network only</td>
+<td>Local network and internet</td>
+</tr>
+<tr>
+<td>Friends over the internet</td>
+<td>The host opens a port on the router</td>
+<td>No open ports, through the list or a code</td>
+</tr>
+<tr>
+<td>Unity account</td>
+<td>Not needed</td>
+<td>Needed, only by who builds the game</td>
+</tr>
+</tbody>
+</table></div>
+<p>Players never create an account.</p>
+<h2 id="turning-it-on">Turning it on</h2>
+<p>Open the project in Unity and go to <strong>ZumbiBlocks &gt; Online Servers</strong>. The window shows what is done and what is missing.</p>
+<ol>
+<li><strong>Install the package.</strong> Click <strong>Install</strong> and wait for Unity to finish. It is the official package <em>Multiplayer Services</em>.</li>
+<li><strong>Link the project to your account.</strong> Click <strong>Open Services settings</strong> (the same as <strong>Edit &gt; Project Settings &gt; Services</strong>).
+   Sign in to Unity, choose your organization and create a new cloud project.
+   - If it says "You are signed out", click <strong>Sign in...</strong>, which opens the login of the Unity Hub.
+   - If a project that is not yours is already there, unlink it first, or click <strong>Remove the id</strong>. Otherwise the matches count for someone else's account.</li>
+<li><strong>Try it.</strong> Press Play and open <strong>Start Game &gt; Join server</strong>. It should say "No servers found".
+   If it says "The internet servers are not available", see the table at the end.</li>
+<li><strong>Build the game</strong> in <strong>File &gt; Build Profiles</strong>. The configuration goes with it.</li>
+</ol>
+<p>To play together everyone needs the same build: the matches of a cloud project only appear in games built with that project.</p>
+<h2 id="playing">Playing</h2>
+<ul>
+<li><strong>Create:</strong> <strong>Start Game &gt; Create server</strong>, with <strong>Play over the internet</strong> on.</li>
+<li><strong>Join from the list:</strong> <strong>Join server</strong>. The column <strong>Where</strong> tells whether a match is on the internet or local.</li>
+<li><strong>Join with a code:</strong> the host presses Esc during the match and shares the code. The friend uses <strong>Join with a code</strong>.</li>
+<li><strong>Private match:</strong> turn <strong>Show in the server list</strong> off. It only opens with the code.</li>
+</ul>
+<h2 id="cost">Cost</h2>
+<p>Unity has a free tier. In December 2026 it covered, per month, an average of 50 players connected at the same time and
+150 GiB of Relay traffic. Above that Unity charges the owner of the cloud project. The numbers change: check them with the
+button <strong>Limits and prices</strong> of the window.</p>
+<h2 id="before-you-distribute">Before you distribute</h2>
+<ul>
+<li><strong>The source of the project:</strong> unlink your account in <strong>Project Settings &gt; Services</strong>. Then open <strong>Online Servers</strong>: if it says
+  the files still carry an id, click <strong>Remove the id</strong>. It is not a password, but people who build with it use your quota.</li>
+<li><strong>The built game:</strong> the service creates an anonymous account for each player and keeps it on their computer. Say so in the
+  privacy notice of the game.</li>
+</ul>
+<h2 id="common-problems">Common problems</h2>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>What happens</th>
+<th>What to do</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>There is no button <strong>Join with a code</strong></td>
+<td>The package is not installed or the project is not linked. See the window <strong>Online Servers</strong>.</td>
+</tr>
+<tr>
+<td>"The internet servers are not available"</td>
+<td>Check the connection and the Console of Unity, which shows the reason. Also check in Unity Cloud that the project exists and that Relay and Lobby are available to it.</td>
+</tr>
+<tr>
+<td>"This server could not be joined"</td>
+<td>The match closed, is full, or the code is wrong.</td>
+</tr>
+<tr>
+<td>"The server uses a different version of the game"</td>
+<td>Both players need the same version.</td>
+</tr>
+<tr>
+<td>A match that crashed is still in the list</td>
+<td>Wait. The service takes about a minute to remove a match whose host disappeared.</td>
+</tr>
+<tr>
+<td>Two copies on one computer cannot join the same match</td>
+<td>Start the second one with <code>ZumbiBlocks.exe -profile second.json</code>, so it has its own account.</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="turning-it-off">Turning it off</h2>
+<p>Click <strong>Remove</strong> in the same window. The game goes back to the local network.</p>
+<h2 id="for-programmers">For programmers</h2>
+<ul>
+<li><code>IOnlineService</code> (<code>Scripts/Gameplay/Session</code>) is all the game knows about the service. <code>GameSession.Online</code> holds the one in use.</li>
+<li><code>UnityOnlineService</code> (<code>Scripts/Online</code>) is the version for Unity. Its assembly only compiles when the package is installed.</li>
+<li>To use another service, such as Steam or your own server, write another class with that interface and set it in
+  <code>GameSession.Online</code> before the first scene.</li>
+<li>The host still decides: password, version, room and bans are checked there. Over the internet a ban uses the anonymous
+  account, so a player who deletes the data of the game can come back.</li>
+</ul></main></div>
+</div>
+<footer><div class="wrap"><p>Original game by <strong>AdrianKS</strong>. Updated by <strong>Acaso</strong>. Unofficial, non-profit fan project.</p><p><a href="https://github.com/acasoq-web/ZumbiBlocks">GitHub</a><br><a href="https://zumbiblocks.yolasite.com/">Original site of ZumbiBlocks</a><br><a href="https://store.steampowered.com/app/1941780/">Zumbi Blocks 2 on Steam</a></p></div></footer>
+</body>
+</html>

@@ -1,0 +1,10 @@
+{
+    "name": "ZumbiBlocks.Online",
+    "rootNamespace": "ZumbiBlocks.Online",
+    "references": ["ZumbiBlocks.Core", "ZumbiBlocks.Maps", "ZumbiBlocks.Mods", "ZumbiBlocks.Gameplay", "Unity.Netcode.Runtime", "Unity.Networking.Transport", "Unity.Services.Core", "Unity.Services.Authentication", "Unity.Services.Multiplayer"],
+    "autoReferenced": false,
+    "defineConstraints": ["ZUMBIBLOCKS_ONLINE"],
+    "versionDefines": [
+        { "name": "com.unity.services.multiplayer", "expression": "[2.6.0,3.0.0)", "define": "ZUMBIBLOCKS_ONLINE" }
+    ]
+}

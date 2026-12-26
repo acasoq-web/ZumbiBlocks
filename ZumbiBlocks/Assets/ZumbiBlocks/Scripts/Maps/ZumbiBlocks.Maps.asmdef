@@ -1,0 +1,3 @@
+{ "name": "ZumbiBlocks.Maps", "rootNamespace": "ZumbiBlocks.Maps",
+  "references": ["ZumbiBlocks.Core", "ZumbiBlocks.Data", "Unity.RenderPipelines.Universal.Runtime", "Unity.RenderPipelines.Core.Runtime"],
+  "overrideReferences": true, "precompiledReferences": ["Newtonsoft.Json.dll"], "autoReferenced": true }

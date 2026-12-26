@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 25cce6ed2ef91da498b7e87c407ab3ed, type: 3}
+  m_Name: LandMine
+  m_EditorClassIdentifier: ZumbiBlocks.Data::ZumbiBlocks.Data.DeployableDefinition
+  <Key>k__BackingField: LandMine
+  <DisplayName>k__BackingField: Vs50-Landmine
+  <Icon>k__BackingField: {fileID: 2800000, guid: d8ccb21eb24a4e64281fe34693647f44, type: 3}
+  <Model>k__BackingField: {fileID: 919132149155446097, guid: 91cf41616d983544d9a1e69c9488dbe6, type: 3}
+  <Price>k__BackingField: 0
+  <SellPrice>k__BackingField: 0
+  <HoldClip>k__BackingField: A_Upper_Syringe_Idle
+  <GripSide>k__BackingField: 0
+  <PlacedPrefab>k__BackingField: {fileID: 1365385339217560309, guid: a7f362206b1376f449e807be49e6211a, type: 3}
+  <PreviewModel>k__BackingField: {fileID: 919132149155446097, guid: 91cf41616d983544d9a1e69c9488dbe6, type: 3}
+  <PreviewOffset>k__BackingField: {x: -0, y: 0.028339053, z: -0}
+  <Clearance>k__BackingField:
+    m_Center: {x: 0, y: 0.1, z: 0}
+    m_Extent: {x: 0.17, y: 0.06, z: 0.17}
+  <PlacementHeight>k__BackingField: 0.02
+  <PlacementTime>k__BackingField: 1.1

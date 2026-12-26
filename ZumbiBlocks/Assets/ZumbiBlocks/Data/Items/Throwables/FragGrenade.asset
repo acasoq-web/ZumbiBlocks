@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 188852d4d51e80848a1b52fe2a687b5a, type: 3}
+  m_Name: FragGrenade
+  m_EditorClassIdentifier: ZumbiBlocks.Data::ZumbiBlocks.Data.ThrowableDefinition
+  <Key>k__BackingField: FragGrenade
+  <DisplayName>k__BackingField: He-Grenade
+  <Icon>k__BackingField: {fileID: 2800000, guid: 1c61da6bf44f09d4c9c2e9094dac1666, type: 3}
+  <Model>k__BackingField: {fileID: 919132149155446097, guid: bbd46ab1a01004846b4e3089dd0a63a1, type: 3}
+  <Price>k__BackingField: 5000
+  <SellPrice>k__BackingField: 1250
+  <HoldClip>k__BackingField: A_Upper_Syringe_Idle
+  <GripSide>k__BackingField: 0
+  <ThrowSpeed>k__BackingField: 20
+  <Explodes>k__BackingField: 1
+  <FuseTime>k__BackingField: 3
+  <Blast>k__BackingField:
+    damage: 350
+    radius: 10
+    push: 75
+    effect: Fx_Explosion
+  <EmitsLight>k__BackingField: 0
+  <LightColor>k__BackingField: {r: 1, g: 1, b: 1, a: 1}
+  <LightIntensity>k__BackingField: 0
+  <LightRange>k__BackingField: 0
+  <GroundLifetime>k__BackingField: 0
+  <BeltLifetime>k__BackingField: 0
+  <BurnEffect>k__BackingField: 

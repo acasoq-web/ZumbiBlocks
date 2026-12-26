@@ -1,0 +1,1 @@
+{ "name": "ZumbiBlocks.Data", "rootNamespace": "ZumbiBlocks.Data", "references": ["ZumbiBlocks.Core", "Unity.Netcode.Runtime"], "autoReferenced": true }

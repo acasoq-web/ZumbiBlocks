@@ -1,0 +1,82 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e16f863884bd33149bf0b4556092c772, type: 3}
+  m_Name: MAC10
+  m_EditorClassIdentifier: ZumbiBlocks.Data::ZumbiBlocks.Data.FirearmDefinition
+  <Key>k__BackingField: MAC10
+  <DisplayName>k__BackingField: Ingram Mac-10
+  <Icon>k__BackingField: {fileID: 2800000, guid: 0bd94a78ff1d3854bb8f81956e3e6070, type: 3}
+  <Model>k__BackingField: {fileID: 919132149155446097, guid: b218aa5ad238089498d9857b2a306bdc, type: 3}
+  <Price>k__BackingField: 200
+  <SellPrice>k__BackingField: 50
+  <HoldClip>k__BackingField: A_Upper_Pistol_Idle
+  <GripSide>k__BackingField: -0.0011
+  <Projectile>k__BackingField: 0
+  <Damage>k__BackingField: 10
+  <Pellets>k__BackingField: 1
+  <ProjectileSpeed>k__BackingField: 500
+  <Push>k__BackingField: 10
+  <BlastRadius>k__BackingField: 0
+  <ProjectileModel>k__BackingField: {fileID: 0}
+  <ShotsPerSecond>k__BackingField: 15
+  <Automatic>k__BackingField: 1
+  <Spread>k__BackingField: 2.5
+  <HipSpread>k__BackingField: 0
+  <VerticalRecoil>k__BackingField: 0.5
+  <HorizontalRecoil>k__BackingField: 1
+  <Noise>k__BackingField: 90
+  <LightsUp>k__BackingField: 1
+  <MuzzleEffect>k__BackingField: Fx_Muzzle_Rifle
+  <Casing>k__BackingField: {fileID: 919132149155446097, guid: 9919d584e41d0f746ba08fe86845e6bb, type: 3}
+  <CanBash>k__BackingField: 0
+  <AimZoom>k__BackingField: 20
+  <AimSight>k__BackingField:
+    armTurn: {x: -0.00093832356, y: -0.0029906267, z: -0.010698526, w: 0.9999379}
+    eyeShift: {x: -0.001170393, y: 0.01423046}
+  <AimFireSight>k__BackingField:
+    armTurn: {x: -0.01310909, y: -0.0028228592, z: -0.010735233, w: 0.9998525}
+    eyeShift: {x: -0.00080705906, y: 0.028811336}
+  <Crosshair>k__BackingField: 1
+  <Scope>k__BackingField: {fileID: 0}
+  <MagazineSize>k__BackingField: 35
+  <CrateRounds>k__BackingField: 35
+  <ReloadRounds>k__BackingField: 35
+  <Reload>k__BackingField:
+    release: 0.05
+    grab: 0.38
+    removeDuration: 0.4
+    insert: 0.5
+    close: 0
+    insertDuration: 0.9
+  <HideMagazineWhenEmpty>k__BackingField: 0
+  <SpareMagazine>k__BackingField: {fileID: 6161593016520426122, guid: b218aa5ad238089498d9857b2a306bdc, type: 3}
+  <SparePosition>k__BackingField: {x: -0.0314, y: -0.1597, z: -0.0002}
+  <SpareRotation>k__BackingField: {x: 0.7071067, y: 0, z: 0, w: -0.7071068}
+  <AimClip>k__BackingField: A_Upper_Pistol_Aim
+  <FireClip>k__BackingField: A_Upper_MachinePistol_Fire
+  <FireClipSpeed>k__BackingField: 4
+  <AimFireClip>k__BackingField: A_Upper_Pistol_AimFire
+  <AimFireClipSpeed>k__BackingField: 4
+  <RemoveMagazineClip>k__BackingField: A_Upper_Pistol_MagOut
+  <InsertMagazineClip>k__BackingField: A_Upper_Pistol_MagIn
+  <FireMechanism>k__BackingField:
+    clip: {fileID: 0}
+    speed: 1
+  <OpenMechanism>k__BackingField:
+    clip: {fileID: 0}
+    speed: 1
+  <CloseMechanism>k__BackingField:
+    clip: {fileID: 0}
+    speed: 1
+  <ShotSound>k__BackingField: {fileID: 11400000, guid: 2ba641908a811e147bc26adbc2d85bd6, type: 2}
+  <RemoveSound>k__BackingField: {fileID: 11400000, guid: d5b52ba0ccae8924486032747040f3b8, type: 2}
+  <InsertSound>k__BackingField: {fileID: 11400000, guid: d758a84d2a311874db1680c875ff93c5, type: 2}

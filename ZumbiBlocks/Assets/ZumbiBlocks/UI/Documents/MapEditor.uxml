@@ -1,0 +1,12 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements">
+    <ui:VisualElement name="editor" class="fill">
+        <ui:VisualElement name="stage" class="fill" />
+        <ui:VisualElement name="frame" class="ed-frame hidden" picking-mode="Ignore" />
+        <ui:VisualElement name="pieces" class="ed-panel ed-pieces" />
+        <ui:VisualElement name="inspector" class="ed-panel ed-inspector hidden" />
+        <ui:VisualElement name="bar" class="ed-bar" />
+        <ui:Label name="hint" class="ed-hint" picking-mode="Ignore" />
+        <ui:Label name="message" class="ed-message hidden" picking-mode="Ignore" />
+        <ui:VisualElement name="window" class="fill ed-cover hidden" />
+    </ui:VisualElement>
+</ui:UXML>

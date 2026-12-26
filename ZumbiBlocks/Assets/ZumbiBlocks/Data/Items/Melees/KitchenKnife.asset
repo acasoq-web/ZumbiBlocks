@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3c148423e9cd1fb43bf04ce3d831feb7, type: 3}
+  m_Name: KitchenKnife
+  m_EditorClassIdentifier: ZumbiBlocks.Data::ZumbiBlocks.Data.MeleeDefinition
+  <Key>k__BackingField: KitchenKnife
+  <DisplayName>k__BackingField: Kitchen Knife
+  <Icon>k__BackingField: {fileID: 2800000, guid: 9a792340976f9154c85e657a016f8537, type: 3}
+  <Model>k__BackingField: {fileID: 919132149155446097, guid: 14f18a54ca6e3b9429185472184a16b8, type: 3}
+  <Price>k__BackingField: 750
+  <SellPrice>k__BackingField: 180
+  <HoldClip>k__BackingField: A_Upper_Flashlight_Idle
+  <GripSide>k__BackingField: 0
+  <Damage>k__BackingField: 25
+  <DamageVariation>k__BackingField: 5
+  <Range>k__BackingField: 1.5
+  <Blunt>k__BackingField: 0
+  <SwingDuration>k__BackingField: 0.45
+  <HitMoment>k__BackingField: 0.225
+  <AttackClip>k__BackingField: A_Upper_Flashlight_Attack
+  <AttackClipSpeed>k__BackingField: 3.5

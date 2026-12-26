@@ -1,0 +1,239 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5b74352c15a65c5499d83c8b7ade5fcb, type: 3}
+  m_Name: MapPieces
+  m_EditorClassIdentifier: ZumbiBlocks.Data::ZumbiBlocks.Data.MapPieceCatalog
+  pieces:
+  - <Key>k__BackingField: SmallHouse_Flat
+    <Group>k__BackingField: 0
+    <Prefab>k__BackingField: {fileID: 1159027603224809195, guid: 7269e55bd4534e747b08ff3bf192898a, type: 3}
+    <CanPaint>k__BackingField: 1
+    <Sink>k__BackingField: 0.15
+    <IsHidden>k__BackingField: 0
+  - <Key>k__BackingField: SmallHouse_Shed
+    <Group>k__BackingField: 0
+    <Prefab>k__BackingField: {fileID: 6740755406769636771, guid: 092bcedbf3f18d74d8eba1b3e07bb432, type: 3}
+    <CanPaint>k__BackingField: 1
+    <Sink>k__BackingField: 0.15
+    <IsHidden>k__BackingField: 0
+  - <Key>k__BackingField: House_Garage
+    <Group>k__BackingField: 0
+    <Prefab>k__BackingField: {fileID: 285075510583184537, guid: 8a9dd760e973eea4f905f80816f42f2a, type: 3}
+    <CanPaint>k__BackingField: 1
+    <Sink>k__BackingField: 0.15
+    <IsHidden>k__BackingField: 0
+  - <Key>k__BackingField: House_RoofHatch
+    <Group>k__BackingField: 0
+    <Prefab>k__BackingField: {fileID: 2050261294261617664, guid: f8af89dd10c609d4a958e6cdca7bcce0, type: 3}
+    <CanPaint>k__BackingField: 1
+    <Sink>k__BackingField: 0.94
+    <IsHidden>k__BackingField: 0
+  - <Key>k__BackingField: House_TwoStorey
+    <Group>k__BackingField: 0
+    <Prefab>k__BackingField: {fileID: 2503517384283040940, guid: 70fab30ac6740404bb51823ab8a3da55, type: 3}
+    <CanPaint>k__BackingField: 1
+    <Sink>k__BackingField: 1.01
+    <IsHidden>k__BackingField: 0
+  - <Key>k__BackingField: ApartmentBlock
+    <Group>k__BackingField: 0
+    <Prefab>k__BackingField: {fileID: 8505353986421088329, guid: 6a237d82432366b40bc4d566394c1109, type: 3}
+    <CanPaint>k__BackingField: 1
+    <Sink>k__BackingField: 0.15
+    <IsHidden>k__BackingField: 0
+  - <Key>k__BackingField: ClosedBlock_A
+    <Group>k__BackingField: 0
+    <Prefab>k__BackingField: {fileID: 8824716864743025840, guid: 02148d9ed9b209846ae6831d979edaaa, type: 3}
+    <CanPaint>k__BackingField: 1
+    <Sink>k__BackingField: 0.2
+    <IsHidden>k__BackingField: 0
+  - <Key>k__BackingField: ClosedBlock_B
+    <Group>k__BackingField: 0
+    <Prefab>k__BackingField: {fileID: 6315885607612384791, guid: f81acf9d131802c428175ab4d11b76e9, type: 3}
+    <CanPaint>k__BackingField: 1
+    <Sink>k__BackingField: 0.2
+    <IsHidden>k__BackingField: 0
+  - <Key>k__BackingField: ClosedBlock_C
+    <Group>k__BackingField: 0
+    <Prefab>k__BackingField: {fileID: 8789841103194696927, guid: 4eb77be4af05078499d6a2f89de64288, type: 3}
+    <CanPaint>k__BackingField: 1
+    <Sink>k__BackingField: 0.2
+    <IsHidden>k__BackingField: 0
+  - <Key>k__BackingField: Office
+    <Group>k__BackingField: 0
+    <Prefab>k__BackingField: {fileID: 4791927450921070250, guid: 5c61d69e0e910384b9e4632d1762d36e, type: 3}
+    <CanPaint>k__BackingField: 1
+    <Sink>k__BackingField: 0.12
+    <IsHidden>k__BackingField: 0
+  - <Key>k__BackingField: Supermarket
+    <Group>k__BackingField: 0
+    <Prefab>k__BackingField: {fileID: 1324045991694196278, guid: 7a02f2de07a77ee4f9372144f31db83f, type: 3}
+    <CanPaint>k__BackingField: 1
+    <Sink>k__BackingField: 0.28
+    <IsHidden>k__BackingField: 0
+  - <Key>k__BackingField: SupermarketWall
+    <Group>k__BackingField: 1
+    <Prefab>k__BackingField: {fileID: 3908120382500918758, guid: fa025e7d94ba3de4d849abfbcb5594c9, type: 3}
+    <CanPaint>k__BackingField: 0
+    <Sink>k__BackingField: 0.28
+    <IsHidden>k__BackingField: 1
+  - <Key>k__BackingField: PoliceStation
+    <Group>k__BackingField: 0
+    <Prefab>k__BackingField: {fileID: 5107189919274278586, guid: 641f391a60420424385d9a8b8adad4bf, type: 3}
+    <CanPaint>k__BackingField: 1
+    <Sink>k__BackingField: 0.15
+    <IsHidden>k__BackingField: 0
+  - <Key>k__BackingField: MilitaryBarrack
+    <Group>k__BackingField: 0
+    <Prefab>k__BackingField: {fileID: 2356088414631636285, guid: 40a9e6314dacb0845a05769f80e29138, type: 3}
+    <CanPaint>k__BackingField: 1
+    <Sink>k__BackingField: 0.07
+    <IsHidden>k__BackingField: 0
+  - <Key>k__BackingField: Watchtower
+    <Group>k__BackingField: 0
+    <Prefab>k__BackingField: {fileID: 7600453031260075855, guid: 3e93ab4ff4f4c134984c7496c75174a5, type: 3}
+    <CanPaint>k__BackingField: 1
+    <Sink>k__BackingField: 0.22
+    <IsHidden>k__BackingField: 0
+  - <Key>k__BackingField: Fence_Low
+    <Group>k__BackingField: 1
+    <Prefab>k__BackingField: {fileID: 7135009932119066041, guid: 55d47fa8560671d4487e19ba065fad2e, type: 3}
+    <CanPaint>k__BackingField: 1
+    <Sink>k__BackingField: 0.09
+    <IsHidden>k__BackingField: 0
+  - <Key>k__BackingField: Fence_Low_Short
+    <Group>k__BackingField: 1
+    <Prefab>k__BackingField: {fileID: 3942416952881718635, guid: 4b4674015290fc948a3af0c6bfb056cd, type: 3}
+    <CanPaint>k__BackingField: 1
+    <Sink>k__BackingField: 0.09
+    <IsHidden>k__BackingField: 0
+  - <Key>k__BackingField: PerimeterWall
+    <Group>k__BackingField: 1
+    <Prefab>k__BackingField: {fileID: 2427984646000989879, guid: 0695614d9941a5242bc4093edb8a5f90, type: 3}
+    <CanPaint>k__BackingField: 0
+    <Sink>k__BackingField: 0.17
+    <IsHidden>k__BackingField: 1
+  - <Key>k__BackingField: Sidewalk
+    <Group>k__BackingField: 2
+    <Prefab>k__BackingField: {fileID: 7584609172691918451, guid: 8f47af72c3440e04bb97c57cf0525614, type: 3}
+    <CanPaint>k__BackingField: 0
+    <Sink>k__BackingField: 1.46
+    <IsHidden>k__BackingField: 1
+  - <Key>k__BackingField: StreetLamp
+    <Group>k__BackingField: 2
+    <Prefab>k__BackingField: {fileID: 5548679679090742053, guid: 27dc585843e68164784241e4c3758b66, type: 3}
+    <CanPaint>k__BackingField: 1
+    <Sink>k__BackingField: 0.23
+    <IsHidden>k__BackingField: 0
+  - <Key>k__BackingField: Sign_Stop
+    <Group>k__BackingField: 2
+    <Prefab>k__BackingField: {fileID: 4202921739319074894, guid: 6e0dfd6bb2935ce45a5a0e14186bc065, type: 3}
+    <CanPaint>k__BackingField: 1
+    <Sink>k__BackingField: 0.6
+    <IsHidden>k__BackingField: 0
+  - <Key>k__BackingField: Sign_TurnRight
+    <Group>k__BackingField: 2
+    <Prefab>k__BackingField: {fileID: 2972381835095187745, guid: a2b839b02de682f40ae86879c07ff64a, type: 3}
+    <CanPaint>k__BackingField: 1
+    <Sink>k__BackingField: 0.3
+    <IsHidden>k__BackingField: 0
+  - <Key>k__BackingField: WaitingBench
+    <Group>k__BackingField: 2
+    <Prefab>k__BackingField: {fileID: 2948431827509713217, guid: 7cf5cdf1d9d1a2d4fa32a9acca5d0070, type: 3}
+    <CanPaint>k__BackingField: 1
+    <Sink>k__BackingField: 0.04
+    <IsHidden>k__BackingField: 0
+  - <Key>k__BackingField: Tree_Large
+    <Group>k__BackingField: 3
+    <Prefab>k__BackingField: {fileID: 3271811218246031650, guid: 4edd12083e516ce4dac169370a8f3ae3, type: 3}
+    <CanPaint>k__BackingField: 0
+    <Sink>k__BackingField: 0.28
+    <IsHidden>k__BackingField: 0
+  - <Key>k__BackingField: Tree_Small
+    <Group>k__BackingField: 3
+    <Prefab>k__BackingField: {fileID: 2147039698581269714, guid: 61955902ea5142d47ad70b442b2a3fd5, type: 3}
+    <CanPaint>k__BackingField: 0
+    <Sink>k__BackingField: 0.08
+    <IsHidden>k__BackingField: 0
+  - <Key>k__BackingField: TreePlanter
+    <Group>k__BackingField: 3
+    <Prefab>k__BackingField: {fileID: 1213169973941417532, guid: e49cd09e74ae43e4b8b8b12b01c64a8f, type: 3}
+    <CanPaint>k__BackingField: 0
+    <Sink>k__BackingField: 0.36
+    <IsHidden>k__BackingField: 0
+  - <Key>k__BackingField: Water
+    <Group>k__BackingField: 3
+    <Prefab>k__BackingField: {fileID: 8751774808511616553, guid: 5fc630a432b952c41bf9331f55ff9ea6, type: 3}
+    <CanPaint>k__BackingField: 0
+    <Sink>k__BackingField: 0
+    <IsHidden>k__BackingField: 0
+  - <Key>k__BackingField: Ladder_OneStorey
+    <Group>k__BackingField: 4
+    <Prefab>k__BackingField: {fileID: 2557872954885968134, guid: e82af5c6a65b05d4f95d11b6e68294b7, type: 3}
+    <CanPaint>k__BackingField: 1
+    <Sink>k__BackingField: 0
+    <IsHidden>k__BackingField: 0
+  - <Key>k__BackingField: Ladder_TwoStorey
+    <Group>k__BackingField: 4
+    <Prefab>k__BackingField: {fileID: 2713443955807852092, guid: 4f12629b7153d114d86c9b0142136897, type: 3}
+    <CanPaint>k__BackingField: 1
+    <Sink>k__BackingField: 0
+    <IsHidden>k__BackingField: 0
+  - <Key>k__BackingField: ShippingContainer
+    <Group>k__BackingField: 4
+    <Prefab>k__BackingField: {fileID: 2900832469629526279, guid: fa55653df90a9d646879830c836041de, type: 3}
+    <CanPaint>k__BackingField: 1
+    <Sink>k__BackingField: 0.03
+    <IsHidden>k__BackingField: 0
+  - <Key>k__BackingField: StoreCounter
+    <Group>k__BackingField: 4
+    <Prefab>k__BackingField: {fileID: 5319361582585016738, guid: e3b2c92d03e95a840ae8f7e9f2118fae, type: 3}
+    <CanPaint>k__BackingField: 1
+    <Sink>k__BackingField: 0
+    <IsHidden>k__BackingField: 0
+  - <Key>k__BackingField: StoreShelf
+    <Group>k__BackingField: 4
+    <Prefab>k__BackingField: {fileID: 8109576122467479241, guid: faf12a32ca1674e489b388d5cc526852, type: 3}
+    <CanPaint>k__BackingField: 1
+    <Sink>k__BackingField: 0
+    <IsHidden>k__BackingField: 0
+  - <Key>k__BackingField: WaterTank
+    <Group>k__BackingField: 4
+    <Prefab>k__BackingField: {fileID: 2904343041181515159, guid: 4fe692a7f7f899341bba03cea3b769de, type: 3}
+    <CanPaint>k__BackingField: 1
+    <Sink>k__BackingField: 0
+    <IsHidden>k__BackingField: 0
+  - <Key>k__BackingField: WoodChair
+    <Group>k__BackingField: 4
+    <Prefab>k__BackingField: {fileID: 2700052297450225155, guid: ebda5c7c6c1040b41b5ebe318ae9dfb2, type: 3}
+    <CanPaint>k__BackingField: 1
+    <Sink>k__BackingField: 0
+    <IsHidden>k__BackingField: 0
+  - <Key>k__BackingField: WoodCrate
+    <Group>k__BackingField: 4
+    <Prefab>k__BackingField: {fileID: 5910473877434076697, guid: 99af0c299e00c0448bcf4440726dbaf2, type: 3}
+    <CanPaint>k__BackingField: 1
+    <Sink>k__BackingField: 0
+    <IsHidden>k__BackingField: 0
+  - <Key>k__BackingField: WoodPlankPile
+    <Group>k__BackingField: 4
+    <Prefab>k__BackingField: {fileID: 7062105315113008263, guid: c9568525c09254443833a1ad27fe8d69, type: 3}
+    <CanPaint>k__BackingField: 1
+    <Sink>k__BackingField: 0
+    <IsHidden>k__BackingField: 0
+  paints:
+  - {fileID: 2100000, guid: ef643e7f3537c594d89a02a6730ad41c, type: 2}
+  - {fileID: 2100000, guid: a0e60965cf90ea74fa167b0695c762f0, type: 2}
+  - {fileID: 2100000, guid: 49de5ed767179c54f9f13636247c94ca, type: 2}
+  - {fileID: 2100000, guid: 9b7b9523d3d3e0b47becb4104a1851e1, type: 2}
+  - {fileID: 2100000, guid: 7c53dd0a7af82444fb3eff69b6d6752d, type: 2}
+  - {fileID: 2100000, guid: 0cc01134448a0a547b2e24fe4dbe76d9, type: 2}
+  block: {fileID: 2100000, guid: de63c68dcd857fa4ba711480834542b3, type: 2}

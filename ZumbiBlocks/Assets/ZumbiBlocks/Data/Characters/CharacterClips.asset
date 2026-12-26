@@ -1,0 +1,165 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 755cc35bef75b8c439be9141728f9fd4, type: 3}
+  m_Name: CharacterClips
+  m_EditorClassIdentifier: ZumbiBlocks.Data::ZumbiBlocks.Data.CharacterClipSet
+  entries:
+  - clip: {fileID: 1245421827350808017, guid: 7a5cbe866ed53b242b987431d987873e, type: 3}
+    speed: 1.6
+  - clip: {fileID: 5126654564028911650, guid: 7a5cbe866ed53b242b987431d987873e, type: 3}
+    speed: 0.85
+  - clip: {fileID: 5121507363413233266, guid: 7a5cbe866ed53b242b987431d987873e, type: 3}
+    speed: 1.5
+  - clip: {fileID: 689383630026815019, guid: 7a5cbe866ed53b242b987431d987873e, type: 3}
+    speed: 1
+  - clip: {fileID: -2047835703078468245, guid: 7a5cbe866ed53b242b987431d987873e, type: 3}
+    speed: 0.85
+  - clip: {fileID: 7910241671038230163, guid: 7a5cbe866ed53b242b987431d987873e, type: 3}
+    speed: 0.85
+  - clip: {fileID: 5285174890174382003, guid: 7a5cbe866ed53b242b987431d987873e, type: 3}
+    speed: 1
+  - clip: {fileID: -4886129300916834271, guid: 7a5cbe866ed53b242b987431d987873e, type: 3}
+    speed: 0.2
+  - clip: {fileID: 1566331409895716611, guid: 7a5cbe866ed53b242b987431d987873e, type: 3}
+    speed: 2
+  - clip: {fileID: -6879747324224378149, guid: 7a5cbe866ed53b242b987431d987873e, type: 3}
+    speed: 2.8
+  - clip: {fileID: 9101475398034757444, guid: 7a5cbe866ed53b242b987431d987873e, type: 3}
+    speed: 1.1
+  - clip: {fileID: -8832878290293458927, guid: 7a5cbe866ed53b242b987431d987873e, type: 3}
+    speed: 1
+  - clip: {fileID: 3311901181261222930, guid: 7a5cbe866ed53b242b987431d987873e, type: 3}
+    speed: 2.1
+  - clip: {fileID: 3493287829319851625, guid: 7a5cbe866ed53b242b987431d987873e, type: 3}
+    speed: 2.45
+  - clip: {fileID: 3036696958130131897, guid: 7a5cbe866ed53b242b987431d987873e, type: 3}
+    speed: 2.25
+  - clip: {fileID: -6655962161498680432, guid: 7a5cbe866ed53b242b987431d987873e, type: 3}
+    speed: 2.25
+  - clip: {fileID: -1804622348833608360, guid: 7a5cbe866ed53b242b987431d987873e, type: 3}
+    speed: 1
+  - clip: {fileID: -7160013694150607557, guid: 7a5cbe866ed53b242b987431d987873e, type: 3}
+    speed: 1
+  - clip: {fileID: 6762317343600371080, guid: 7a5cbe866ed53b242b987431d987873e, type: 3}
+    speed: 0.2
+  - clip: {fileID: 3109290119249193164, guid: 7a5cbe866ed53b242b987431d987873e, type: 3}
+    speed: 1
+  - clip: {fileID: 4937161953120517004, guid: 7a5cbe866ed53b242b987431d987873e, type: 3}
+    speed: 1
+  - clip: {fileID: 3895182728799054987, guid: 7a5cbe866ed53b242b987431d987873e, type: 3}
+    speed: 0.2
+  - clip: {fileID: 6792871268049502494, guid: 7a5cbe866ed53b242b987431d987873e, type: 3}
+    speed: 1.6
+  - clip: {fileID: 5251256181700059018, guid: 7a5cbe866ed53b242b987431d987873e, type: 3}
+    speed: 0.2
+  - clip: {fileID: -2591920948477118458, guid: 7a5cbe866ed53b242b987431d987873e, type: 3}
+    speed: 1
+  - clip: {fileID: 7238396238311143109, guid: 7a5cbe866ed53b242b987431d987873e, type: 3}
+    speed: 0.25
+  - clip: {fileID: 5148774962459874626, guid: 7a5cbe866ed53b242b987431d987873e, type: 3}
+    speed: 2.5
+  - clip: {fileID: -9147792829785063478, guid: 7a5cbe866ed53b242b987431d987873e, type: 3}
+    speed: 0.2
+  - clip: {fileID: 4573245629993999682, guid: 7a5cbe866ed53b242b987431d987873e, type: 3}
+    speed: 0.25
+  - clip: {fileID: 598181562639402725, guid: 7a5cbe866ed53b242b987431d987873e, type: 3}
+    speed: 1
+  - clip: {fileID: 3810446769306631216, guid: 7a5cbe866ed53b242b987431d987873e, type: 3}
+    speed: 2.8
+  - clip: {fileID: -3090536740572590907, guid: 7a5cbe866ed53b242b987431d987873e, type: 3}
+    speed: 1.1
+  - clip: {fileID: -8743331780766833048, guid: 7a5cbe866ed53b242b987431d987873e, type: 3}
+    speed: 1
+  - clip: {fileID: -6058012465090099853, guid: 7a5cbe866ed53b242b987431d987873e, type: 3}
+    speed: 1
+  - clip: {fileID: -8975424122275213279, guid: 7a5cbe866ed53b242b987431d987873e, type: 3}
+    speed: 0.7
+  - clip: {fileID: -309403511752373346, guid: 7a5cbe866ed53b242b987431d987873e, type: 3}
+    speed: 0.5
+  - clip: {fileID: -2221559366615542491, guid: 7a5cbe866ed53b242b987431d987873e, type: 3}
+    speed: 1
+  - clip: {fileID: -179763624969646756, guid: 7a5cbe866ed53b242b987431d987873e, type: 3}
+    speed: 1
+  - clip: {fileID: -2496048126154059080, guid: 7a5cbe866ed53b242b987431d987873e, type: 3}
+    speed: 1
+  - clip: {fileID: 54658901570666077, guid: 7a5cbe866ed53b242b987431d987873e, type: 3}
+    speed: 0.25
+  - clip: {fileID: -3385362784277417611, guid: 7a5cbe866ed53b242b987431d987873e, type: 3}
+    speed: 1
+  - clip: {fileID: 8003860873637984721, guid: 7a5cbe866ed53b242b987431d987873e, type: 3}
+    speed: 1
+  - clip: {fileID: -964690922671517598, guid: 7a5cbe866ed53b242b987431d987873e, type: 3}
+    speed: 1
+  - clip: {fileID: 5792297139999767656, guid: 7a5cbe866ed53b242b987431d987873e, type: 3}
+    speed: 1
+  - clip: {fileID: 3315849329927823748, guid: 7a5cbe866ed53b242b987431d987873e, type: 3}
+    speed: 1
+  - clip: {fileID: 2259009745465533367, guid: 7a5cbe866ed53b242b987431d987873e, type: 3}
+    speed: 1
+  - clip: {fileID: -2743388767344113727, guid: 7a5cbe866ed53b242b987431d987873e, type: 3}
+    speed: 1.5
+  - clip: {fileID: -6838315633998814176, guid: 7a5cbe866ed53b242b987431d987873e, type: 3}
+    speed: 1
+  - clip: {fileID: 8262116024932429456, guid: 7a5cbe866ed53b242b987431d987873e, type: 3}
+    speed: 1
+  - clip: {fileID: -4298268993408437321, guid: 7a5cbe866ed53b242b987431d987873e, type: 3}
+    speed: 1
+  - clip: {fileID: -4748625780327761559, guid: 7a5cbe866ed53b242b987431d987873e, type: 3}
+    speed: 0.2
+  - clip: {fileID: 7685882312516709768, guid: 7a5cbe866ed53b242b987431d987873e, type: 3}
+    speed: 1
+  - clip: {fileID: 6520062816378001533, guid: 7a5cbe866ed53b242b987431d987873e, type: 3}
+    speed: 1
+  - clip: {fileID: -509685591120920853, guid: 7a5cbe866ed53b242b987431d987873e, type: 3}
+    speed: 1
+  - clip: {fileID: -7723719764990010940, guid: 7a5cbe866ed53b242b987431d987873e, type: 3}
+    speed: 1
+  - clip: {fileID: 6055598483353920190, guid: 7a5cbe866ed53b242b987431d987873e, type: 3}
+    speed: 1
+  - clip: {fileID: -58675240748376508, guid: 7a5cbe866ed53b242b987431d987873e, type: 3}
+    speed: 0.5
+  - clip: {fileID: 7676917390857621891, guid: 7a5cbe866ed53b242b987431d987873e, type: 3}
+    speed: 1
+  - clip: {fileID: 4132075314073000652, guid: 7a5cbe866ed53b242b987431d987873e, type: 3}
+    speed: 1
+  - clip: {fileID: 8066393254601588331, guid: 7a5cbe866ed53b242b987431d987873e, type: 3}
+    speed: 1
+  - clip: {fileID: -6298042839029096012, guid: 7a5cbe866ed53b242b987431d987873e, type: 3}
+    speed: 2.1
+  - clip: {fileID: -6560910089526687641, guid: 7a5cbe866ed53b242b987431d987873e, type: 3}
+    speed: 0.2
+  - clip: {fileID: 46186296007031846, guid: 7a5cbe866ed53b242b987431d987873e, type: 3}
+    speed: 1
+  - clip: {fileID: -3812306231166509786, guid: 7a5cbe866ed53b242b987431d987873e, type: 3}
+    speed: 1
+  - clip: {fileID: -2419419419873383447, guid: 7a5cbe866ed53b242b987431d987873e, type: 3}
+    speed: 1
+  - clip: {fileID: -2752781016649599066, guid: 7a5cbe866ed53b242b987431d987873e, type: 3}
+    speed: 0.25
+  - clip: {fileID: 4075644994662537941, guid: 7a5cbe866ed53b242b987431d987873e, type: 3}
+    speed: 1.1
+  - clip: {fileID: -8355439034942936643, guid: 7a5cbe866ed53b242b987431d987873e, type: 3}
+    speed: 0.2
+  - clip: {fileID: 3546346479356929822, guid: 7a5cbe866ed53b242b987431d987873e, type: 3}
+    speed: 0.2
+  - clip: {fileID: -8071389819099182528, guid: 7a5cbe866ed53b242b987431d987873e, type: 3}
+    speed: 0.2
+  - clip: {fileID: 2676653969510136244, guid: 7a5cbe866ed53b242b987431d987873e, type: 3}
+    speed: 0.35
+  - clip: {fileID: 4937625509285984044, guid: 7a5cbe866ed53b242b987431d987873e, type: 3}
+    speed: 1
+  - clip: {fileID: -8597328209208583790, guid: 7a5cbe866ed53b242b987431d987873e, type: 3}
+    speed: 0.5
+  - clip: {fileID: 4842797018489630173, guid: 7a5cbe866ed53b242b987431d987873e, type: 3}
+    speed: 1
+  <LowerBody>k__BackingField: {fileID: 31900000, guid: d4419829d3789174fa012921cdc367c5, type: 2}
+  <UpperBody>k__BackingField: {fileID: 31900000, guid: 76258c045283a1e43ab16a6abba82da7, type: 2}

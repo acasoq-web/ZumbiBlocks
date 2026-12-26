@@ -1,0 +1,67 @@
+{
+ "game": {
+  "file": "ZumbiBlocks-alpha-0.7.0-Windows.zip",
+  "bytes": 49085841,
+  "sha256": "ddb9f8dd4a9cf8ac866a74ec5c6a25d620a533bb36e280169a0cd8196a4f25f5"
+ },
+ "modded": {
+  "file": "ZumbiBlocks-alpha-0.7.0-Windows-com-mods.zip",
+  "bytes": 49441912,
+  "sha256": "62286e7e0c201792c51d041cce79e0ecb5fb027fa216eb25fdd828da6b5d13e8"
+ },
+ "game-linux": {
+  "file": "ZumbiBlocks-alpha-0.7.0-Linux.tar.gz",
+  "bytes": 47592821,
+  "sha256": "73a28312f54c875e7a7ef9cb37bfc6dd9b7387c6a90717e2fddee3047b9cb1f1"
+ },
+ "modded-linux": {
+  "file": "ZumbiBlocks-alpha-0.7.0-Linux-com-mods.tar.gz",
+  "bytes": 47937463,
+  "sha256": "debb8173d974513d76c7234459886dab07553ca61ab3e0a1d885c6b2e99666ac"
+ },
+ "project": {
+  "file": "ZumbiBlocks-alpha-0.7.0-Unity-Project.zip",
+  "bytes": 10856585,
+  "sha256": "965e959b5b177238db9279c053df7f91b0481f852c35c421f2887b55cbe1fe1b"
+ },
+ "mod:brute": {
+  "file": "mods/brute-1.0.zip",
+  "bytes": 164705,
+  "sha256": "7a28d80b8b734ac13cd69ec7080738ac19838d02d91b05abe7db2b274cffc44f"
+ },
+ "mod:container-port": {
+  "file": "mods/container-port-2.0.zip",
+  "bytes": 109884,
+  "sha256": "9a7644f92b57ed343377803e90b51d54751c489d22aae749f977637bb8d4fd91"
+ },
+ "mod:endless-hunt": {
+  "file": "mods/endless-hunt-2.0.zip",
+  "bytes": 9153,
+  "sha256": "9c9ba39b0df97b9ef9f0632fd1fb4292bd26f55d2a559fdc7c2969e66af827f3"
+ },
+ "mod:francais": {
+  "file": "mods/francais-2.0.zip",
+  "bytes": 3755,
+  "sha256": "e5d35cc0811d4ab17063d8c1718458a7e2bdb547e478234cd00e97a22887526c"
+ },
+ "mod:golden-ak47": {
+  "file": "mods/golden-ak47-2.0.zip",
+  "bytes": 9724,
+  "sha256": "b21b2657bbe30b783d131397b6932464341109899530334b4f104109c1657d14"
+ },
+ "mod:horde-night": {
+  "file": "mods/horde-night-2.0.zip",
+  "bytes": 4679,
+  "sha256": "a520ac0de88ecf1c3dbd60cc357f8fb182f799038f443f78c2e5c191cac0f4d4"
+ },
+ "mod:katana": {
+  "file": "mods/katana-2.0.zip",
+  "bytes": 13377,
+  "sha256": "149682f0ad5108edcaa4586b01d59e18fcb774f565f28f3544ce6a80dc9f2dcc"
+ },
+ "mod:laser-pistol": {
+  "file": "mods/laser-pistol-2.0.zip",
+  "bytes": 37818,
+  "sha256": "0668b0e4c913a695ed408228a7f794a9741a6a8e0c3636c1cd336df48a7b002a"
+ }
+}

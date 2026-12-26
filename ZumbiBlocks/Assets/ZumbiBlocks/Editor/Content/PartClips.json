@@ -1,0 +1,58 @@
+{
+ "clips": [
+  {
+   "model": "SM_BearTrap",
+   "clip": "Open",
+   "first": 10,
+   "last": 28
+  },
+  {
+   "model": "SM_BearTrap",
+   "clip": "Snap",
+   "first": 38,
+   "last": 88
+  },
+  {
+   "model": "SM_DesertEagle",
+   "clip": "Fire",
+   "first": 10,
+   "last": 20
+  },
+  {
+   "model": "SM_DesertEagle",
+   "clip": "SlideBack",
+   "first": 30,
+   "last": 35
+  },
+  {
+   "model": "SM_DesertEagle",
+   "clip": "SlideForward",
+   "first": 45,
+   "last": 50
+  },
+  {
+   "model": "SM_DoubleBarrel",
+   "clip": "Close",
+   "first": 10,
+   "last": 26
+  },
+  {
+   "model": "SM_DoubleBarrel",
+   "clip": "Open",
+   "first": 36,
+   "last": 53
+  },
+  {
+   "model": "SM_Glock",
+   "clip": "Fire",
+   "first": 10,
+   "last": 20
+  },
+  {
+   "model": "SM_USP45",
+   "clip": "Fire",
+   "first": 10,
+   "last": 20
+  }
+ ]
+}

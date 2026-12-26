@@ -1,0 +1,3 @@
+{ "name": "ZumbiBlocks.UI", "rootNamespace": "ZumbiBlocks.UI",
+  "references": ["ZumbiBlocks.Core", "ZumbiBlocks.Data", "ZumbiBlocks.Maps", "ZumbiBlocks.Mods", "ZumbiBlocks.Gameplay", "Unity.Netcode.Runtime", "Unity.Collections", "Unity.InputSystem", "Unity.RenderPipelines.Universal.Runtime", "Unity.RenderPipelines.Core.Runtime"],
+  "autoReferenced": true }
